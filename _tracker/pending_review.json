@@ -1,1 +1,131 @@
-[]
+[
+ {
+  "seen": "2026-12-10",
+  "url": "https://www.courierpostonline.com/story/news/crime/2026/12/10/washington-twp-police-washington-township-high-school-lockdown-school-shooter-alert/93173430007/",
+  "title": "Swatting call puts Washington Township High School on lockdown",
+  "why": "confidence medium",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "The alert snippet says police determined a call that put Washington Township High School on lockdown was a swatting call, but the article body was not accessible.",
+   "date": "2026-12-10",
+   "target": "Washington Township High School",
+   "role": "High school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Police determined that a call that locked down the high school was a swatting call, a false emergency report meant to provoke a significant police response.",
+   "city": "Washington Township",
+   "state": "NJ",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-10",
+  "url": "https://www.ctinsider.com/waterbury/article/watertown-high-school-swatting-incident-lockdown-22574096.php",
+  "title": "Swatting call triggered lockdown at Watertown High School, police say - CT Insider",
+  "why": "confidence medium",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "The alert title and snippet say a swatting call at Watertown High School led to a lockdown, but the article body was not available, so details are limited.",
+   "date": null,
+   "target": "Watertown High School",
+   "role": "High school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "A call to dispatchers that was believed to be a swatting hoax led to a precautionary lockdown at the high school.",
+   "city": "Watertown",
+   "state": "CT",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-10",
+  "url": "https://www.wtnh.com/news/connecticut/new-haven/hamden-police-to-share-update-on-swatting-incident-that-put-quinnipiac-university-into-hourslong-lockdown/",
+  "title": "Hamden police to share update on swatting incident that put Quinnipiac University into ...",
+  "why": "confidence medium",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "The headline and snippet describe a swatting incident that put Quinnipiac University into an hourslong lockdown, with Hamden police planning an update.",
+   "date": null,
+   "target": "Quinnipiac University",
+   "role": "University",
+   "category": "School",
+   "subcategory": "College / university",
+   "tags": [],
+   "party": "",
+   "description": "A swatting incident put Quinnipiac University into an hourslong lockdown, and Hamden police planned to share an update.",
+   "city": "Hamden",
+   "state": "CT",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-10",
+  "url": "https://www.westnewsmagazine.com/news/ellisville-police-respond-to-potential-swatting-incident-warn-about-dangers-of-false-emergency-calls/article_4974ef65-65bd-4243-80a0-aa54b1b425bb.html",
+  "title": "Ellisville police respond to potential swatting incident, warn about dangers of false emergency calls",
+  "why": "confidence medium",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "Police responded on Dec. 6 to a reported threat in Ellisville, MO that officials believe may have been a swatting incident, with similar incidents elsewhere in Missouri.",
+   "date": "2026-12-06",
+   "target": "15900 block of Manchester Road location",
+   "role": "",
+   "category": "Other / unclear",
+   "subcategory": "Unclear",
+   "tags": [],
+   "party": "",
+   "description": "Ellisville police responded to a reported threat on Manchester Road that they believe may have been swatting, and are investigating similar incidents elsewhere in Missouri.",
+   "city": "Ellisville",
+   "state": "MO",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-10",
+  "url": "https://www.nhregister.com/news/article/quinnipiac-swatting-hoax-update-hamden-police-22573684.php",
+  "title": "Quinnipiac University swatting hoax update expected Friday - New Haven Register",
+  "why": "confidence medium",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "The alert snippet reports that a swatting hoax led to a lockdown at Quinnipiac University, and Hamden police are holding a press conference about it; the article body was not available and the incident date is unclear.",
+   "date": null,
+   "target": "Quinnipiac University",
+   "role": "University",
+   "category": "School",
+   "subcategory": "College / university",
+   "tags": [],
+   "party": "",
+   "description": "A swatting hoax triggered a lockdown at Quinnipiac University, and Hamden police planned a press conference to discuss it.",
+   "city": "Hamden",
+   "state": "CT",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": []
+  }
+ }
+]

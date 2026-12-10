@@ -1,1 +1,45 @@
-{"processed":{},"last_run":null}
+{
+ "processed": {
+  "https://yahoo.com/news/articles/swatting-call-puts-washington-township-155816814.html": {
+   "d": "2026-12-10",
+   "r": "added"
+  },
+  "https://courierpostonline.com/story/news/crime/2026/12/10/washington-twp-police-washington-township-high-school-lockdown-school-shooter-alert/93173430007": {
+   "d": "2026-12-10",
+   "r": "pending"
+  },
+  "https://youtube.com/watch?v=DWrGNkbH0Vw": {
+   "d": "2026-12-10",
+   "r": "added"
+  },
+  "https://ctinsider.com/waterbury/article/watertown-high-school-swatting-incident-lockdown-22574096.php": {
+   "d": "2026-12-10",
+   "r": "pending"
+  },
+  "https://wtnh.com/news/connecticut/new-haven/hamden-police-to-share-update-on-swatting-incident-that-put-quinnipiac-university-into-hourslong-lockdown": {
+   "d": "2026-12-10",
+   "r": "pending"
+  },
+  "https://wfsb.com/video/2026/12/10/watertown-high-school-placed-lockdown-after-swatting-incident-police-say": {
+   "d": "2026-12-10",
+   "r": "merged"
+  },
+  "https://westnewsmagazine.com/news/ellisville-police-respond-to-potential-swatting-incident-warn-about-dangers-of-false-emergency-calls/article_4974ef65-65bd-4243-80a0-aa54b1b425bb.html": {
+   "d": "2026-12-10",
+   "r": "pending"
+  },
+  "https://klcc.org/news-briefs/2026-12-09/lane-county-sherriffs-office-investigate-swatting-creswell-high-school": {
+   "d": "2026-12-10",
+   "r": "added"
+  },
+  "https://lookouteugene-springfield.com/story/justice/2026/12/09/sheriffs-office-investigating-swatting-call-with-bogus-report-of-shooting-at-creswell-high": {
+   "d": "2026-12-10",
+   "r": "merged"
+  },
+  "https://nhregister.com/news/article/quinnipiac-swatting-hoax-update-hamden-police-22573684.php": {
+   "d": "2026-12-10",
+   "r": "pending"
+  }
+ },
+ "last_run": "2026-12-10T22:29:08+00:00"
+}
