@@ -12,7 +12,6 @@ on:
       lookback_days:
         description: "How many days of alert emails to scan"
         default: "10"
-        MIN_CONFIDENCE: medium
 
 permissions:
   contents: write
@@ -44,6 +43,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
           LOOKBACK_DAYS: ${{ inputs.lookback_days || '10' }}
+          MIN_CONFIDENCE: medium
         run: python scripts/update_tracker.py
 
       - name: Commit and publish
