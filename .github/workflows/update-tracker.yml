@@ -12,6 +12,7 @@ on:
       lookback_days:
         description: "How many days of alert emails to scan"
         default: "10"
+        MIN_CONFIDENCE: medium
 
 permissions:
   contents: write
