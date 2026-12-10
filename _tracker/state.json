@@ -1,1 +1,25 @@
-{"processed":{},"last_run":null}
+{
+ "processed": {
+  "https://courierpostonline.com/story/news/crime/2026/12/10/washington-twp-police-washington-township-high-school-lockdown-school-shooter-alert/93173430007": {
+   "d": "2026-12-10",
+   "r": "merged"
+  },
+  "https://ctinsider.com/waterbury/article/watertown-high-school-swatting-incident-lockdown-22574096.php": {
+   "d": "2026-12-10",
+   "r": "merged"
+  },
+  "https://wtnh.com/news/connecticut/new-haven/hamden-police-to-share-update-on-swatting-incident-that-put-quinnipiac-university-into-hourslong-lockdown": {
+   "d": "2026-12-10",
+   "r": "added"
+  },
+  "https://westnewsmagazine.com/news/ellisville-police-respond-to-potential-swatting-incident-warn-about-dangers-of-false-emergency-calls/article_4974ef65-65bd-4243-80a0-aa54b1b425bb.html": {
+   "d": "2026-12-10",
+   "r": "added"
+  },
+  "https://nhregister.com/news/article/quinnipiac-swatting-hoax-update-hamden-police-22573684.php": {
+   "d": "2026-12-10",
+   "r": "merged"
+  }
+ },
+ "last_run": "2026-12-10T22:40:57+00:00"
+}
