@@ -1,1 +1,27 @@
-[]
+[
+ {
+  "seen": "2026-12-12",
+  "url": "https://www.youtube.com/watch?v=dnVAmM6iq6o",
+  "title": "Swatting threat prompts delayed start at Otsego Local Schools; individual in custody",
+  "why": "location missing",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "The title reports a swatting threat that delayed the start of school at Otsego Local Schools, with an individual taken into custody, though no article text is available.",
+   "date": "2026-12-11",
+   "target": "Otsego Local Schools",
+   "role": "School district",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [],
+   "party": "",
+   "description": "A swatting threat caused a delayed start at Otsego Local Schools and an individual was reported in custody.",
+   "city": "",
+   "state": "OH",
+   "country": "United States",
+   "perp_status": "Arrested / charged",
+   "wave": null,
+   "groups": []
+  }
+ }
+]
