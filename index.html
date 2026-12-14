@@ -37,6 +37,9 @@ nav.top .wrap{display:flex;gap:6px 22px;align-items:center;padding:10px max(5vw,
 nav.top b{font-family:"Inter Tight";font-size:17px;margin-right:auto;display:flex;align-items:center;gap:8px}
 nav.top b i{width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 25%,transparent)}
 nav.top a{text-decoration:none;font-size:14.5px;color:var(--ink2);padding:6px 0}nav.top a:hover{color:var(--ink)}
+nav.top a[aria-current=page]{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px var(--red)}
+html[data-view=arrests] .v-main{display:none}html:not([data-view=arrests]) .v-arrests{display:none}
+.v-arrests{min-height:70vh}
 .hero h1{font-size:clamp(32px,4.6vw,52px);max-width:22ch}
 .hero p.lede{font-size:17px;max-width:68ch;margin:.2em 0 1.4em}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:2px solid var(--ink)}
@@ -46,9 +49,9 @@ nav.top a{text-decoration:none;font-size:14.5px;color:var(--ink2);padding:6px 0}
 .lang{max-width:68ch;margin:0 0 1.6em;padding:12px 16px;border-left:4px solid var(--red);background:var(--bg2);border-radius:0 8px 8px 0;font-size:15.5px}
 .lang b{font-family:"Inter Tight";font-size:16.5px}
 </style>
-<nav class="top"><div class="wrap"><b><i></i>Swatting Tracker</b><a href="#map">Map</a><a href="#places">By location</a><a href="#caught">Arrests</a><a href="#patterns">Patterns</a><a href="#about">About the data</a></div></nav>
+<nav class="top"><div class="wrap"><b><i></i>Swatting Tracker</b><a href="#map">Map</a><a href="#places">By location</a><a href="#patterns">Patterns</a><a href="#caught" id="tabArrests">Arrests</a><a href="#about">About the data</a></div></nav>
 
-<header class="band hero"><div class="wrap">
+<header class="band hero v-main"><div class="wrap">
 <h1 id="headline">False emergency calls sent armed police to schools, officials and homes across North America</h1>
 <p class="lede" id="lede">Loading the incident log…</p>
 <aside class="lang"><b>Swatting is not a prank or a hoax.</b> Those words make it sound harmless. Every swatting call sends armed officers to a real place, expecting violence. It puts the people inside, the responding officers and bystanders in danger, and it has gotten people killed. Students lose school days, families are held at gunpoint in their own homes, and emergency lines are tied up when real help is needed. It is a crime, and this tracker treats it as one.</aside>
@@ -81,15 +84,18 @@ nav.top a{text-decoration:none;font-size:14.5px;color:var(--ink2);padding:6px 0}
 .foreign{margin-top:10px;font-size:14px}
 .foreign button{background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;color:inherit;min-height:32px}
 </style>
-<section class="band" id="map"><div class="wrap">
+<section class="band v-main" id="map"><div class="wrap">
 <h2>Click the map to open an area's incidents</h2>
 <p class="muted" style="max-width:70ch;margin-top:0">Each red dot is a town or county in the US or Canada; bigger dots mean more incidents. Click a dot for that place, or a state or province for everything in it. Scroll or use the buttons to zoom. The filters apply to the map, the list and the charts.</p>
 <div class="filters" id="filters">
 <div id="chips"></div>
 <select id="fyear" aria-label="Year"><option value="">All years</option></select>
 <select id="fstatus" aria-label="Arrest status"><option value="">Any outcome</option><option value="arr">Arrested or charged</option><option value="link">Linked to a federal case</option><option value="claim">Claimed by a group</option></select>
+<select id="fmethod" aria-label="How the threat was made"><option value="">Any method</option><option value="Phone">Phone call</option><option value="Email">Email</option><option value="Online Message">Online message</option></select>
+<select id="fthreat" aria-label="What was claimed"><option value="">Any threat</option><option value="Shooting Threat">Shooting threat</option><option value="Bomb Threat">Bomb threat</option><option value="Hostage Threat">Hostage threat</option><option value="Suicide Threat">Suicide threat</option></select>
 <input id="fq" type="search" placeholder="Search target, town or keyword" aria-label="Search incidents">
 </div>
+<p class="small muted" id="tagnote" style="margin:-6px 0 14px;max-width:70ch" hidden></p>
 <div class="mapgrid">
 <div>
 <div class="mapbox" id="mapbox"><svg id="svg" viewBox="0 0 975 640" role="img" aria-label="Map of incidents by place"><g id="g"><g id="states"></g><g id="dots"></g></g></svg>
@@ -127,10 +133,11 @@ nav.top a{text-decoration:none;font-size:14.5px;color:var(--ink2);padding:6px 0}
 .city{margin:0 0 10px 34px}.city h3{font-size:16px;margin:10px 0 0;color:var(--ink2);font-weight:600}
 @media(max-width:600px){.city{margin-left:8px}}
 </style>
-<section class="band" id="places" style="background:var(--bg2)"><div class="wrap">
+<section class="band v-main" id="places" style="background:var(--bg2)"><div class="wrap">
 <div class="head"><h2>Every incident, by location</h2><span class="muted small" id="pcount"></span></div>
-<p class="muted" style="max-width:70ch;margin-top:0">Grouped by state or province, then town. Open a state to see each incident with its news coverage.</p>
+<p class="muted" style="max-width:70ch;margin-top:0">Grouped by state or province, then town, starting with the ten that have the most incidents. Open one to see each incident with its news coverage.</p>
 <div id="groups"></div>
+<button id="pmore" class="chip" style="margin-top:14px" aria-expanded="false" hidden></button>
 </div></section>
 
 <style>
@@ -144,7 +151,7 @@ table.t td{border-bottom:1px solid var(--line);padding:10px 10px 10px 0;vertical
 table.t td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .nowrap{white-space:nowrap}
 </style>
-<section class="band" id="caught"><div class="wrap">
+<section class="band v-arrests" id="caught"><div class="wrap">
 <h2 id="caughtTitle">Who has been caught</h2>
 <p class="muted" style="max-width:72ch;margin-top:0" id="caughtLede"></p>
 <h3>Major prosecutions</h3>
@@ -171,7 +178,7 @@ table.t td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:no
 .hrow .v{text-align:right;font-variant-numeric:tabular-nums}
 .tip{position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .12s}
 </style>
-<section class="band" id="patterns"><div class="wrap">
+<section class="band v-main" id="patterns"><div class="wrap">
 <h2>Patterns in the calls</h2>
 <p class="muted" style="max-width:72ch;margin-top:0">These charts follow the filters above. Hover or tap a bar for its numbers.</p>
 <ul class="find" id="findings"></ul>
@@ -201,7 +208,7 @@ footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);font-size:13.
 <p>Places were matched to town, county or state from the written location. Points marked at a state's center (about 50 incidents) only had a state recorded.</p>
 </div>
 <div>
-<p><b>Categories.</b> Each incident gets one main type: School (K-12 and colleges), Political / government (officials, courthouses, polling places, political commentators), Private individual, Public place / business, Streamer / online creator, Celebrity / public figure, Religious, or Other. Threat and method tags come from the original log and are only filled in for some incidents.</p>
+<p><b>Categories.</b> Each incident gets one main type: School (K-12 and colleges), Political / government (officials, courthouses, polling places, political commentators), Private individual, Public place / business, Streamer / online creator, Celebrity / public figure, Religious, or Other. Method and threat tags (phone, email, bomb threat, shooting threat and so on) come from the original log, from keyword matching on incident descriptions, and from the automatic updater. They are recorded for only some incidents, so filtering by them leaves out incidents with no tag.</p>
 <p><b>Privacy.</b> Private people who were swatted are shown only as "Private residence" with street details removed. Names of minors and of suspects in private cases are left out; follow the article links for what police released.</p>
 <p><b>Arrest links.</b> "Linked to a federal case" means the incident falls in a wave that federal prosecutors charged, but court filings don't list every target, so the link is likely, not confirmed.</p>
 </div>
@@ -223,7 +230,7 @@ const $=id=>document.getElementById(id);
 const fd=(y,m,d)=>new Date(y,m-1,d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
 const fmtD=(o)=>{const [y,m,d]=o.date.split('-').map(Number);if(!o.date_approx)return fd(y,m,d);const r=[...o.date_text.matchAll(/(\d{1,2})-(\d{1,2})-(\d{4})/g)];if(r.length>=2)return fd(+r[0][3],+r[0][1],+r[0][2])+' – '+fd(+r[1][3],+r[1][1],+r[1][2]);if(r.length===1&&/charg/i.test(o.date_text))return 'Charged '+fd(+r[0][3],+r[0][1],+r[0][2]);if(r.length===1&&/reported/i.test(o.date_text))return 'Reported '+fd(+r[0][3],+r[0][1],+r[0][2]);return new Date(y,m-1,1).toLocaleDateString('en-US',{month:'short',year:'numeric'})};
 const regionName=o=>o.country!=='United States'?(o.region?o.region+', ':'')+o.country:(STN[o.state]||o.region||'Location not recorded');
-let ALL=[],CASES={},F={cats:new Set(CATS),year:'',status:'',q:''},SEL=null;
+let ALL=[],CASES={},F={cats:new Set(CATS),year:'',status:'',method:'',threat:'',q:''},SEL=null;
 const tip=$('tip');
 function showTip(e,html){tip.innerHTML=html;tip.style.opacity=1;const x=Math.min(e.clientX+14,innerWidth-270);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'}
 function hideTip(){tip.style.opacity=0}
@@ -234,6 +241,8 @@ function pass(o){
  if(F.status==='arr'&&o.perp_status!=='Arrested / charged')return false;
  if(F.status==='link'&&!o.case)return false;
  if(F.status==='claim'&&o.perp_status!=='Claimed / attributed to a group')return false;
+ if(F.method&&!o.tags.includes(F.method))return false;
+ if(F.threat&&!o.tags.includes(F.threat))return false;
  if(F.q){const h=(o.target+' '+o.role+' '+o.place+' '+o.region+' '+o.description+' '+o.category+' '+o.tags.join(' ')).toLowerCase();if(!h.includes(F.q))return false}
  return true}
 
@@ -266,7 +275,7 @@ function filters(){
  $('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const c=b.dataset.c;
   if(F.cats.size===CATS.length){F.cats=new Set([c])}else if(F.cats.has(c)){F.cats.delete(c);if(!F.cats.size)F.cats=new Set(CATS)}else F.cats.add(c);
   document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',F.cats.has(x.dataset.c)));update()});
- $('fyear').onchange=e=>{F.year=e.target.value;update()};$('fstatus').onchange=e=>{F.status=e.target.value;update()};
+ $('fyear').onchange=e=>{F.year=e.target.value;update()};$('fstatus').onchange=e=>{F.status=e.target.value;update()};$('fmethod').onchange=e=>{F.method=e.target.value;update()};$('fthreat').onchange=e=>{F.threat=e.target.value;update()};
  let t;$('fq').oninput=e=>{clearTimeout(t);t=setTimeout(()=>{F.q=e.target.value.trim().toLowerCase();update()},180)}}
 
 /* ---------- map ---------- */
@@ -319,11 +328,13 @@ function panel(){
 
 /* ---------- list by location ---------- */
 function groupsList(d){
- const g=d3.groups(d,o=>o.country==='United States'?(o.state?STN[o.state]||o.state:'Location not recorded'):regionName(o)).sort((a,b)=>b[1].length-a[1].length);
- const max=g.length?g[0][1].length:1;
+ const g=d3.groups(d,o=>o.country==='United States'?(o.state?STN[o.state]||o.state:'Location not recorded'):regionName(o)).sort((a,b)=>(a[0]==='Location not recorded')-(b[0]==='Location not recorded')||b[1].length-a[1].length);
+ const max=d3.max(g,x=>x[1].length)||1;
  const open=new Set([...document.querySelectorAll('.sgroup[open]')].map(x=>x.dataset.s));
  $('pcount').textContent=`${d.length} incidents in ${g.length} states, provinces and countries`;
- $('groups').innerHTML=g.map(([s,v])=>{
+ const shown=groupsList.all?g:g.slice(0,10);
+ $('pmore').hidden=g.length<=10;$('pmore').textContent=groupsList.all?'Show only the top 10':`Show all ${g.length} places`;$('pmore').setAttribute('aria-expanded',groupsList.all?'true':'false');
+ $('groups').innerHTML=shown.map(([s,v])=>{
   const cities=d3.groups(v,o=>o.place||'Place not specified').sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));
   return `<details class="sgroup" data-s="${esc(s)}"${open.has(s)||F.q&&g.length<=3?' open':''}><summary><strong>${esc(s)}</strong><span class="bar"><span style="width:${(100*v.length/max).toFixed(1)}%"></span></span><em>${v.length}</em></summary><div class="body"></div></details>`}).join('');
  document.querySelectorAll('.sgroup').forEach(el=>{const fill=()=>{if(el.open&&!el.querySelector('.city')){const v=g.find(x=>x[0]===el.dataset.s)[1];
@@ -337,7 +348,7 @@ function caught(d){
  $('cases').innerHTML=Object.entries(CASES).map(([k,c])=>{const n=ALL.filter(o=>o.case===k).length;return `<div class="case" id="case-${esc(k)}"><h3>${esc(c.name)}</h3><div class="st2">${esc(c.status)}</div><p>${esc(c.summary)}</p><p class="small muted">${c.not_attached?'Not tied to specific rows in this log.':`${n} incident${n===1?'':'s'} in this log ${n===1?'is':'are'} linked.`}</p><div class="links small">${c.links.map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.source)} ↗</a>`).join(' · ')}</div></div>`}).join('');
  const showAll=caught.all||arr.length<=15;$('more').hidden=showAll;$('more').textContent=`Show all ${arr.length} incidents with an arrest`;
  $('arrests').tBodies[0].innerHTML=arr.length?(showAll?arr:arr.slice(0,15)).map(o=>{const ls=[...o.perp_links,...o.links].slice(0,3).map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.source)}</a>`).join('<br>');
-  return `<tr><td class="nowrap">${esc(fmtD(o))}</td><td><b>${esc(o.target)}</b><br><span class="small muted">${esc(o.category)}</span></td><td>${esc(o.place||regionName(o))}</td><td>${esc(o.perp_note)}</td><td class="small">${ls}</td></tr>`}).join(''):'<tr><td colspan="5" class="muted">No arrests match the current filters.</td></tr>'}
+  return `<tr><td class="nowrap">${esc(fmtD(o))}</td><td><b>${esc(o.target)}</b><br><span class="small muted">${esc(o.category)}</span></td><td>${esc(o.place||regionName(o))}</td><td>${esc(o.perp_note)}</td><td class="small">${ls}</td></tr>`}).join(''):'<tr><td colspan="5" class="muted">No arrests recorded.</td></tr>'}
 
 /* ---------- charts ---------- */
 function hbars(el,rows,max,opt={}){$(el).innerHTML=rows.length?rows.map(r=>`<div class="hrow" data-t="${esc(r.tip||'')}"><span>${esc(r.label)}</span><span class="track">${(r.parts||[{v:r.v,k:r.k}]).map(p=>`<span style="width:${(100*p.v/max).toFixed(2)}%;--k:${p.k||'var(--c1)'}"></span>`).join('')}</span><span class="v">${esc(r.text??r.v)}</span></div>`).join(''):'<p class="muted small">Nothing matches the filters.</p>';
@@ -351,6 +362,7 @@ function timeline(d){
  $('tllegend').innerHTML=cats.map(c=>`<span class="tag" style="--k:${CK[c]}"><i></i>${esc(c)}</span>`).join('');
  $('tlsub').textContent='Shaded months (Aug 2025 – May 2026): logging was paused, so these were filled in afterwards from a news search. Counts there are likely lower than the true number.';
  const draw=()=>{const W=box.clientWidth,H=box.clientHeight,ml=34,mb=26,mt=8,iw=W-ml-6,ih=H-mb-mt,bw=iw/months.length;
+  if(W<80||H<80)return; /* chart is hidden (Arrests tab open): skip until it is visible again */
   const tot=months.map(mo=>cats.reduce((s,c)=>s+(roll.get(mo)?.get(c)||0),0)),mx=Math.max(5,d3.max(tot));
   const yS=d3.scaleLinear().domain([0,mx]).nice().range([ih,0]),ticks=yS.ticks(4);
   let s=`<g transform="translate(${ml},${mt})">`+ticks.map(t=>`<line x1="0" x2="${iw}" y1="${yS(t)}" y2="${yS(t)}" stroke="var(--line)"/><text x="-6" y="${yS(t)+4}" text-anchor="end" font-size="11" fill="var(--ink2)">${t}</text>`).join('');
@@ -370,7 +382,7 @@ function charts(d){
  hbars('cats',cats.map(([c,v])=>{const subs=d3.rollups(v,x=>x.length,o=>o.subcategory).sort((a,b)=>b[1]-a[1]).map(([s,k])=>`${s}: ${k}`).join(', ');return{label:c,v:v.length,k:CK[c],text:Math.round(100*v.length/n)+'%',tip:`${c}: ${v.length} incidents. ${subs}`}}),cmax);
  const tagged=d.filter(o=>o.tags.length),tc=d3.rollups(tagged.flatMap(o=>o.tags),v=>v.length,t=>t).sort((a,b)=>b[1]-a[1]).filter(x=>x[0]!=='Extortion');
  $('threatsub').textContent=`Only ${tagged.length} of ${d.length} incidents have these tags recorded, so read them as proportions of tagged incidents`;
- hbars('threats',tc.map(([t,v])=>({label:t,v,k:/Phone|Email/.test(t)?'var(--c7)':t==='Mass Swat'?'var(--c4)':'var(--c2)',tip:`${t}: ${v} of ${tagged.length} tagged incidents`})),tc.length?tc[0][1]:1);
+ hbars('threats',tc.map(([t,v])=>({label:t,v,k:/Phone|Email|Online/.test(t)?'var(--c7)':t==='Mass Swat'?'var(--c4)':'var(--c2)',tip:`${t}: ${v} of ${tagged.length} tagged incidents`})),tc.length?tc[0][1]:1);
  const days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],exact=d.filter(o=>!o.date_approx);
  const wd=days.map((dn,i)=>{const v=exact.filter(o=>{const [y,m,dd]=o.date.split('-').map(Number);return (new Date(y,m-1,dd).getDay()+6)%7===i});const sc=v.filter(o=>o.category==='School').length;return{label:dn,v:v.length,parts:[{v:sc,k:CK.School},{v:v.length-sc,k:'var(--c8)'}],tip:`${dn}: ${v.length} incidents, ${sc} at schools`}});
  hbars('weekday',wd,d3.max(wd,r=>r.v)||1);$('weekday').insertAdjacentHTML('afterbegin',`<div class="legend"><span class="tag" style="--k:${CK.School}"><i></i>School</span><span class="tag" style="--k:var(--c8)"><i></i>Everything else</span></div>`);
@@ -396,11 +408,25 @@ function charts(d){
  if(arrN)f.push([`Arrests mostly come from school cases`,`${schArr} of the ${arrN} incidents with an arrest were school threats, often by students. Coordinated attacks on officials and streamers were rarely solved, and the solved ones were federal cases against online groups.`]);
  $('findings').innerHTML=f.map(([a,b])=>`<li><b>${esc(a)}</b>${esc(b)}</li>`).join('')}
 
-$('more').onclick=()=>{caught.all=true;caught(ALL.filter(pass))};
-function update(){const d=ALL.filter(pass);mapDraw(d);panel();groupsList(d);caught(d);charts(d)}
+$('more').onclick=()=>{caught.all=true;caught(ALL)};
+$('pmore').onclick=()=>{groupsList.all=!groupsList.all;groupsList(ALL.filter(pass))};
+const METHODS=new Set(['Phone','Email','Online Message']),THREATS=new Set(['Shooting Threat','Bomb Threat','Hostage Threat','Suicide Threat']);
+function tagNote(){const el=$('tagnote');if(!F.method&&!F.threat){el.hidden=true;return}
+ const n=ALL.filter(o=>o.tags.some(t=>METHODS.has(t)||THREATS.has(t))).length;
+ el.textContent=`Method and threat tags are recorded for ${n} of ${ALL.length} incidents, so these filters leave out incidents with no tag.`;el.hidden=false}
+
+/* ---------- tabs: the Arrests tab lives at #caught; everything else is the main page ---------- */
+function route(){
+ const h=location.hash,v=(h==='#caught'||h.startsWith('#case-'))?'arrests':'main';
+ document.documentElement.dataset.view=v;
+ document.title=v==='arrests'?'Arrests | Swatting Incident Tracker':'Swatting Incident Tracker';
+ const tab=$('tabArrests');if(v==='arrests')tab.setAttribute('aria-current','page');else tab.removeAttribute('aria-current');
+ requestAnimationFrame(()=>{const t=h.length>1&&h!=='#caught'?document.getElementById(decodeURIComponent(h.slice(1))):null;if(t)t.scrollIntoView();else scrollTo(0,0)})}
+addEventListener('hashchange',route);route();
+function update(){const d=ALL.filter(pass);mapDraw(d);panel();groupsList(d);caught(ALL);charts(d);tagNote()}
 
 Promise.all([fetch('data.json').then(r=>r.json()),fetch('regions.json').then(r=>r.json())]).then(([data,us])=>{
- ALL=data.incidents;CASES=data.cases;header();filters();mapInit(us);update();
+ ALL=data.incidents;CASES=data.cases;header();filters();mapInit(us);update();route();
  $('foot').textContent=`${ALL.length} incidents. Built from the swatting tracker sheet; news links go to the original reporting.`;
 }).catch(err=>{$('lede').textContent='The incident data could not load. If you opened this file directly from your computer, view it through GitHub Pages instead. ('+err.message+')'});
 }

@@ -51,6 +51,9 @@ GEOCODER_UA = os.environ.get("GEOCODER_UA", "swatting-tracker-updater (GitHub Ac
 UA = {"User-Agent": "Mozilla/5.0 (compatible; SwattingTrackerBot/1.0)"}
 
 CONF_RANK = {"low": 0, "medium": 1, "high": 2}
+# Tags the site can filter on. METHOD = how the call or threat was made; THREAT = what was claimed.
+METHOD_TAGS = ["Phone", "Email", "Online Message"]
+THREAT_TAGS = ["Shooting Threat", "Bomb Threat", "Hostage Threat", "Suicide Threat"]
 PERP_STATUSES = ["Arrested / charged", "Suspect information",
                  "Claimed / attributed to a group", "No arrest found"]
 PERP_RANK = {s: i for i, s in enumerate(reversed(PERP_STATUSES), start=1)}
@@ -218,7 +221,10 @@ JSON fields:
 - role: a few words describing the target (e.g. "Zoo", "US GA Representative"); "" if none.
 - category: one of {schema["categories"]}
 - subcategory: must match the category: {pairs}
-- tags: zero or more of {schema["tags"]}
+- tags: zero or more of {schema["tags"]}. Whenever the article says so, include BOTH how the call or threat
+  was made ({METHOD_TAGS}) AND what was claimed ({THREAT_TAGS}). A "false report of a shooting" is
+  "Shooting Threat"; a call to 911 is "Phone"; a threat sent by email is "Email". Only tag what the article
+  actually states; leave a tag out when it does not say.
 - party: "R", "D" or "" (only for elected officials whose party the article states)
 - description: at most one plain sentence of context, no names of private people or suspects
 - city, state (US state or Canadian province as a 2-letter code; "" elsewhere), country (full English name)
@@ -430,7 +436,7 @@ def main():
     schema = {
         "categories": sorted({i["category"] for i in incidents}),
         "pairs": {},
-        "tags": sorted({t for i in incidents for t in i["tags"]}),
+        "tags": sorted({t for i in incidents for t in i["tags"]} | set(METHOD_TAGS) | set(THREAT_TAGS)),
         "waves": data.get("waves", []),
         "groups": sorted({g for i in incidents for g in i["groups"]}),
     }

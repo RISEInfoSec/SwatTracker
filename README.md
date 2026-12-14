@@ -19,7 +19,7 @@ GitHub Pages then republishes the site.
 5. **Test it:** Actions tab > "Update swatting tracker" > Run workflow, with *dry run* ticked.
    Read the log, then run it again with dry run off.
 
-After that it runs daily at 11:17 UTC. A failed run (bad password, API outage) shows up in the
+After that it runs daily at 11:17 UTC, adds new incidents to `data.json`, and then adds the same incidents to the Google Sheet (see below). A failed run (bad password, API outage) shows up in the
 Actions tab and GitHub emails you.
 
 ## What it will and won't publish
@@ -48,3 +48,40 @@ Actions tab and GitHub emails you.
 - Undo a bad update: revert the commit (`git revert <sha>`) and Pages republishes the old data.
 - If the site doesn't refresh after a bot commit, set Pages to deploy from the branch (not from
   "GitHub Actions"), or give the workflow a personal access token instead of `github.token`.
+
+## Google Sheet sync
+
+After each update, `scripts/sync_sheet.py` adds any incident that is not in the Google Sheet yet as a new row,
+inserted in date order. It never edits or deletes an existing row, so hand-written notes, quotes and archive
+marks are safe. The sheet itself is the record of what has been synced: the first run adds every incident that is
+missing, and later runs add only the day's new ones. Rows are matched by news link, then by date and name.
+
+One-time setup:
+
+1. In Google Cloud Console, create a project, enable the **Google Sheets API**, create a **service account** and
+   download its **JSON key**. This is free.
+2. **Share the sheet** with the service account's email address (Editor).
+3. Add two repository secrets: `GOOGLE_SERVICE_ACCOUNT_JSON` (the whole key file) and `SHEET_ID`
+   (the id between `/d/` and `/edit` in the sheet's URL).
+4. The tab name is set in the workflow (`SHEET_TAB: Sheet1`). Change it there if the tab is renamed.
+
+Run the workflow with *dry run* ticked first. The log says how many rows it would add and where, and changes nothing.
+The script stops without writing if row 2 of the tab does not start with "Date of Incident".
+
+Columns it fills: date, victim name (people only), short description, incident description, location, state,
+country (non-US only), party, school, links, type, perpetrator note. Quotes and the "not archived" column are left
+blank for you. Rows are written as plain text.
+
+## Filters and tags
+
+The map section has two extra filters: **how the threat was made** (phone, email, online message) and **what was
+claimed** (shooting, bomb, hostage, suicide). New incidents are tagged by Claude when the article states it.
+
+To tag older incidents, run **Actions > Backfill incident tags**. With "Also read articles with Claude" off it
+uses keyword rules only (free, conservative, never changes an incident that already has tags). With it on, Claude
+reads the article for incidents still untagged; this uses API credits, so start with a small batch.
+
+## Arrests tab
+
+The arrests table and the prosecutions now live on their own tab (`#caught`). That tab always shows everything
+and ignores the filters on the main page.
