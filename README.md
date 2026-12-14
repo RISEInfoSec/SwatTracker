@@ -85,3 +85,21 @@ reads the article for incidents still untagged; this uses API credits, so start 
 
 The arrests table and the prosecutions now live on their own tab (`#caught`). That tab always shows everything
 and ignores the filters on the main page.
+
+## Fuller descriptions
+
+Many older descriptions are short or blank. **Actions > Backfill incident descriptions** reads each incident's news
+article and writes a short factual summary (one or two sentences, about 220 characters) into `description`. Your original text is kept in
+`description_original`. It uses API credits, so start with a small batch (the default is 25 articles) and check the
+cost in the Console, then raise the number.
+
+- It only touches non-private incidents with a link and a description shorter than 120 characters (change this in the
+  run form, or tick "redo every non-private incident").
+- Private-residence incidents are never changed.
+- The summary never names private people, minors or suspects, and gives no street addresses. If the article is not
+  clearly about that incident, the description is left as it was.
+- Progress is saved in `_tracker/description_backfill.json`, so repeated runs continue where the last one stopped.
+- New incidents found by the daily updater get the same kind of short, informative description automatically.
+- Descriptions stay short on purpose, so the site cards do not get crowded.
+- The Google Sheet sync only adds new rows. Rows already in the sheet keep your own text; rows it adds later use the
+  site's description.
