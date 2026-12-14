@@ -226,7 +226,9 @@ JSON fields:
   "Shooting Threat"; a call to 911 is "Phone"; a threat sent by email is "Email". Only tag what the article
   actually states; leave a tag out when it does not say.
 - party: "R", "D" or "" (only for elected officials whose party the article states)
-- description: at most one plain sentence of context, no names of private people or suspects
+- description: one or two short plain sentences, at most 220 characters, past tense: what was reported, how it was
+  made if the article says (phone call, email, online message), and how police responded or the outcome. Keep it brief
+  and only state facts the article gives. No names of private people, minors or suspects, and no street addresses.
 - city, state (US state or Canadian province as a 2-letter code; "" elsewhere), country (full English name)
 - perp_status: null, or one of {PERP_STATUSES}. Use "Arrested / charged" only if the article says an
   arrest or charge was made for THIS incident.
@@ -321,6 +323,16 @@ def to_date(s):
         return None
 
 
+def fit_text(text, n):
+    """Trim to at most n characters, ending on a sentence boundary when there is one."""
+    t = re.sub(r"\s+", " ", (text or "")).strip()
+    if len(t) <= n:
+        return t
+    cut = t[:n]
+    last = max(cut.rfind(". "), cut.rfind("? "), cut.rfind("! "))
+    return cut[:last + 1] if last > n // 3 else cut.rstrip() + "…"
+
+
 def build_incident(m, item, schema, today):
     """Turn model output into a record, or return (None, reason) if it must be reviewed by a human."""
     cat, sub = m.get("category"), m.get("subcategory")
@@ -371,7 +383,7 @@ def build_incident(m, item, schema, today):
         "target": target,
         "role": "" if private else (m.get("role") or "").strip()[:80],
         "category": cat, "subcategory": sub, "tags": tags, "party": party,
-        "description": "" if private else (m.get("description") or "").strip()[:220],
+        "description": "" if private else fit_text(m.get("description"), 220),
         "place": place, "state": st, "region": region or "", "country": country,
         "_city": city,
         "links": [link],
