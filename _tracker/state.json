@@ -115,7 +115,47 @@
   "https://youtube.com/watch?v=hQzeTo0GIYw": {
    "d": "2026-12-13",
    "r": "rejected"
+  },
+  "https://14news.com/2026/12/13/usi-report-active-shooter-campus-unfounded-all-clear-given": {
+   "d": "2026-12-14",
+   "r": "rejected"
+  },
+  "https://14news.com/video/2026/12/13/unfounded-active-shooter-report-usi-was-swatting-call-sheriffs-office-says": {
+   "d": "2026-12-14",
+   "r": "added"
+  },
+  "https://sfgate.com/news/bayarea/article/petaluma-20-year-old-sebastopol-man-arrested-for-22578708.php": {
+   "d": "2026-12-14",
+   "r": "added"
+  },
+  "https://connecticut.news12.com/15-years-after-bridgeport-cannibal-killing-victims-family-fears-for-safety-following-release": {
+   "d": "2026-12-14",
+   "r": "rejected"
+  },
+  "https://mapleridgenews.com/2026/12/11/breaking-7-delta-high-schools-in-hold-and-secure-after-suspected-swatting-calls": {
+   "d": "2026-12-14",
+   "r": "added"
+  },
+  "https://coastalabc.com/news/local/westerly-police-investigate-bomb-threat-at-public-library?teaserSource=trending": {
+   "d": "2026-12-14",
+   "r": "added"
+  },
+  "https://dailyvoice.com/article/angel-cortez-sanchez-convicted-of-child-rape-in-pa": {
+   "d": "2026-12-14",
+   "r": "rejected"
+  },
+  "https://ktbs.com/news/national/ct-arrest-in-fake-ai-gunman-photo-at-quinnipiac/video_fccac660-467b-5c7c-a7fc-a050a96ceb7e.html": {
+   "d": "2026-12-14",
+   "r": "rejected"
+  },
+  "https://newswav.com/article/social-media-claims-prompt-police-probe-into-alleged-slapping-incident-in-p-A2612_U4iaWn": {
+   "d": "2026-12-14",
+   "r": "rejected"
+  },
+  "https://coastalabc.com/news/local/westerly-police-investigate-bomb-threat-at-public-library": {
+   "d": "2026-12-14",
+   "r": "merged"
   }
  },
- "last_run": "2026-12-13T02:53:00+00:00"
+ "last_run": "2026-12-14T02:29:34+00:00"
 }
