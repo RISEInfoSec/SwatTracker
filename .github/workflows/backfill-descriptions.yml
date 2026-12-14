@@ -1,0 +1,71 @@
+name: Backfill incident descriptions
+
+# Manual only. Rewrites short or empty descriptions from each incident's news article.
+# Uses Anthropic API credits, so start with a small batch and check the cost in the Console.
+# Private-residence incidents are never changed. Original text is kept in description_original.
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_articles:
+        description: "Max articles to read this run"
+        default: "25"
+      min_length:
+        description: "Rewrite descriptions shorter than this many characters"
+        default: "120"
+      redo_all:
+        description: "Redo every non-private incident, not just short ones"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Preview only (read nothing, change nothing)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tracker-update
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - run: pip install -r scripts/requirements.txt
+
+      - name: Rewrite descriptions
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MAX_ARTICLES: ${{ inputs.max_articles || '25' }}
+          MIN_LENGTH: ${{ inputs.min_length || '120' }}
+          REDO_ALL: ${{ inputs.redo_all && '1' || '0' }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: |
+          args="--max $MAX_ARTICLES --min-length $MIN_LENGTH"
+          [ "$REDO_ALL" = "1" ] && args="$args --all"
+          [ "$DRY_RUN" = "1" ] && args="$args --dry-run"
+          python scripts/backfill_descriptions.py $args
+
+      - name: Commit
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name  "swatting-tracker-bot"
+          git config user.email "swatting-tracker-bot@users.noreply.github.com"
+          git add data.json _tracker
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit -m "Backfill incident descriptions"
+            git push
+          fi
