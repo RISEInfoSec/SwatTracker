@@ -155,7 +155,47 @@
   "https://coastalabc.com/news/local/westerly-police-investigate-bomb-threat-at-public-library": {
    "d": "2026-12-14",
    "r": "merged"
+  },
+  "https://patch.com/california/petaluma/20-year-old-north-bay-man-accused-making-swatting-call-arrested": {
+   "d": "2026-12-15",
+   "r": "added"
+  },
+  "https://nypost.com/2026/12/13/us-news/quinnipiac-student-allegedly-created-ai-generated-photo-of-gunman-during-campus-lockdown": {
+   "d": "2026-12-15",
+   "r": "rejected"
+  },
+  "https://universityherald.com/articles/80790/20261214/former-quinnipiac-student-charged-over-ai-generated-fake-gunman-photo-during-campus-swatting.htm": {
+   "d": "2026-12-15",
+   "r": "rejected"
+  },
+  "https://nhregister.com/news/article/quinnipiac-swatting-ai-gunman-photo-warrant-22580035.php": {
+   "d": "2026-12-15",
+   "r": "rejected"
+  },
+  "https://hoodline.com/2026/12/sebastopol-man-20-accused-of-faking-petaluma-hostage-call-that-locked-down-a-neighborhood": {
+   "d": "2026-12-15",
+   "r": "merged"
+  },
+  "https://facebook.com/officialbenshapiro/photos/gov-ron-desantis-swatted-down-a-poll-showing-him-leading-sen-rick-scott-r-fl-751/1926593655488596": {
+   "d": "2026-12-15",
+   "r": "rejected"
+  },
+  "https://patch.com/rhode-island/westerly/threat-bomb-westerly-public-library-hoax-town-says": {
+   "d": "2026-12-15",
+   "r": "merged"
+  },
+  "https://newsbreak.com/katy-tx/crime/4563-591_1797197302_gopgltia-officers-respond-to-suspected-hoax-emergency-call": {
+   "d": "2026-12-15",
+   "r": "pending"
+  },
+  "https://youtube.com/watch?v=WXU6jNJCoto": {
+   "d": "2026-12-15",
+   "r": "rejected"
+  },
+  "https://dailyvoice.com/article/vehicle-flips-along-route-208-in-fair-lawn-overnight": {
+   "d": "2026-12-15",
+   "r": "rejected"
   }
  },
- "last_run": "2026-12-14T15:50:58+00:00"
+ "last_run": "2026-12-15T08:40:01+00:00"
 }

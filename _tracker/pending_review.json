@@ -23,5 +23,30 @@
    "wave": null,
    "groups": []
   }
+ },
+ {
+  "seen": "2026-12-15",
+  "url": "https://www.newsbreak.com/katy-tx/crime/4563-591_1797197302_gopgltia-officers-respond-to-suspected-hoax-emergency-call",
+  "title": "Officers respond to suspected hoax emergency call, Katy TX - NewsBreak",
+  "why": "confidence low",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "low",
+   "reason": "The alert snippet describes officers responding to a possible swatting call at a Katy, TX home, but the article body has almost no detail.",
+   "date": "2026-12-13",
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [],
+   "party": "",
+   "description": "Officers in Katy responded to a suspected hoax emergency call described as possible swatting. The homeowner gave verbal consent for officers to sweep the home.",
+   "city": "Katy",
+   "state": "TX",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": []
+  }
  }
 ]
