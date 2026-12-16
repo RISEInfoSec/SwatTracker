@@ -48,5 +48,197 @@
    "wave": null,
    "groups": []
   }
+ },
+ {
+  "seen": "2026-12-16",
+  "url": "https://www.youtube.com/watch?v=KhGzzfgcBzc",
+  "title": "Police: No explosive device found after threat to Dixon High School - YouTube",
+  "why": "location missing",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "Snippet says police called an anonymous bomb threat call to Dixon High School a swatting incident and fake, with no explosive found.",
+   "date": null,
+   "target": "Dixon High School",
+   "role": "High school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Bomb Threat",
+    "Phone"
+   ],
+   "party": "",
+   "description": "An anonymous call reported that bombs had been placed at Dixon High School. Police said it was a fake swatting call and found no explosive device.",
+   "city": "",
+   "state": "",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-16",
+  "url": "https://www.pressdemocrat.com/2026/12/15/sebastopol-man-charged-in-petaluma-swatting-case-involving-false-shooting-report/",
+  "title": "Sebastopol man charged in Petaluma swatting case involving false shooting report",
+  "why": "confidence medium",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "The alert snippet reports an arrest on Dec. 8 in a Petaluma swatting case involving a false shooting report, but the article body is empty so the incident date and target are unclear.",
+   "date": null,
+   "target": "Unknown",
+   "role": "",
+   "category": "Other / unclear",
+   "subcategory": "Unclear",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A false shooting report in Petaluma, commonly known as swatting, led to an arrest on Dec. 8 according to Petaluma Police. The article text was unavailable, so other details are unclear.",
+   "city": "Petaluma",
+   "state": "CA",
+   "country": "United States",
+   "perp_status": "Arrested / charged",
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-16",
+  "url": "https://www.mystateline.com/news/local-news/dixon-high-school-bomb-threat/",
+  "title": "Dixon High School bomb threat believed to be ' swatting ,' police say - MyStateline",
+  "why": "confidence medium",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "Police said a bomb threat at Dixon High School on Monday appeared to be a swatting incident, so it is a specific hoax-type event, though only the title and snippet were available.",
+   "date": "2026-12-14",
+   "target": "Dixon High School",
+   "role": "High school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Bomb Threat"
+   ],
+   "party": "",
+   "description": "A bomb threat at Dixon High School on Monday was believed by police to be a swatting incident. The snippet says it was the second suspected swatting incident, but gives no further details.",
+   "city": "Dixon",
+   "state": "IL",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-16",
+  "url": "https://www.wqad.com/article/news/local/public-safety/dixon-schools-evacuate-after-receiving-bomb-threat/526-0513d732-d073-418d-bd20-84d20f167ee0",
+  "title": "No explosive device found in Dixon High School threat, police and district say - WQAD",
+  "why": "confidence medium",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "The alert title and snippet describe a bomb threat at Dixon High School that police called a swatting call, but the article body failed to load, so details come only from the snippet.",
+   "date": null,
+   "target": "Dixon High School",
+   "role": "High school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Bomb Threat",
+    "Phone"
+   ],
+   "party": "",
+   "description": "A bomb threat made by a call that police described as swatting led to an evacuation at Dixon High School. No explosive device was found. Police said it was the second such call within 48 hours.",
+   "city": "Dixon",
+   "state": "IL",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-16",
+  "url": "https://www.wqad.com/video/news/crime/police-no-explosive-device-found-after-threat-to-dixon-high-school/526-920924aa-b6f1-48fd-9c05-9a6d3a72073a",
+  "title": "Police: No explosive device found after threat to Dixon High School | wqad.com",
+  "why": "confidence medium",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "The alert snippet says police called an anonymous call reporting bombs at Dixon High School a swatting incident and fake, though the article body failed to load.",
+   "date": null,
+   "target": "Dixon High School",
+   "role": "High school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Bomb Threat",
+    "Phone"
+   ],
+   "party": "",
+   "description": "An anonymous call reported that bombs had been placed at Dixon High School. Police said the call was a swatting incident and fake, and no explosive device was found.",
+   "city": "Dixon",
+   "state": "IL",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-16",
+  "url": "https://www.greenwichtime.com/news/article/quinnipiac-swatting-ai-gunman-photo-warrant-22580035.php",
+  "title": "How police traced AI photo of gunman to Quinnipiac student: Warrant - Greenwich Time",
+  "why": "confidence medium",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "The snippet describes a specific swatting incident at Quinnipiac University, with a student charged for spreading a fake AI gunman photo during it, but the article text and incident date are unavailable.",
+   "date": null,
+   "target": "Quinnipiac University",
+   "role": "University",
+   "category": "School",
+   "subcategory": "College / university",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A swatting incident at Quinnipiac University drew a police response over a reported gunman. A student was later accused of heightening fear by sharing a fake AI-generated gunman photo, according to a warrant.",
+   "city": "Hamden",
+   "state": "CT",
+   "country": "United States",
+   "perp_status": "Arrested / charged",
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-16",
+  "url": "https://www.pressdemocrat.com/2026/12/15/petaluma-swatting-charged/",
+  "title": "Sebastopol man charged in Petaluma swatting case involving false shooting report",
+  "why": "confidence medium",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "The alert reports an arrest in a Petaluma swatting case involving a false shooting report, but the article text is missing and the incident date is unclear.",
+   "date": null,
+   "target": "Private residence",
+   "role": "",
+   "category": "Other / unclear",
+   "subcategory": "Unclear",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A false shooting report in Petaluma, commonly known as swatting, drew a police response. A Sebastopol man was arrested Dec. 8 in connection with the incident, according to Petaluma police.",
+   "city": "Petaluma",
+   "state": "CA",
+   "country": "United States",
+   "perp_status": "Arrested / charged",
+   "wave": null,
+   "groups": []
+  }
  }
 ]
