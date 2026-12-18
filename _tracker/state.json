@@ -315,7 +315,47 @@
   "https://newsbreak.com/al-com-513124/5072412376409-swatting-charge-filed-after-georgia-man-claims-he-was-attacked-on-tuscaloosa-s-riverwalk": {
    "d": "2026-12-17",
    "r": "rejected"
+  },
+  "https://youtube.com/watch?v=k8vITC576BU": {
+   "d": "2026-12-18",
+   "r": "rejected"
+  },
+  "https://youtube.com/watch?v=JIMGBV0DJ_0": {
+   "d": "2026-12-18",
+   "r": "merged"
+  },
+  "https://apr.org/news/2026-12-17/georgia-man-faces-possible-prison-time-for-alleged-swatting-case-in-tuscaloosa": {
+   "d": "2026-12-18",
+   "r": "rejected"
+  },
+  "https://fox26houston.com/news/houston-shooting-investigation-stone-stile-drive-heritage-park": {
+   "d": "2026-12-18",
+   "r": "added"
+  },
+  "https://youtube.com/watch?v=Fdl_8iCgJOs": {
+   "d": "2026-12-18",
+   "r": "merged"
+  },
+  "https://yahoo.com/news/videos/man-turns-himself-swatting-charge-160400743.html": {
+   "d": "2026-12-18",
+   "r": "rejected"
+  },
+  "https://whnt.com/news/alabama-news/man-turns-himself-in-on-swatting-charge-following-reported-tuscaloosa-stabbing": {
+   "d": "2026-12-18",
+   "r": "added"
+  },
+  "https://wvtm13.com/article/victim-tuscaloosa-riverwalk-attack-caught-in-lie/74735682": {
+   "d": "2026-12-18",
+   "r": "rejected"
+  },
+  "https://whnt.com/news/alabama-news/man-turns-himself-in-on-swatting-charge-following-reported-tuscaloosa-stabbing/amp": {
+   "d": "2026-12-18",
+   "r": "merged"
+  },
+  "https://goskagit.com/news/crime/false-report-of-shooting-likely-case-of-swatting/article_451e1fe9-662a-444a-ab0a-7363053551e6.html": {
+   "d": "2026-12-18",
+   "r": "added"
   }
  },
- "last_run": "2026-12-17T17:13:38+00:00"
+ "last_run": "2026-12-18T16:46:37+00:00"
 }
