@@ -240,5 +240,55 @@
    "wave": null,
    "groups": []
   }
+ },
+ {
+  "seen": "2026-12-19",
+  "url": "https://www.youtube.com/watch?v=6O4A58tXj2g",
+  "title": "Swatting incidents at schools under investigation - YouTube",
+  "why": "location missing",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "The snippet says two Texas schools were victims of swatting on a Thursday and that the incidents are under investigation, but it gives no details.",
+   "date": null,
+   "target": "Two Texas schools",
+   "role": "Schools",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [],
+   "party": "",
+   "description": "Two Texas schools were reportedly targeted by swatting hoaxes on a Thursday, according to a local TV news video. The incidents are under investigation; the snippet gives no other details.",
+   "city": "",
+   "state": "TX",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-19",
+  "url": "https://indianexpress.com/article/world/us-news/alabama-man-charged-felony-swatting-fake-attack-graduation-lie-11011336/",
+  "title": "US man 'fabricates' attack by Black assailant to hide college graduation lie",
+  "why": "location missing",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "The Tuscaloosa County Sheriff's Office charged a man with felony swatting over a fabricated attack report, though the article text is unavailable and the details are thin.",
+   "date": null,
+   "target": "Unclear",
+   "role": "",
+   "category": "Other / unclear",
+   "subcategory": "Unclear",
+   "tags": [],
+   "party": "",
+   "description": "A man allegedly made up a report of being attacked by a Black assailant to cover a lie about his college graduation. The Tuscaloosa County Sheriff's Office charged him with felony swatting.",
+   "city": "",
+   "state": "AL",
+   "country": "United States",
+   "perp_status": "Arrested / charged",
+   "wave": null,
+   "groups": []
+  }
  }
 ]
