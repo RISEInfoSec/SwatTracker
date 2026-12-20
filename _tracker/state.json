@@ -395,7 +395,47 @@
   "https://wbrc.com/video/2026/12/17/news-conference-after-tuscaloosa-swatting-arrest": {
    "d": "2026-12-19",
    "r": "rejected"
+  },
+  "https://gulfcoastnewsnow.com/article/false-shooter-threat-after-anonymous-call-to-police-fmpd-says/74748829": {
+   "d": "2026-12-20",
+   "r": "added"
+  },
+  "https://revolt.tv/article/alabama-naacp-white-man-fake-stabbing-graduation-lie": {
+   "d": "2026-12-20",
+   "r": "rejected"
+  },
+  "https://fox61.com/video/news/crime/former-qu-student-makes-court-appearance-after-falsely-reporting-an-incident-in-the-first-degree/520-d3181ba2-a0da-4b6d-b7ad-8f5e091c9de6": {
+   "d": "2026-12-20",
+   "r": "rejected"
+  },
+  "https://newsnationnow.com/us-news/northeast/gunman-artificial-intelligence-ai-quinnipiac-university-photo-swatting-call?ipid=promo-link-block3": {
+   "d": "2026-12-20",
+   "r": "added"
+  },
+  "https://newsnationnow.com/us-news/northeast/gunman-artificial-intelligence-ai-quinnipiac-university-photo-swatting-call/amp": {
+   "d": "2026-12-20",
+   "r": "rejected"
+  },
+  "https://fox61.com/article/news/crime/former-qu-student-accused-of-creating-circulating-fake-ai-gunman-image-appears-in-court/520-4dfaee15-0ada-4767-8550-64d00daf82cd": {
+   "d": "2026-12-20",
+   "r": "rejected"
+  },
+  "https://uppermichiganssource.com/2026/12/19/man-accused-faking-attack-keep-parents-learning-he-wasnt-graduating-investigators-say": {
+   "d": "2026-12-20",
+   "r": "merged"
+  },
+  "https://youtube.com/watch?v=3tNLNzfh67w": {
+   "d": "2026-12-20",
+   "r": "merged"
+  },
+  "https://wsfa.com/video/2026/12/18/naacp-responds-swatting-investigation": {
+   "d": "2026-12-20",
+   "r": "rejected"
+  },
+  "https://balleralert.com/jacob-deady-swatting-fake-stabbing-graduation": {
+   "d": "2026-12-20",
+   "r": "pending"
   }
  },
- "last_run": "2026-12-19T15:54:49+00:00"
+ "last_run": "2026-12-20T16:09:09+00:00"
 }

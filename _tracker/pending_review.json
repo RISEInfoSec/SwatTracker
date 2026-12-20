@@ -290,5 +290,32 @@
    "wave": null,
    "groups": []
   }
+ },
+ {
+  "seen": "2026-12-20",
+  "url": "https://balleralert.com/jacob-deady-swatting-fake-stabbing-graduation/",
+  "title": "Jacob Deady Charged After Police Say He Faked a Black Attacker - Baller Alert",
+  "why": "incident date 2025-12-11 is long before the alert; likely an older incident",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "high",
+   "reason": "A man was charged with felony swatting after a false 911 report of an assault and stabbing drew a police response and the detention of several people in Tuscaloosa.",
+   "date": "2025-12-11",
+   "target": "Tuscaloosa Riverwalk",
+   "role": "Public riverside walkway",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "A false 911 call reported a stabbing and assault by a bearded man at the Tuscaloosa Riverwalk. Police searched with drones and dive teams, detained several people matching the description, and later charged the caller with felony swatting.",
+   "city": "Tuscaloosa",
+   "state": "AL",
+   "country": "United States",
+   "perp_status": "Arrested / charged",
+   "wave": null,
+   "groups": []
+  }
  }
 ]
