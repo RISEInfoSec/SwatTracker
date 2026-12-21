@@ -1,12 +1,21 @@
 name: Merge historical incidents
 
-# Manual only. Adds the incidents in historical_incidents.json (2002 to Dec 2023) to data.json.
+# Manual only. Adds incidents from historical_incidents.json (2002 to Dec 2023) and/or
+# nonus_incidents.json (non-US, 2024 to 2026) to data.json. Pick which one in the "What to merge" menu.
 # No API credits are used. Safe to run again: it skips anything already merged.
 # Tip: run it once with "Dry run" ticked and read the log before running it for real.
 
 on:
   workflow_dispatch:
     inputs:
+      what:
+        description: "What to merge"
+        type: choice
+        options:
+          - both
+          - historical (2002 to Dec 2023)
+          - non-US (2024 to 2026)
+        default: both
       dry_run:
         description: "Dry run (show what would change, write nothing)"
         type: boolean
@@ -33,12 +42,20 @@ jobs:
       - name: Merge
         env:
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+          WHAT: ${{ inputs.what }}
         run: |
-          if [ "$DRY_RUN" = "1" ]; then
-            python scripts/merge_historical.py --dry-run
-          else
-            python scripts/merge_historical.py
-          fi
+          FLAG=""
+          if [ "$DRY_RUN" = "1" ]; then FLAG="--dry-run"; fi
+          case "$WHAT" in
+            both|historical*)
+              echo "=== Historical incidents ==="
+              python scripts/merge_historical.py $FLAG ;;
+          esac
+          case "$WHAT" in
+            both|non-US*)
+              echo "=== Non-US incidents ==="
+              python scripts/merge_historical.py --file nonus_incidents.json --tracked $FLAG ;;
+          esac
 
       - name: Commit
         if: ${{ !inputs.dry_run }}
@@ -49,6 +66,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nothing to commit."
           else
-            git commit -m "Merge historical incidents (2002 to Dec 2023)"
+            git commit -m "Merge historical and non-US incidents"
             git push
           fi
