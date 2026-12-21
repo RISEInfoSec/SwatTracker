@@ -120,7 +120,7 @@ cost in the Console, then raise the number.
 
 ## Historical backfill (2002 to Dec 2023)
 
-`historical_incidents.json` (and a spreadsheet-friendly `historical_incidents.csv`) hold 70 documented swatting incidents from 2002 to Dec 24, 2023, in the same format as `data.json`.
+`historical_incidents.json` (and a spreadsheet-friendly `historical_incidents.csv`) hold 83 documented swatting incidents from 2002 to Dec 24, 2023, in the same format as `data.json`.
 It is a curated sample, not a full count. Each entry has at least one news, court or government link.
 
 To add them to the live site:
@@ -134,3 +134,13 @@ How it behaves:
 - The Google Sheet sync skips historical entries unless the workflow sets `SYNC_HISTORICAL=1`.
 - The tag and description backfills skip historical entries (they were written by hand from the sources).
 - Dates known only to the year or month use the first of that period internally and display as `??-??-2013` or `04-??-2013`.
+
+## Non-US additions (2024 to 2026)
+
+`nonus_incidents.json` (and `nonus_incidents.csv`) hold 18 incidents outside the US found in a Dec 21, 2026 sweep (UK, Ireland, Netherlands, Hungary, Poland, South Korea, Italy, Spain, Germany, Denmark, plus three Ontario incidents). They belong to the tracked period, so they are not flagged historical:
+
+    python scripts/merge_historical.py --file nonus_incidents.json --tracked --dry-run
+    python scripts/merge_historical.py --file nonus_incidents.json --tracked
+
+Four rows are the Nov 2026 European school bomb-threat email wave (wave name "European school bomb-threat email wave (Nov 2026)"). They are mass hoax emails rather than armed-response swattings, so drop them if you want a stricter definition.
+The Google Sheet sync will add these rows to the sheet on its next run, like any other new incident.

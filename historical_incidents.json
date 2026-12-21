@@ -144,6 +144,41 @@
    "historical": true
   },
   {
+   "date": "2011-07-01",
+   "date_text": "07-??-2011",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "A false 911 call sent a SWAT team to a Langley family's door. Reporters at the time described it as likely the first swatting in Canada.",
+   "place": "Langley, British Columbia",
+   "state": "BC",
+   "region": "British Columbia",
+   "country": "Canada",
+   "lat": 49.1042,
+   "lon": -122.6604,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.theglobeandmail.com/news/british-columbia/bc-family-victims-of-swatting-hoax/article588555/",
+     "source": "theglobeandmail.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
    "date": "2011-08-29",
    "date_text": "08-29-2011",
    "date_approx": false,
@@ -1324,6 +1359,58 @@
    "historical": true
   },
   {
+   "date": "2015-02-10",
+   "date_text": "02-10-2015",
+   "date_approx": false,
+   "target": "Bibix (Hubert Skrzypek)",
+   "role": "French streamer",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "A caller used the streamer's own phone number to tell police he had killed his partner. Officers came to his flat during a livestream. It is widely reported as France's first swatting.",
+   "place": "France",
+   "state": "",
+   "region": "",
+   "country": "France",
+   "lat": 46.23,
+   "lon": 2.21,
+   "geo_precision": "country",
+   "links": [
+    {
+     "url": "https://www.journaldugeek.com/2015/02/11/raid-en-plein-stream/",
+     "source": "journaldugeek.com"
+    },
+    {
+     "url": "https://www.gameblog.fr/news/48694-swatting-bibix-quand-on-a-3-pointeurs-rouges-prets-a-degaine",
+     "source": "gameblog.fr"
+    },
+    {
+     "url": "https://www.24matins.fr/swatting-un-joueur-de-jeux-video-francais-voit-la-police-debarquer-chez-lui-en-direct-154753",
+     "source": "24matins.fr"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Three people were identified. In June 2016 a Créteil court sentenced three teens to terms from six months suspended to two years. The longest was reported as a French first.",
+   "perp_links": [
+    {
+     "url": "https://www.next-stage.fr/2016/07/swatting-2-ans-de-prison-mauvaise-blague.html",
+     "source": "next-stage.fr"
+    },
+    {
+     "url": "https://kulturegeek.fr/news-87807/game-over-peine-prison-auteurs-swatting-joueur-bibix",
+     "source": "kulturegeek.fr"
+    }
+   ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
    "date": "2015-02-18",
    "date_text": "02-18-2015",
    "date_approx": false,
@@ -1368,6 +1455,50 @@
      "source": "cps.gov.uk"
     }
    ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2015-03-10",
+   "date_text": "03-10-2015",
+   "date_approx": false,
+   "target": "Enora Malagré",
+   "role": "French TV presenter",
+   "category": "Celebrity / public figure",
+   "subcategory": "Celebrity",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A caller posing as her partner told police he had stabbed her and would shoot at officers. Police came to her home. She was not hurt.",
+   "place": "Paris",
+   "state": "",
+   "region": "",
+   "country": "France",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.europe1.fr/societe/Swatting-que-risquent-les-auteurs-des-canulars-780792",
+     "source": "europe1.fr"
+    },
+    {
+     "url": "https://www.securityweek.com/us-police-grapple-rise-swatting-pranks/",
+     "source": "securityweek.com"
+    },
+    {
+     "url": "https://www.slate.fr/story/99041/victimes-swatting",
+     "source": "slate.fr"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
    "groups": [],
    "case": null,
    "wave": null,
@@ -1443,6 +1574,41 @@
     {
      "url": "https://ca.news.yahoo.com/blogs/dailybrew/what-is--swatting--and-why-does-it-keep-happening-190008777.html",
      "source": "ca.news.yahoo.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2015-06-09",
+   "date_text": "06-09-2015",
+   "date_approx": false,
+   "target": "Co-president of a French peace group",
+   "role": "Activist",
+   "category": "Other / unclear",
+   "subcategory": "Other",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "After a panicked call to a Marseille police station, officers arrested the co-president of the Union juive française pour la paix at home overnight. The interior ministry tied it to swatting.",
+   "place": "Marseille",
+   "state": "",
+   "region": "",
+   "country": "France",
+   "lat": 43.2965,
+   "lon": 5.3698,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE82102.pdf",
+     "source": "questions.assemblee-nationale.fr"
     }
    ],
    "perp_status": null,
@@ -1609,6 +1775,123 @@
    "historical": true
   },
   {
+   "date": "2016-09-05",
+   "date_text": "09-05-2016",
+   "date_approx": false,
+   "target": "Lycée de la mer",
+   "role": "High school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A caller told police that three men in robes were attacking the school. It was one of many hoax calls to French schools that autumn.",
+   "place": "Gujan-Mestras",
+   "state": "",
+   "region": "",
+   "country": "France",
+   "lat": 44.6358,
+   "lon": -1.0689,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.slate.fr/story/123617/ados-peur-attentats-canulars-telephoniques",
+     "source": "slate.fr"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2016-09-07",
+   "date_text": "09-07-2016",
+   "date_approx": false,
+   "target": "Lycée Loritz",
+   "role": "High school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A caller posing as a school official told Nancy police that three hooded, heavily armed men had entered the school and he was hiding upstairs.",
+   "place": "Nancy",
+   "state": "",
+   "region": "",
+   "country": "France",
+   "lat": 48.6921,
+   "lon": 6.1844,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.slate.fr/story/123617/ados-peur-attentats-canulars-telephoniques",
+     "source": "slate.fr"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2016-09-17",
+   "date_text": "09-17-2016",
+   "date_approx": false,
+   "target": "Paris police (terror alert)",
+   "role": "Spoofed call to the Paris police prefecture",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Phone",
+    "Bomb Threat"
+   ],
+   "party": "",
+   "description": "A spoofed call to Paris police about an imminent bomb attack set off a large anti-terror response in the capital.",
+   "place": "Paris",
+   "state": "",
+   "region": "",
+   "country": "France",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.phonandroid.com/?p=289998",
+     "source": "phonandroid.com"
+    },
+    {
+     "url": "https://www.slate.fr/story/123601/telephone-piratage-usurpation",
+     "source": "slate.fr"
+    }
+   ],
+   "perp_status": "Suspect information",
+   "perp_note": "Two teenagers, aged 16 and 17, told a magazine they made the call for attention.",
+   "perp_links": [
+    {
+     "url": "https://www.phonandroid.com/?p=289998",
+     "source": "phonandroid.com"
+    }
+   ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
    "date": "2017-05-01",
    "date_text": "05-??-2017",
    "date_approx": true,
@@ -1646,6 +1929,48 @@
    "perp_status": null,
    "perp_note": "",
    "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2017-12-22",
+   "date_text": "12-22-2017",
+   "date_approx": false,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Hostage Threat",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A caller told 911 he had shot his father and was holding his mother and younger brother hostage. Calgary police found it false. The caller was the same man behind the fatal Wichita swatting six days later.",
+   "place": "Calgary, Alberta",
+   "state": "AB",
+   "region": "Alberta",
+   "country": "Canada",
+   "lat": 51.0447,
+   "lon": -114.0719,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.cbc.ca/lite/story/1.4479805",
+     "source": "cbc.ca"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Calgary police charged Tyler Barriss in January 2018 with public mischief, fraud and mischief.",
+   "perp_links": [
+    {
+     "url": "https://www.cbc.ca/lite/story/1.4479805",
+     "source": "cbc.ca"
+    }
+   ],
    "groups": [],
    "case": null,
    "wave": null,
@@ -1700,6 +2025,78 @@
    "case": "wichita-2017",
    "wave": null,
    "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2018-01-01",
+   "date_text": "??-??-2018",
+   "date_approx": true,
+   "target": "Children's hospitals (Calgary, Toronto, Edmonton)",
+   "role": "Hospitals",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Within minutes of each other, threats to children's hospitals in Calgary, Toronto and Edmonton led to lockdowns. Calgary police called theirs swatting and closed nearby roads for about 90 minutes.",
+   "place": "Calgary, Alberta",
+   "state": "AB",
+   "region": "Alberta",
+   "country": "Canada",
+   "lat": 51.0447,
+   "lon": -114.0719,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.cbc.ca/1.4552575",
+     "source": "cbc.ca"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2018-01-01",
+   "date_text": "??-??-2018",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "Former student wrongly arrested",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Email",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "After threatening emails were sent to teachers at a high school in Orléans, police arrested a former student at gunpoint and held him over six hours. The real swatter was not found.",
+   "place": "Orléans, Ottawa, Ontario",
+   "state": "ON",
+   "region": "Ontario",
+   "country": "Canada",
+   "lat": 45.4739,
+   "lon": -75.5138,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/ottawa/ottawa-swatting-garneau-school-police-1.4511346",
+     "source": "amp.cbc.ca"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
    "historical": true
   },
   {
@@ -2464,6 +2861,113 @@
      "source": "toronto.ctvnews.ca"
     }
    ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2021-01-01",
+   "date_text": "01-??-2021",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "An alleged firearms incident brought the Armed Offenders Squad to a Gore street. Local businesses briefly locked down. The family called it swatting. A hoax school-attack email followed later.",
+   "place": "Gore, New Zealand",
+   "state": "",
+   "region": "",
+   "country": "New Zealand",
+   "lat": -46.1,
+   "lon": 168.94,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://odt.co.nz/node/3278793",
+     "source": "odt.co.nz"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2021-02-23",
+   "date_text": "02-23-2021",
+   "date_approx": false,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Halton police got a call from a man who said he had shot and killed another man. Two schools went on hold-and-secure and the tactical unit went to a Milton home. Police called it swatting.",
+   "place": "Milton, Ontario",
+   "state": "ON",
+   "region": "Ontario",
+   "country": "Canada",
+   "lat": 43.5183,
+   "lon": -79.8774,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://globalnews.ca/news/7658314/tactical-rescue-unit-swatting-call-milton-ont/amp",
+     "source": "globalnews.ca"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2021-10-01",
+   "date_text": "10-01-2021",
+   "date_approx": false,
+   "target": "Metrotown mall and SkyTrain station",
+   "role": "Shopping centre and transit hub",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Bomb Threat",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Reports of a pipe bomb at the SkyTrain station and an active shooter in the mall led to evacuations. Nothing was found. Police treated it as possible swatting.",
+   "place": "Burnaby, British Columbia",
+   "state": "BC",
+   "region": "British Columbia",
+   "country": "Canada",
+   "lat": 49.225,
+   "lon": -123.0036,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://globalnews.ca/news/8239097/swatting-growing-problem-experts/amp",
+     "source": "globalnews.ca"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
    "groups": [],
    "case": null,
    "wave": null,

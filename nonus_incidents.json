@@ -1,0 +1,761 @@
+{
+ "generated": "2026-12-21",
+ "covers": "non-US, 2024-2026",
+ "incidents": [
+  {
+   "date": "2024-04-01",
+   "date_text": "04-??-2024",
+   "date_approx": true,
+   "target": "Home of Justice Minister Helen McEntee",
+   "role": "Government minister",
+   "category": "Political / government",
+   "subcategory": "Official or political figure",
+   "tags": [
+    "Phone",
+    "Bomb Threat"
+   ],
+   "party": "",
+   "description": "Two hoax bomb threats, one made through the Samaritans, led gardaí to evacuate the minister's husband and two young sons from their Co. Meath home.",
+   "place": "Ireland",
+   "state": "",
+   "region": "",
+   "country": "Ireland",
+   "lat": 53.41,
+   "lon": -8.24,
+   "geo_precision": "country",
+   "links": [
+    {
+     "url": "https://www.irishtimes.com/crime-law/2024/06/26/garda-special-detective-unit-investigating-bomb-threat-against-home-of-taoiseach-simon-harris",
+     "source": "irishtimes.com"
+    },
+    {
+     "url": "https://www.irishtimes.com/politics/2024/04/27/family-of-minister-for-justice-evacuated-following-hoax-bomb-threat",
+     "source": "irishtimes.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null
+  },
+  {
+   "date": "2024-06-26",
+   "date_text": "06-26-2024",
+   "date_approx": false,
+   "target": "Home of Taoiseach Simon Harris",
+   "role": "Head of government",
+   "category": "Political / government",
+   "subcategory": "Official or political figure",
+   "tags": [
+    "Phone",
+    "Bomb Threat"
+   ],
+   "party": "",
+   "description": "A bomb threat against the Taoiseach's Greystones home brought gardaí to search it with his wife and children inside. No device was found.",
+   "place": "Greystones, Co. Wicklow",
+   "state": "",
+   "region": "",
+   "country": "Ireland",
+   "lat": 53.1444,
+   "lon": -6.0614,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.irishtimes.com/crime-law/2024/06/26/garda-special-detective-unit-investigating-bomb-threat-against-home-of-taoiseach-simon-harris",
+     "source": "irishtimes.com"
+    },
+    {
+     "url": "https://www.thejournal.ie/article.php?id=6419985",
+     "source": "thejournal.ie"
+    }
+   ],
+   "perp_status": "Suspect information",
+   "perp_note": "Gardaí suspected the call came from a prisoner.",
+   "perp_links": [
+    {
+     "url": "https://irishtimes.com/crime-law/2024/06/28/gardai-suspect-bomb-threat-to-taoiseachs-home-came-from-prisoner",
+     "source": "irishtimes.com"
+    }
+   ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null
+  },
+  {
+   "date": "2024-09-30",
+   "date_text": "09-30-2024",
+   "date_approx": false,
+   "target": "Seoul Children's Grand Park",
+   "role": "False bomb report",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Phone",
+    "Bomb Threat"
+   ],
+   "party": "",
+   "description": "A teen-run Discord server livestreamed a false report that a bomb was planted at Seoul Children's Grand Park, and raised donations from listeners.",
+   "place": "South Korea",
+   "state": "",
+   "region": "",
+   "country": "South Korea",
+   "lat": 35.91,
+   "lon": 127.77,
+   "geo_precision": "country",
+   "links": [
+    {
+     "url": "https://www.khan.co.kr/article/202510281507001/",
+     "source": "khan.co.kr"
+    },
+    {
+     "url": "https://en.fnnews.com/news/202510280954162467",
+     "source": "en.fnnews.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "In Oct 2025 the 18-year-old server operator was detained and referred to prosecutors, and a 19-year-old caller was referred without detention.",
+   "perp_links": [
+    {
+     "url": "https://www.khan.co.kr/article/202510281507001/",
+     "source": "khan.co.kr"
+    }
+   ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null
+  },
+  {
+   "date": "2025-01-01",
+   "date_text": "01-??-2025",
+   "date_approx": true,
+   "target": "Schools in Hungary",
+   "role": "More than 200 schools",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Email",
+    "Bomb Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "Bomb-threat emails reached more than 200 Hungarian schools and other educational institutions and closed some temporarily. No explosives were found.",
+   "place": "Hungary",
+   "state": "",
+   "region": "",
+   "country": "Hungary",
+   "lat": 47.16,
+   "lon": 19.5,
+   "geo_precision": "country",
+   "links": [
+    {
+     "url": "https://therecord.media/teen-swatting-doxxing-suspects-arrested-hungary-romania",
+     "source": "therecord.media"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null
+  },
+  {
+   "date": "2025-07-01",
+   "date_text": "07-??-2025",
+   "date_approx": true,
+   "target": "Schools, religious sites and homes (Hungary)",
+   "role": "Repeated false bomb and violence reports",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Phone",
+    "Bomb Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "Repeated false reports of bombs at schools, religious sites and homes, plus threats against police units, each prompted a response. Suspects phished victims on Discord and spoofed their numbers.",
+   "place": "Hungary",
+   "state": "",
+   "region": "",
+   "country": "Hungary",
+   "lat": 47.16,
+   "lon": 19.5,
+   "geo_precision": "country",
+   "links": [
+    {
+     "url": "https://therecord.media/teen-swatting-doxxing-suspects-arrested-hungary-romania",
+     "source": "therecord.media"
+    },
+    {
+     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/four-arrested-crackdown-discord-swatting-doxing",
+     "source": "bitdefender.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Four suspects (three Hungarians aged 16 to 20 and a 17-year-old Romanian) were arrested in Jan 2026. The 17-year-old faces terrorism and false-reporting charges.",
+   "perp_links": [
+    {
+     "url": "https://therecord.media/teen-swatting-doxxing-suspects-arrested-hungary-romania",
+     "source": "therecord.media"
+    },
+    {
+     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/four-arrested-crackdown-discord-swatting-doxing",
+     "source": "bitdefender.com"
+    }
+   ],
+   "groups": [],
+   "case": "hu-ro-discord-2026",
+   "wave": null,
+   "case_link": "confirmed"
+  },
+  {
+   "date": "2025-09-07",
+   "date_text": "09-07-2025",
+   "date_approx": false,
+   "target": "Home of Tánaiste Simon Harris",
+   "role": "Deputy head of government",
+   "category": "Political / government",
+   "subcategory": "Official or political figure",
+   "tags": [
+    "Phone",
+    "Bomb Threat"
+   ],
+   "party": "",
+   "description": "Several callers told gardaí a bomb was at the Tánaiste's home, in what looked like a coordinated campaign. Armed gardaí went to the scene. It was the third threat to his family in a week.",
+   "place": "Greystones, Co. Wicklow",
+   "state": "",
+   "region": "",
+   "country": "Ireland",
+   "lat": 53.1444,
+   "lon": -6.0614,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.irishtimes.com/crime-law/2025/09/07/gardai-investigate-bomb-threat-to-simon-harriss-home-in-major-security-operation",
+     "source": "irishtimes.com"
+    },
+    {
+     "url": "https://www.irishtimes.com/crime-law/2025/09/15/threats-against-simon-harris-being-treated-as-national-security-issue",
+     "source": "irishtimes.com"
+    },
+    {
+     "url": "https://www.rte.ie/news/ireland/2025/0909/1532530-simon-harris-threats",
+     "source": "rte.ie"
+    }
+   ],
+   "perp_status": "Suspect information",
+   "perp_note": "Gardaí believe a group organised on Telegram was behind it and that at least one call came from overseas. Interpol help was sought.",
+   "perp_links": [
+    {
+     "url": "https://www.irishtimes.com/crime-law/2025/09/15/threats-against-simon-harris-being-treated-as-national-security-issue",
+     "source": "irishtimes.com"
+    }
+   ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null
+  },
+  {
+   "date": "2026-01-05 to 2026-01-11",
+   "date_text": "01-05-2026 to 01-11-2026",
+   "date_approx": false,
+   "target": "KT HQ, rail stations and TV networks (South Korea)",
+   "role": "Spoofed bomb threats",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Online Message",
+    "Bomb Threat",
+    "Extortion",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "A teen posted bomb threats under another Discord user's name against KT's Bundang HQ (demanding 10 billion won), Gangnam, Busan and Cheonan-Asan stations, SBS and MBC.",
+   "place": "South Korea",
+   "state": "",
+   "region": "",
+   "country": "South Korea",
+   "lat": 35.91,
+   "lon": 127.77,
+   "geo_precision": "country",
+   "links": [
+    {
+     "url": "https://www.sedaily.com/article/14174629",
+     "source": "sedaily.com"
+    },
+    {
+     "url": "https://www.khan.co.kr/article/202601222049005/",
+     "source": "khan.co.kr"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A teen was detained and referred to prosecutors on a public-intimidation charge. Police also linked him to a Sept 2025 post threatening the president.",
+   "perp_links": [
+    {
+     "url": "https://www.insight.co.kr/news/539461",
+     "source": "insight.co.kr"
+    }
+   ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null
+  },
+  {
+   "date": "2026-05-01",
+   "date_text": "05-??-2026",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "Teen girl and her mother",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Hostage Threat",
+    "Extortion"
+   ],
+   "party": "",
+   "description": "After a 17-year-old refused to send nude photos to contacts from Discord and Roblox, a false report said she held someone at gunpoint. Six officers held her and her mother at gunpoint.",
+   "place": "Netherlands",
+   "state": "",
+   "region": "",
+   "country": "Netherlands",
+   "lat": 52.13,
+   "lon": 5.29,
+   "geo_precision": "country",
+   "links": [
+    {
+     "url": "https://nltimes.nl/2026/07/20/swatting-sextortion-armed-cops-sent-teens-home-refusing-send-nude-pics",
+     "source": "nltimes.nl"
+    },
+    {
+     "url": "https://www.dutchnews.nl/2026/07/fake-emergency-calls-send-armed-arrest-teams-to-teenagers-doors/",
+     "source": "dutchnews.nl"
+    }
+   ],
+   "perp_status": "Suspect information",
+   "perp_note": "Prosecutors say they have identified a suspect and will not say their age or country. No arrest reported.",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null
+  },
+  {
+   "date": "2026-05-09",
+   "date_text": "05-09-2026 (reported)",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "Elderly couple",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A fake call reported an active shooter at the home of an elderly couple. A police tactical unit arrived with guns drawn. The couple still want to know who did it.",
+   "place": "Burlington, Ontario",
+   "state": "ON",
+   "region": "Ontario",
+   "country": "Canada",
+   "lat": 43.3255,
+   "lon": -79.799,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.ctvnews.ca/toronto/local/halton/article/elderly-ontario-couple-targeted-in-swatting-attack-caught-on-camera/",
+     "source": "ctvnews.ca"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null
+  },
+  {
+   "date": "2026-05-15",
+   "date_text": "05-15-2026",
+   "date_approx": false,
+   "target": "TV Republika editor-in-chief",
+   "role": "Editor-in-chief",
+   "category": "Political / government",
+   "subcategory": "Political commentator / media",
+   "tags": [
+    "Phone",
+    "Suicide Threat"
+   ],
+   "party": "",
+   "description": "A false report said a child at his flat was about to take its own life. Officers met an assistant, who said no child was there, and she was handcuffed and released.",
+   "place": "Warsaw",
+   "state": "",
+   "region": "",
+   "country": "Poland",
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://de.euronews.com/2026/05/27/polen-polizei-zerschlagt-netzwerk-falschalarme",
+     "source": "de.euronews.com"
+    },
+    {
+     "url": "https://brusselssignal.eu/2026/12/swat-the-messenger/",
+     "source": "brusselssignal.eu"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Police arrested three people in May 2026 over a network that sent false alarms through the 'Alarm 112' app.",
+   "perp_links": [
+    {
+     "url": "https://de.euronews.com/2026/05/27/polen-polizei-zerschlagt-netzwerk-falschalarme",
+     "source": "de.euronews.com"
+    }
+   ],
+   "groups": [],
+   "case": "poland-alarm112-2026",
+   "wave": null,
+   "case_link": "confirmed"
+  },
+  {
+   "date": "2026-05-23",
+   "date_text": "05-23-2026",
+   "date_approx": false,
+   "target": "Home of the Polish president's mother",
+   "role": "Family of a head of state",
+   "category": "Political / government",
+   "subcategory": "Official or political figure",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "False reports through the Alarm 112 app described a fire, then a cardiac arrest. Police forced the door and found only animals inside.",
+   "place": "Gdańsk",
+   "state": "",
+   "region": "",
+   "country": "Poland",
+   "lat": 54.352,
+   "lon": 18.6466,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://de.euronews.com/2026/05/27/polen-polizei-zerschlagt-netzwerk-falschalarme",
+     "source": "de.euronews.com"
+    },
+    {
+     "url": "https://brusselssignal.eu/2026/12/swat-the-messenger/",
+     "source": "brusselssignal.eu"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A young man was charged with leading an organised criminal group and about a dozen false alarms.",
+   "perp_links": [
+    {
+     "url": "https://de.euronews.com/2026/05/27/polen-polizei-zerschlagt-netzwerk-falschalarme",
+     "source": "de.euronews.com"
+    }
+   ],
+   "groups": [],
+   "case": "poland-alarm112-2026",
+   "wave": null,
+   "case_link": "confirmed"
+  },
+  {
+   "date": "2026-06-23",
+   "date_text": "06-23-2026",
+   "date_approx": false,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "A 911 report of a violent domestic situation involving weapons brought a large police response to a Leamington home. It was called a swatting incident.",
+   "place": "Leamington, Ontario",
+   "state": "ON",
+   "region": "Ontario",
+   "country": "Canada",
+   "lat": 42.0334,
+   "lon": -82.5994,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.ctvnews.ca/windsor/article/swatting-incident-in-leamington-prompts-large-police-presence/",
+     "source": "ctvnews.ca"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null
+  },
+  {
+   "date": "2026-10-26",
+   "date_text": "10-26-2026",
+   "date_approx": false,
+   "target": "Tyrone (UK streamer)",
+   "role": "Streamer",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [],
+   "party": "",
+   "description": "A UK streamer said he was doxxed and swatted during a livestream. Officers were filmed searching his room. No arrests reported.",
+   "place": "United Kingdom",
+   "state": "",
+   "region": "",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.0,
+   "geo_precision": "country",
+   "links": [
+    {
+     "url": "https://www.ibtimes.co.uk/uk-streamer-tyrone-doxxed-swatted-livestream-1828397",
+     "source": "ibtimes.co.uk"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null
+  },
+  {
+   "date": "2026-11-06",
+   "date_text": "11-06-2026 (reported)",
+   "date_approx": true,
+   "target": "Pembroke business",
+   "role": "Fake active shooter at a business",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A call reported an active shooter at a Pembroke business. OPP confirmed a swatting call, the third in the area after Barry's Bay (Feb 2026) and Pembroke (May 2026).",
+   "place": "Pembroke, Ontario",
+   "state": "ON",
+   "region": "Ontario",
+   "country": "Canada",
+   "lat": 45.8168,
+   "lon": -77.1162,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.ctvnews.ca/ottawa/article/opp-investigating-false-emergency-call-reporting-a-shooting-in-pembroke-ont/",
+     "source": "ctvnews.ca"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null
+  },
+  {
+   "date": "2026-11-11",
+   "date_text": "11-11-2026",
+   "date_approx": false,
+   "target": "Schools across Italy",
+   "role": "Hundreds of schools",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Email",
+    "Bomb Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "Schools were evacuated after emailed bomb threats reached them in early November. Police searched schools in Rome on Nov 11.",
+   "place": "Italy",
+   "state": "",
+   "region": "",
+   "country": "Italy",
+   "lat": 41.87,
+   "lon": 12.57,
+   "geo_precision": "country",
+   "links": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/23/police-investigating-bomb-threats-against-schools-in-germany-and-denmark",
+     "source": "aljazeera.com"
+    },
+    {
+     "url": "https://www.ynetnews.com/article/bkctapb1xl",
+     "source": "ynetnews.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": "European school bomb-threat email wave (Nov 2026)",
+   "case_link": null
+  },
+  {
+   "date": "2026-11-16",
+   "date_text": "11-16-2026 (reported)",
+   "date_approx": true,
+   "target": "Schools across Spain",
+   "role": "More than 10 schools",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Email",
+    "Bomb Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "More than 10 schools were evacuated after emailed bomb threats the week before Nov 23. No arrests reported.",
+   "place": "Spain",
+   "state": "",
+   "region": "",
+   "country": "Spain",
+   "lat": 40.46,
+   "lon": -3.75,
+   "geo_precision": "country",
+   "links": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/23/police-investigating-bomb-threats-against-schools-in-germany-and-denmark",
+     "source": "aljazeera.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": "European school bomb-threat email wave (Nov 2026)",
+   "case_link": null
+  },
+  {
+   "date": "2026-11-23",
+   "date_text": "11-23-2026",
+   "date_approx": false,
+   "target": "Schools across Denmark",
+   "role": "Schools in several regions",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Email",
+    "Bomb Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "Schools in Copenhagen, Bornholm, Funen and Jutland got emailed bomb threats on Nov 23. Danish police said there was no danger.",
+   "place": "Denmark",
+   "state": "",
+   "region": "",
+   "country": "Denmark",
+   "lat": 56.26,
+   "lon": 9.5,
+   "geo_precision": "country",
+   "links": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/23/police-investigating-bomb-threats-against-schools-in-germany-and-denmark",
+     "source": "aljazeera.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": "European school bomb-threat email wave (Nov 2026)",
+   "case_link": null
+  },
+  {
+   "date": "2026-11-23",
+   "date_text": "11-23-2026",
+   "date_approx": false,
+   "target": "Schools across Germany",
+   "role": "About 450 schools",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Email",
+    "Bomb Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "About 450 schools got emailed bomb threats on Nov 23, including in Berlin, Baden-Württemberg, Thuringia and Saxony-Anhalt. Police called them not serious. No arrests reported.",
+   "place": "Germany",
+   "state": "",
+   "region": "",
+   "country": "Germany",
+   "lat": 51.16,
+   "lon": 10.45,
+   "geo_precision": "country",
+   "links": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/23/police-investigating-bomb-threats-against-schools-in-germany-and-denmark",
+     "source": "aljazeera.com"
+    },
+    {
+     "url": "https://www.ynetnews.com/article/bkctapb1xl",
+     "source": "ynetnews.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": "European school bomb-threat email wave (Nov 2026)",
+   "case_link": null
+  }
+ ],
+ "cases": {
+  "hu-ro-discord-2026": {
+   "name": "Hungary and Romania Discord swatting ring (2025-26)",
+   "status": "Four suspects were arrested in January 2026. The 17-year-old Romanian faces charges including terrorist acts, threats and false reporting.",
+   "summary": "Young men met victims on Discord, took their phone numbers and details, then placed false emergency calls in their names. Police began investigating in mid-July 2025 after repeated bomb and violence reports.",
+   "links": [
+    {
+     "url": "https://therecord.media/teen-swatting-doxxing-suspects-arrested-hungary-romania",
+     "source": "therecord.media"
+    },
+    {
+     "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/four-arrested-crackdown-discord-swatting-doxing",
+     "source": "bitdefender.com"
+    }
+   ]
+  },
+  "poland-alarm112-2026": {
+   "name": "Poland 'Alarm 112' app false-alarm network (2026)",
+   "status": "Three suspects, about 20 years old, were arrested in May 2026. One is accused of leading the group, and a court ordered pretrial detention for the first suspect.",
+   "summary": "A group sent false reports of fires, medical emergencies and risk to children through an emergency-alert app, sending police to the homes of a TV editor, the president's mother and a party leader.",
+   "links": [
+    {
+     "url": "https://de.euronews.com/2026/05/27/polen-polizei-zerschlagt-netzwerk-falschalarme",
+     "source": "de.euronews.com"
+    },
+    {
+     "url": "https://brusselssignal.eu/2026/12/swat-the-messenger/",
+     "source": "brusselssignal.eu"
+    }
+   ]
+  }
+ },
+ "waves": [
+  "European school bomb-threat email wave (Nov 2026)"
+ ]
+}
