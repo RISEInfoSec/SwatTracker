@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Swatting Incident Tracker</title>
+<meta name="theme-color" content="#0b3046">
+<link rel="icon" type="image/png" href="https://i0.wp.com/riseinfosec.org/wp-content/uploads/2025/08/cropped-Rise_fav.png">
+<link rel="apple-touch-icon" href="https://i0.wp.com/riseinfosec.org/wp-content/uploads/2025/08/cropped-Rise_fav.png">
 <meta name="claude:search" content="An interactive tracker of swatting incidents against schools, politicians, streamers and public places. Visitors click a US map to see incidents in each area, browse a list by location with links to news articles, see which cases led to arrests, and read charts on patterns over time. Styled like an emergency dispatch log.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -13,11 +16,11 @@
    PICTURE: the US map of incidents, dots sized by number of calls, opens on the first screen.
    COLOUR and TYPE: white and ink, one dispatch red for incident marks; categories use the validated 8-slot palette. Inter Tight + Inter.
    LAYOUT: finding + figures, then map with a side file panel, then list, arrests, patterns, notes. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--bg2:light-dark(#f4f5f7,#1b1e23);--ink:light-dark(#15181d,#eceef1);--ink2:light-dark(#5b6270,#a3aab6);--line:light-dark(#dfe2e7,#2d323a);--red:light-dark(#c8102e,#ff5a6e);--state:light-dark(#e2e5ea,#2a2f37);--c1:light-dark(#257de0,#338ced);--c2:light-dark(#f47230,#e76624);--c3:light-dark(#00b894,#00a888);--c4:light-dark(#f2a600,#d28e05);--c5:light-dark(#ee7fac,#e24d8b);--c6:light-dark(#008a17,#0aac23);--c7:light-dark(#6a4ce2,#9887ef);--c8:light-dark(#9aa0a8,#6d737c)}
+:root{color-scheme:dark;--nav:#0b3046;--bg:#061a27;--bg2:#0a2536;--ink:#eceef1;--ink2:#a8b9c7;--line:#1f425a;--red:#ff5a6e;--state:#123247;--c1:#338ced;--c2:#e76624;--c3:#00a888;--c4:#d28e05;--c5:#e24d8b;--c6:#0aac23;--c7:#9887ef;--c8:#6d737c}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;line-height:1.14;text-wrap:balance;margin:0 0 .4em}
 h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:19px}
 a{color:inherit;text-underline-offset:2px}
 .band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
@@ -32,14 +35,19 @@ button,select,input{font:inherit;color:inherit}
 <body>
 
 <style>
-nav.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.top{position:sticky;top:0;z-index:20;background:var(--nav);border-bottom:1px solid #1d4a68}
 nav.top .wrap{display:flex;gap:6px 22px;align-items:center;padding:10px max(5vw,16px);flex-wrap:wrap}
 nav.top b{font-family:"Inter Tight";font-size:17px;margin-right:auto;display:flex;align-items:center;gap:8px}
+nav.top .brand{display:flex;align-items:center;gap:14px;margin-right:auto;min-width:0}
+nav.top .brand a{display:flex;align-items:center;min-height:44px;padding:0}
+nav.top .brand img{height:34px;width:auto;display:block}
+nav.top .brand b{margin:0;padding-left:14px;border-left:1px solid rgba(255,255,255,.28);color:#fff;font-size:17px;line-height:1.15;white-space:nowrap}
 nav.top b i{width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 25%,transparent)}
-nav.top a{text-decoration:none;font-size:14.5px;color:var(--ink2);padding:6px 0}nav.top a:hover{color:var(--ink)}
-nav.top a[aria-current=page]{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px var(--red)}
+nav.top a{text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#d6e2ec;padding:6px 0}nav.top a:hover{color:#fff}
+nav.top a[aria-current=page]{color:#fff;box-shadow:inset 0 -2px #fff}
 html[data-view=arrests] .v-main{display:none}html:not([data-view=arrests]) .v-arrests{display:none}
 .v-arrests{min-height:70vh}
+.hero{background:linear-gradient(180deg,var(--nav) 0,var(--bg) 420px)}
 .hero h1{font-size:clamp(32px,4.6vw,52px);max-width:22ch}
 .hero p.lede{font-size:17px;max-width:68ch;margin:.2em 0 1.4em}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:2px solid var(--ink)}
@@ -49,7 +57,7 @@ html[data-view=arrests] .v-main{display:none}html:not([data-view=arrests]) .v-ar
 .lang{max-width:68ch;margin:0 0 1.6em;padding:12px 16px;border-left:4px solid var(--red);background:var(--bg2);border-radius:0 8px 8px 0;font-size:15.5px}
 .lang b{font-family:"Inter Tight";font-size:16.5px}
 </style>
-<nav class="top"><div class="wrap"><b><i></i>Swatting Tracker</b><a href="#map">Map</a><a href="#places">By location</a><a href="#patterns">Patterns</a><a href="#caught" id="tabArrests">Arrests</a><a href="#about">About the data</a></div></nav>
+<nav class="top"><div class="wrap"><div class="brand"><a href="https://riseinfosec.org/"><img src="assets/rise-logo.png" width="161" height="34" alt="RISE Information Security Foundation"></a><b>Swatting Tracker</b></div><a href="#map">Map</a><a href="#places">By location</a><a href="#patterns">Patterns</a><a href="#caught" id="tabArrests">Arrests</a><a href="#about">About the data</a></div></nav>
 
 <header class="band hero v-main"><div class="wrap">
 <h1 id="headline">False emergency calls sent armed police to schools, officials and homes across North America</h1>
@@ -66,8 +74,15 @@ html[data-view=arrests] .v-main{display:none}html:not([data-view=arrests]) .v-ar
 .chip[aria-pressed=false]{opacity:.45}.chip[aria-pressed=false] i{background:transparent;box-shadow:inset 0 0 0 2px var(--k)}
 .filters select,.filters input{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:8px 10px;min-height:42px;font-size:16px}
 .filters input{flex:1 1 220px}
+[hidden]{display:none!important}
+#pmore,#more,#fdclear{background:var(--nav);color:#fff;border:1px solid #2a5c7e;font-weight:700}
+#pmore:hover,#more:hover,#fdclear:hover{background:#12425f}
+.filters .daterange{display:inline-flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.filters .datef{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--ink2)}
+.filters .datef input{flex:none;width:auto;min-width:150px;color:var(--ink)}
+.filters #fdclear{min-height:42px}
 #chips{display:contents}
-@media(max-width:600px){#chips{display:flex;gap:8px;overflow-x:auto;width:100%;padding-bottom:4px}#chips .chip{flex:none}.filters select{flex:1 1 40%}nav.top .wrap{flex-wrap:nowrap;overflow-x:auto}nav.top a{flex:none}nav.top b{flex:none}}
+@media(max-width:600px){nav.top .brand{flex:none;gap:10px}nav.top .brand img{height:26px}nav.top .brand b{font-size:15px;padding-left:10px}.footlogo img{height:36px}.filters .daterange{flex:1 1 100%}.filters .datef{flex:1 1 40%}.filters .datef input{flex:1;min-width:0}#chips{display:flex;gap:8px;overflow-x:auto;width:100%;padding-bottom:4px}#chips .chip{flex:none}.filters select{flex:1 1 40%}nav.top .wrap{flex-wrap:nowrap;overflow-x:auto}nav.top a{flex:none}nav.top b{flex:none}}
 .mapgrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px;align-items:start}
 @media(max-width:900px){.mapgrid{grid-template-columns:minmax(0,1fr)}}
 .mapbox{position:relative;background:var(--bg2);border-radius:14px;overflow:hidden;aspect-ratio:975/640}
@@ -93,8 +108,12 @@ html[data-view=arrests] .v-main{display:none}html:not([data-view=arrests]) .v-ar
 <select id="fstatus" aria-label="Arrest status"><option value="">Any outcome</option><option value="arr">Arrested or charged</option><option value="link">Linked to a federal case</option><option value="claim">Claimed by a group</option></select>
 <select id="fmethod" aria-label="How the threat was made"><option value="">Any method</option><option value="Phone">Phone call</option><option value="Email">Email</option><option value="Online Message">Online message</option></select>
 <select id="fthreat" aria-label="What was claimed"><option value="">Any threat</option><option value="Shooting Threat">Shooting threat</option><option value="Bomb Threat">Bomb threat</option><option value="Hostage Threat">Hostage threat</option><option value="Suicide Threat">Suicide threat</option></select>
-<input id="fq" type="search" placeholder="Search target, town or keyword" aria-label="Search incidents">
+<div class="daterange"><label class="datef">From <input id="ffrom" type="date" aria-label="From date"></label>
+<label class="datef">To <input id="fto" type="date" aria-label="To date"></label>
+<button id="fdclear" class="chip" type="button" hidden>Clear dates</button></div>
+<input id="fq" type="search" placeholder="Search target, town, keyword or date" aria-label="Search incidents">
 </div>
+<p class="small muted" id="datenote" style="margin:-6px 0 14px;max-width:70ch" hidden></p>
 <p class="small muted" id="tagnote" style="margin:-6px 0 14px;max-width:70ch" hidden></p>
 <div class="mapgrid">
 <div>
@@ -198,6 +217,7 @@ table.t td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:no
 #about .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:8px 40px}
 #about p,#about li{font-size:15px;max-width:70ch}
 footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);font-size:13.5px;color:var(--ink2)}
+.footgrid{display:flex;align-items:center;gap:14px 28px;flex-wrap:wrap}.footlogo{display:block;line-height:0}.footlogo img{height:44px;width:auto;display:block}
 </style>
 <section class="band" id="about"><div class="wrap">
 <h2>About the data</h2>
@@ -214,7 +234,7 @@ footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);font-size:13.
 </div>
 </div>
 </div></section>
-<footer><div class="wrap" id="foot">Data last updated from the tracker sheet.</div></footer>
+<footer><div class="wrap footgrid"><a class="footlogo" href="https://riseinfosec.org/"><img src="assets/rise-logo.png" width="208" height="44" alt="RISE Information Security Foundation"></a><div id="foot">Data last updated from the tracker sheet.</div></div></footer>
 <div class="tip" id="tip" role="tooltip"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
@@ -230,20 +250,38 @@ const $=id=>document.getElementById(id);
 const fd=(y,m,d)=>new Date(y,m-1,d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
 const fmtD=(o)=>{const [y,m,d]=o.date.split('-').map(Number);if(!o.date_approx)return fd(y,m,d);const r=[...o.date_text.matchAll(/(\d{1,2})-(\d{1,2})-(\d{4})/g)];if(r.length>=2)return fd(+r[0][3],+r[0][1],+r[0][2])+' – '+fd(+r[1][3],+r[1][1],+r[1][2]);if(r.length===1&&/charg/i.test(o.date_text))return 'Charged '+fd(+r[0][3],+r[0][1],+r[0][2]);if(r.length===1&&/reported/i.test(o.date_text))return 'Reported '+fd(+r[0][3],+r[0][1],+r[0][2]);return new Date(y,m-1,1).toLocaleDateString('en-US',{month:'short',year:'numeric'})};
 const regionName=o=>o.country!=='United States'?(o.region?o.region+', ':'')+o.country:(STN[o.state]||o.region||'Location not recorded');
-let ALL=[],CASES={},F={cats:new Set(CATS),year:'',status:'',method:'',threat:'',q:''},SEL=null;
+let ALL=[],CASES={},F={cats:new Set(CATS),year:'',from:'',to:'',status:'',method:'',threat:'',q:''},SEL=null;
 const tip=$('tip');
 function showTip(e,html){tip.innerHTML=html;tip.style.opacity=1;const x=Math.min(e.clientX+14,innerWidth-270);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'}
 function hideTip(){tip.style.opacity=0}
 
+/* ---------- dates ---------- */
+const MONTHS=['january','february','march','april','may','june','july','august','september','october','november','december'];
+const pad2=n=>String(n).padStart(2,'0'),isoOf=(y,m,d)=>`${y}-${pad2(m)}-${pad2(d)}`;
+/* The days an incident covers: one day, a whole month when only the month is known, or a stated range. */
+function dateBounds(){return F.from&&F.to&&F.from>F.to?[F.to,F.from]:[F.from,F.to]}
+function span(o){
+ if(o._lo)return[o._lo,o._hi];
+ let lo=o.date,hi=o.date;
+ const ds=[...o.date_text.matchAll(/(\d{1,2})-(\d{1,2})-(\d{4})/g)].map(m=>isoOf(m[3],m[1],m[2]));
+ if(/\?\?/.test(o.date_text)){const[y,m]=o.date.split('-').map(Number);lo=isoOf(y,m,1);hi=isoOf(y,m,new Date(y,m,0).getDate())}
+ else if(ds.length>=2&&/\bto\b/.test(o.date_text)){lo=ds[0]<ds[1]?ds[0]:ds[1];hi=ds[0]<ds[1]?ds[1]:ds[0]}
+ o._lo=lo;o._hi=hi;return[lo,hi]}
+/* Words the search box can match, e.g. "december 2023", "dec 25", "2023-12-25", "12-25-2023". */
+function dateWords(o){
+ if(o._dw)return o._dw;const[y,m,d]=o.date.split('-').map(Number),mn=MONTHS[m-1];
+ return o._dw=`${o.date} ${o.date_text} ${mn} ${d}, ${y} ${mn.slice(0,3)} ${d}, ${y} ${mn} ${y} ${mn.slice(0,3)} ${y}`}
+
 function pass(o){
  if(!F.cats.has(o.category))return false;
  if(F.year&&!o.date.startsWith(F.year))return false;
+ if(F.from||F.to){const[lo,hi]=span(o),[a,b]=dateBounds();if(a&&hi<a)return false;if(b&&lo>b)return false}
  if(F.status==='arr'&&o.perp_status!=='Arrested / charged')return false;
  if(F.status==='link'&&!o.case)return false;
  if(F.status==='claim'&&o.perp_status!=='Claimed / attributed to a group')return false;
  if(F.method&&!o.tags.includes(F.method))return false;
  if(F.threat&&!o.tags.includes(F.threat))return false;
- if(F.q){const h=(o.target+' '+o.role+' '+o.place+' '+o.region+' '+o.description+' '+o.category+' '+o.tags.join(' ')).toLowerCase();if(!h.includes(F.q))return false}
+ if(F.q){const h=(o.target+' '+o.role+' '+o.place+' '+o.region+' '+o.description+' '+o.category+' '+o.tags.join(' ')+' '+dateWords(o)).toLowerCase();if(!h.includes(F.q))return false}
  return true}
 
 function incHTML(o){
@@ -276,7 +314,11 @@ function filters(){
   if(F.cats.size===CATS.length){F.cats=new Set([c])}else if(F.cats.has(c)){F.cats.delete(c);if(!F.cats.size)F.cats=new Set(CATS)}else F.cats.add(c);
   document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',F.cats.has(x.dataset.c)));update()});
  $('fyear').onchange=e=>{F.year=e.target.value;update()};$('fstatus').onchange=e=>{F.status=e.target.value;update()};$('fmethod').onchange=e=>{F.method=e.target.value;update()};$('fthreat').onchange=e=>{F.threat=e.target.value;update()};
- let t;$('fq').oninput=e=>{clearTimeout(t);t=setTimeout(()=>{F.q=e.target.value.trim().toLowerCase();update()},180)}}
+ let t;$('fq').oninput=e=>{clearTimeout(t);t=setTimeout(()=>{F.q=e.target.value.trim().toLowerCase().replace(/\//g,'-');update()},180)}
+ const dates=ALL.map(o=>o.date).sort();$('ffrom').min=$('fto').min=dates[0];$('ffrom').max=$('fto').max=dates[dates.length-1];
+ const setDates=()=>{F.from=$('ffrom').value;F.to=$('fto').value;$('fdclear').hidden=!(F.from||F.to);update()};
+ $('ffrom').onchange=$('fto').onchange=setDates;
+ $('fdclear').onclick=()=>{$('ffrom').value=$('fto').value='';setDates()}}
 
 /* ---------- map ---------- */
 let proj,W=975,H=610;
@@ -411,6 +453,9 @@ function charts(d){
 $('more').onclick=()=>{caught.all=true;caught(ALL)};
 $('pmore').onclick=()=>{groupsList.all=!groupsList.all;groupsList(ALL.filter(pass))};
 const METHODS=new Set(['Phone','Email','Online Message']),THREATS=new Set(['Shooting Threat','Bomb Threat','Hostage Threat','Suicide Threat']);
+function dateNote(){const el=$('datenote'),[a,b]=dateBounds();if(!a&&!b){el.hidden=true;return}
+ const f=iso=>{const[y,m,d]=iso.split('-').map(Number);return fd(y,m,d)};
+ el.textContent=(a&&b?`Showing incidents from ${f(a)} to ${f(b)}.`:a?`Showing incidents from ${f(a)} onward.`:`Showing incidents up to ${f(b)}.`)+' Incidents with only a month or a date range are included when they overlap these dates.';el.hidden=false}
 function tagNote(){const el=$('tagnote');if(!F.method&&!F.threat){el.hidden=true;return}
  const n=ALL.filter(o=>o.tags.some(t=>METHODS.has(t)||THREATS.has(t))).length;
  el.textContent=`Method and threat tags are recorded for ${n} of ${ALL.length} incidents, so these filters leave out incidents with no tag.`;el.hidden=false}
@@ -423,7 +468,7 @@ function route(){
  const tab=$('tabArrests');if(v==='arrests')tab.setAttribute('aria-current','page');else tab.removeAttribute('aria-current');
  requestAnimationFrame(()=>{const t=h.length>1&&h!=='#caught'?document.getElementById(decodeURIComponent(h.slice(1))):null;if(t)t.scrollIntoView();else scrollTo(0,0)})}
 addEventListener('hashchange',route);route();
-function update(){const d=ALL.filter(pass);mapDraw(d);panel();groupsList(d);caught(ALL);charts(d);tagNote()}
+function update(){const d=ALL.filter(pass);mapDraw(d);panel();groupsList(d);caught(ALL);charts(d);tagNote();dateNote()}
 
 Promise.all([fetch('data.json').then(r=>r.json()),fetch('regions.json').then(r=>r.json())]).then(([data,us])=>{
  ALL=data.incidents;CASES=data.cases;header();filters();mapInit(us);update();route();

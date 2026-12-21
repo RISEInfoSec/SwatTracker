@@ -81,6 +81,20 @@ To tag older incidents, run **Actions > Backfill incident tags**. With "Also rea
 uses keyword rules only (free, conservative, never changes an incident that already has tags). With it on, Claude
 reads the article for incidents still untagged; this uses API credits, so start with a small batch.
 
+## Look and feel
+
+The page uses the RISE Information Security Foundation branding: the logo in the top bar and footer
+(`assets/rise-logo.png`), the RISE navy (`#0b3046`, the `--nav` colour at the top of `index.html`), uppercase
+navigation and serif headings. The page is always dark, whatever the visitor's system setting. To change the colours,
+edit the variables in the `:root{...}` line near the top of `index.html`.
+
+## Searching by date
+
+The map section has **From** and **To** date fields. Fill in one or both to see only incidents in that period, and
+click **Clear dates** to reset. They combine with every other filter. Incidents with only a month known, or a stated
+date range, are included when they overlap the dates you pick. The search box also understands dates, for example
+`december 2023`, `dec 25, 2023`, `12/25/2023` or `2024-03-15`.
+
 ## Arrests tab
 
 The arrests table and the prosecutions now live on their own tab (`#caught`). That tab always shows everything
