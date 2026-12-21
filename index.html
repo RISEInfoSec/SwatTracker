@@ -93,7 +93,7 @@ html[data-view=arrests] .v-main{display:none}html:not([data-view=arrests]) .v-ar
 .mapview{position:absolute;left:10px;top:10px;display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--bg)}
 .mapview button{border:0;background:none;color:var(--ink);padding:0 12px;min-height:40px;font-size:14px;cursor:pointer}
 .mapview button[aria-pressed=true]{background:var(--c1);color:#fff}
-.ctry{fill:var(--state);stroke:var(--bg);stroke-width:.5;pointer-events:none}.sphere{fill:none;stroke:var(--line);stroke-width:1;pointer-events:none}.grat{fill:none;stroke:var(--line);stroke-width:.4;opacity:.5;pointer-events:none}
+.ctry{fill:var(--state);stroke:var(--bg);stroke-width:.5;cursor:pointer}.ctry.has{fill:color-mix(in srgb,var(--c1) 14%,var(--state))}.ctry:hover{fill:color-mix(in srgb,var(--c1) 22%,var(--state))}.ctry.sel{fill:color-mix(in srgb,var(--c1) 30%,var(--state))}.sphere{fill:none;stroke:var(--line);stroke-width:1;pointer-events:none}.grat{fill:none;stroke:var(--line);stroke-width:.4;opacity:.5;pointer-events:none}
 .zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px}
 .zoom button{width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--bg);font-size:20px;cursor:pointer}
 .maplegend{position:absolute;left:12px;bottom:10px;font-size:12.5px;color:var(--ink2);background:color-mix(in srgb,var(--bg2) 85%,transparent);padding:4px 8px;border-radius:6px}
@@ -356,10 +356,15 @@ function mapInit(topo){
  svg.call(zoom);
  document.querySelectorAll('.mapview button').forEach(btn=>btn.onclick=()=>setView(btn.dataset.v));
  $('zin').onclick=()=>svg.transition().call(zoom.scaleBy,1.6);$('zout').onclick=()=>svg.transition().call(zoom.scaleBy,1/1.6);$('zreset').onclick=()=>svg.transition().call(zoom.transform,d3.zoomIdentity)}
+const CALIAS={'United States of America':'United States'};
+function cname(f){const n=f.properties.name;return CALIAS[n]||n}
 function drawWorld(){
  const g=d3.select('#world');g.selectAll('*').remove();const path=d3.geoPath(PW);
  g.append('path').datum({type:'Sphere'}).attr('class','sphere').attr('d',path);
- if(worldTopo){g.selectAll('path.ctry').data(topojson.feature(worldTopo,worldTopo.objects.countries).features).join('path').attr('class','ctry').attr('d',path)}
+ if(worldTopo){const have=new Set(FULL.map(o=>o.country));
+  g.selectAll('path.ctry').data(topojson.feature(worldTopo,worldTopo.objects.countries).features).join('path').attr('class',f=>'ctry'+(have.has(cname(f))?' has':'')).attr('d',path).attr('data-n',f=>f.properties.name)
+   .on('click',(e,f)=>{e.stopPropagation();selectPlace({type:'country',cn:cname(f),name:f.properties.name})})
+   .on('mousemove',(e,f)=>{const n=pool().filter(pass).filter(o=>o.country===cname(f)).length;showTip(e,`<b>${esc(f.properties.name)}</b><br>${n} incident${n===1?'':'s'}`)}).on('mouseleave',hideTip)}
  else g.append('path').datum(d3.geoGraticule10()).attr('class','grat').attr('d',path)}
 function setView(v){
  if(v===MV)return;MV=v;SEL=null;
@@ -378,6 +383,7 @@ function mapDraw(d){
   .attr('tabindex',0).attr('role','button').attr('aria-label',g=>`${g.name}: ${g.v.length} incident${g.v.length>1?"s":""}`)
   .on('click',(e,g)=>{e.stopPropagation();selectPlace({type:'place',k:g.k,name:g.name})}).on('keydown',(e,g)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectPlace({type:'place',k:g.k,name:g.name})}})
   .on('mousemove',(e,g)=>showTip(e,`<b>${esc(g.name)}</b><br>${g.v.length} incident${g.v.length>1?'s':''}`)).on('mouseleave',hideTip);
+ d3.selectAll('.ctry').classed('sel',f=>SEL&&SEL.type==='country'&&SEL.cn===cname(f));
  d3.selectAll('.st').classed('sel',s=>SEL&&SEL.type==='state'&&SEL.code===s.id&&SEL.country===(s.properties.gu==='CAN'?'Canada':'United States'));
  $('maplegend').textContent=MV==='world'?`${d.filter(o=>o.lat!=null).length} incidents shown worldwide`+(worldTopo||!WORLDDONE?'':' (country outlines could not load)'):`${d.filter(NA).length} US and Canadian incidents shown`;
  const fx=MV==='world'?0:d.filter(o=>!NA(o)).length,nl=d.filter(o=>ONMAP(o)&&o.lat==null).length;
@@ -390,6 +396,7 @@ function panel(){
   const recent=[...d].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,8);$('plist').innerHTML='<p class="small muted" style="margin:10px 0 0">Most recent in the log:</p>'+recent.map(incHTML).join('');return}
  if(SEL.type==='place')v=d.filter(o=>placeKey(o)===SEL.k&&ONMAP(o));
  else if(SEL.type==='state')v=d.filter(o=>o.state===SEL.code&&o.country===SEL.country);
+ else if(SEL.type==='country')v=d.filter(o=>o.country===SEL.cn);
  else if(SEL.type==='out')v=d.filter(o=>!NA(o));
  else v=d.filter(o=>ONMAP(o)&&o.lat==null);
  v.sort((a,b)=>b.date.localeCompare(a.date));
