@@ -90,6 +90,10 @@ html[data-view=arrests] .v-main{display:none}html:not([data-view=arrests]) .v-ar
 .st{fill:var(--state);stroke:var(--bg);stroke-width:1;cursor:pointer}.st:hover{fill:color-mix(in srgb,var(--c1) 22%,var(--state))}
 .st.sel{fill:color-mix(in srgb,var(--c1) 30%,var(--state))}
 .dot{fill:var(--red);fill-opacity:.72;stroke:var(--bg);stroke-width:1.5;cursor:pointer}.dot:hover,.dot.sel{fill-opacity:1;stroke:var(--ink)}
+.mapview{position:absolute;left:10px;top:10px;display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--bg)}
+.mapview button{border:0;background:none;color:var(--ink);padding:0 12px;min-height:40px;font-size:14px;cursor:pointer}
+.mapview button[aria-pressed=true]{background:var(--c1);color:#fff}
+.ctry{fill:var(--state);stroke:var(--bg);stroke-width:.5;pointer-events:none}.sphere{fill:none;stroke:var(--line);stroke-width:1;pointer-events:none}.grat{fill:none;stroke:var(--line);stroke-width:.4;opacity:.5;pointer-events:none}
 .zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px}
 .zoom button{width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--bg);font-size:20px;cursor:pointer}
 .maplegend{position:absolute;left:12px;bottom:10px;font-size:12.5px;color:var(--ink2);background:color-mix(in srgb,var(--bg2) 85%,transparent);padding:4px 8px;border-radius:6px}
@@ -101,7 +105,7 @@ html[data-view=arrests] .v-main{display:none}html:not([data-view=arrests]) .v-ar
 </style>
 <section class="band v-main" id="map"><div class="wrap">
 <h2>Click the map to open an area's incidents</h2>
-<p class="muted" style="max-width:70ch;margin-top:0">Each red dot is a town or county in the US or Canada; bigger dots mean more incidents. Click a dot for that place, or a state or province for everything in it. Scroll or use the buttons to zoom. The filters apply to the map, the list and the charts.</p>
+<p class="muted" style="max-width:70ch;margin-top:0">Each red dot is a town or county; bigger dots mean more incidents. Click a dot for that place, or (in the North America view) a state or province for everything in it. Switch to World to see incidents elsewhere. Outside the US and Canada, dots sit at the middle of the country. Scroll or use the buttons to zoom. The filters apply to the map, the list and the charts.</p>
 <div class="filters" id="filters">
 <div id="chips"></div>
 <select id="fera" aria-label="Time period" hidden><option value="tracked">Tracked period (Dec 2023 on)</option><option value="hist">Historical (2002 to Dec 2023)</option><option value="all">Everything</option></select>
@@ -119,7 +123,8 @@ html[data-view=arrests] .v-main{display:none}html:not([data-view=arrests]) .v-ar
 <p class="small muted" id="eranote" style="margin:-6px 0 14px;max-width:70ch" hidden></p>
 <div class="mapgrid">
 <div>
-<div class="mapbox" id="mapbox"><svg id="svg" viewBox="0 0 975 640" role="img" aria-label="Map of incidents by place"><g id="g"><g id="states"></g><g id="dots"></g></g></svg>
+<div class="mapbox" id="mapbox"><svg id="svg" viewBox="0 0 975 640" role="img" aria-label="Map of incidents by place"><g id="g"><g id="world" style="display:none"></g><g id="states"></g><g id="dots"></g></g></svg>
+<div class="mapview" role="group" aria-label="Map area"><button type="button" data-v="na" aria-pressed="true">North America</button><button type="button" data-v="world" aria-pressed="false">World</button></div>
 <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zreset" aria-label="Reset map" style="font-size:14px">↺</button></div>
 <div class="maplegend" id="maplegend"></div></div>
 <p class="foreign" id="foreign"></p>
@@ -328,14 +333,16 @@ function filters(){
 /* ---------- map ---------- */
 let proj,W=975,H=610;
 const PRV={AB:'Alberta',BC:'British Columbia',MB:'Manitoba',NB:'New Brunswick',NL:'Newfoundland and Labrador',NS:'Nova Scotia',NT:'Northwest Territories',NU:'Nunavut',ON:'Ontario',PE:'Prince Edward Island',QC:'Quebec',SK:'Saskatchewan',YT:'Yukon'};
-const ONMAP=o=>o.country==='United States'||o.country==='Canada';
+let MV='na';
+const NA=o=>o.country==='United States'||o.country==='Canada';
+const ONMAP=o=>MV==='world'||NA(o);
 const rName=(code,gu)=>gu==='CAN'?PRV[code]||code:STN[code]||code;
-let zoom,svg,gz,kNow=1;
+let zoom,svg,gz,kNow=1,PNA,PW,NAEXT,worldTopo=null,worldTried=false;
 function mapInit(topo){
  svg=d3.select('#svg');gz=d3.select('#g');
  const fc=topojson.feature(topo,topo.objects.regions);
  const focus={type:'MultiPoint',coordinates:[[-128,24.5],[-58,24.5],[-128,58],[-58,58],[-95,62],[-95,24.5]]};
- H=640;proj=d3.geoConicConformal().parallels([33,60]).rotate([95,0]).fitExtent([[10,10],[W-10,H-10]],focus);
+ H=640;proj=PNA=d3.geoConicConformal().parallels([33,60]).rotate([95,0]).fitExtent([[10,10],[W-10,H-10]],focus);
  const b=d3.geoPath(proj).bounds(fc);
  svg.attr('viewBox',`0 0 ${W} ${H}`);$('mapbox').style.aspectRatio=`${W}/${H}`;
  const path=d3.geoPath(proj);
@@ -343,20 +350,38 @@ function mapInit(topo){
   .on('click',(e,d)=>selectPlace({type:'state',code:d.id,country:d.properties.gu==='CAN'?'Canada':'United States',name:rName(d.id,d.properties.gu)}));
  d3.select('#states').append('path').datum(topojson.mesh(topo,topo.objects.regions,(a,c)=>a!==c&&a.properties.gu===c.properties.gu)).attr('fill','none').attr('stroke','var(--bg)').attr('stroke-width',1).attr('pointer-events','none');
  d3.select('#states').append('path').datum(topojson.mesh(topo,topo.objects.regions,(a,c)=>a.properties.gu!==c.properties.gu)).attr('fill','none').attr('stroke','var(--ink2)').attr('stroke-width',1.2).attr('stroke-dasharray','4 3').attr('pointer-events','none');
- zoom=d3.zoom().scaleExtent([1,14]).translateExtent([[Math.min(0,b[0][0]),Math.min(0,b[0][1])],[Math.max(W,b[1][0]),Math.max(H,b[1][1])]]).on('zoom',e=>{kNow=e.transform.k;gz.attr('transform',e.transform);gz.selectAll('.dot').attr('r',d=>d.r/Math.sqrt(kNow)).attr('stroke-width',1.5/kNow)});
+ NAEXT=[[Math.min(0,b[0][0]),Math.min(0,b[0][1])],[Math.max(W,b[1][0]),Math.max(H,b[1][1])]];
+ PW=d3.geoNaturalEarth1();PW.fitSize([W-20,H-20],{type:'Sphere'});{const bb=d3.geoPath(PW).bounds({type:'Sphere'});PW.translate([PW.translate()[0]+10+((W-20)-(bb[1][0]-bb[0][0]))/2,PW.translate()[1]+10+((H-20)-(bb[1][1]-bb[0][1]))/2])}
+ zoom=d3.zoom().scaleExtent([1,14]).translateExtent(NAEXT).on('zoom',e=>{kNow=e.transform.k;gz.attr('transform',e.transform);gz.selectAll('.dot').attr('r',d=>d.r/Math.sqrt(kNow)).attr('stroke-width',1.5/kNow)});
  svg.call(zoom);
+ document.querySelectorAll('.mapview button').forEach(btn=>btn.onclick=()=>setView(btn.dataset.v));
  $('zin').onclick=()=>svg.transition().call(zoom.scaleBy,1.6);$('zout').onclick=()=>svg.transition().call(zoom.scaleBy,1/1.6);$('zreset').onclick=()=>svg.transition().call(zoom.transform,d3.zoomIdentity)}
+function drawWorld(){
+ const g=d3.select('#world');g.selectAll('*').remove();const path=d3.geoPath(PW);
+ g.append('path').datum({type:'Sphere'}).attr('class','sphere').attr('d',path);
+ if(worldTopo){g.selectAll('path.ctry').data(topojson.feature(worldTopo,worldTopo.objects.countries).features).join('path').attr('class','ctry').attr('d',path)}
+ else g.append('path').datum(d3.geoGraticule10()).attr('class','grat').attr('d',path)}
+function setView(v){
+ if(v===MV)return;MV=v;SEL=null;
+ document.querySelectorAll('.mapview button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
+ proj=v==='world'?PW:PNA;
+ $('states').style.display=v==='world'?'none':'';$('world').style.display=v==='world'?'':'none';
+ zoom.translateExtent(v==='world'?[[0,0],[W,H]]:NAEXT);svg.call(zoom.transform,d3.zoomIdentity);
+ svg.attr('aria-label',v==='world'?'World map of incidents by country or place':'Map of incidents by place');
+ if(v==='world'){drawWorld();if(!worldTopo&&!worldTried){worldTried=true;fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json').then(r=>r.json()).then(t=>{worldTopo=t;drawWorld()}).catch(()=>{}).finally(()=>{WORLDDONE=true;if(MV==='world')mapDraw(pool().filter(pass))})}}
+ update()}
+let WORLDDONE=false;
 function placeKey(o){return o.geo_precision==='state'?'state:'+o.country+o.state:(o.lat+','+o.lon)}
 function mapDraw(d){
- const groups=d3.groups(d.filter(o=>o.lat!=null&&ONMAP(o)),placeKey).map(([k,v])=>{const xy=proj([v[0].lon,v[0].lat]);return xy?{k,v,x:xy[0],y:xy[1],r:3+Math.sqrt(v.length)*2.4,name:v[0].geo_precision==='state'?(v[0].country==='Canada'?PRV[v[0].state]||v[0].region:STN[v[0].state]||v[0].region)+' (province/state only)':v[0].place}:null}).filter(Boolean).sort((a,b)=>b.v.length-a.v.length);
+ const groups=d3.groups(d.filter(o=>o.lat!=null&&ONMAP(o)),placeKey).map(([k,v])=>{const xy=proj([v[0].lon,v[0].lat]);return xy?{k,v,x:xy[0],y:xy[1],r:3+Math.sqrt(v.length)*2.4,name:!NA(v[0])?(v[0].geo_precision==='country'?v[0].country+' (country only)':(v[0].place||v[0].country)):v[0].geo_precision==='state'?(v[0].country==='Canada'?PRV[v[0].state]||v[0].region:STN[v[0].state]||v[0].region)+' (province/state only)':v[0].place}:null}).filter(Boolean).sort((a,b)=>b.v.length-a.v.length);
  d3.select('#dots').selectAll('circle').data(groups,g=>g.k).join('circle').attr('class',g=>'dot'+(SEL&&SEL.type==='place'&&SEL.k===g.k?' sel':'')).attr('cx',g=>g.x).attr('cy',g=>g.y).attr('r',g=>g.r/Math.sqrt(kNow)).attr('stroke-width',1.5/kNow)
   .attr('tabindex',0).attr('role','button').attr('aria-label',g=>`${g.name}: ${g.v.length} incident${g.v.length>1?"s":""}`)
   .on('click',(e,g)=>{e.stopPropagation();selectPlace({type:'place',k:g.k,name:g.name})}).on('keydown',(e,g)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectPlace({type:'place',k:g.k,name:g.name})}})
   .on('mousemove',(e,g)=>showTip(e,`<b>${esc(g.name)}</b><br>${g.v.length} incident${g.v.length>1?'s':''}`)).on('mouseleave',hideTip);
  d3.selectAll('.st').classed('sel',s=>SEL&&SEL.type==='state'&&SEL.code===s.id&&SEL.country===(s.properties.gu==='CAN'?'Canada':'United States'));
- $('maplegend').textContent=`${d.filter(ONMAP).length} US and Canadian incidents shown`;
- const fx=d.filter(o=>!ONMAP(o)).length,nl=d.filter(o=>ONMAP(o)&&o.lat==null).length;
- $('foreign').innerHTML=[fx?`<button data-f="out">${fx} incident${fx>1?'s':''} elsewhere</button> (Europe and New Zealand)`:'',nl?`<button data-f="none">${nl} with no location recorded</button>`:''].filter(Boolean).join(' · ')}
+ $('maplegend').textContent=MV==='world'?`${d.filter(o=>o.lat!=null).length} incidents shown worldwide`+(worldTopo||!WORLDDONE?'':' (country outlines could not load)'):`${d.filter(NA).length} US and Canadian incidents shown`;
+ const fx=MV==='world'?0:d.filter(o=>!NA(o)).length,nl=d.filter(o=>ONMAP(o)&&o.lat==null).length;
+ $('foreign').innerHTML=[fx?`<button data-f="out">${fx} incident${fx>1?'s':''} elsewhere</button> (see the World view)`:'',nl?`<button data-f="none">${nl} with no location recorded</button>`:''].filter(Boolean).join(' · ')}
 $('foreign').addEventListener('click',e=>{const b=e.target.closest('button');if(b)selectPlace({type:b.dataset.f,name:b.dataset.f==='out'?'Outside the US and Canada':'No location recorded'})});
 function selectPlace(s){SEL=s;hideTip();panel();mapDraw(pool().filter(pass));if(innerWidth<900)document.querySelector('.panel').scrollIntoView({block:'start'})}
 function panel(){
@@ -365,7 +390,7 @@ function panel(){
   const recent=[...d].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,8);$('plist').innerHTML='<p class="small muted" style="margin:10px 0 0">Most recent in the log:</p>'+recent.map(incHTML).join('');return}
  if(SEL.type==='place')v=d.filter(o=>placeKey(o)===SEL.k&&ONMAP(o));
  else if(SEL.type==='state')v=d.filter(o=>o.state===SEL.code&&o.country===SEL.country);
- else if(SEL.type==='out')v=d.filter(o=>!ONMAP(o));
+ else if(SEL.type==='out')v=d.filter(o=>!NA(o));
  else v=d.filter(o=>ONMAP(o)&&o.lat==null);
  v.sort((a,b)=>b.date.localeCompare(a.date));
  $('ptitle').textContent=SEL.name;

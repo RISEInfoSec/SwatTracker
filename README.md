@@ -144,3 +144,7 @@ How it behaves:
 
 Four rows are the Nov 2026 European school bomb-threat email wave (wave name "European school bomb-threat email wave (Nov 2026)"). They are mass hoax emails rather than armed-response swattings, so drop them if you want a stricter definition.
 The Google Sheet sync will add these rows to the sheet on its next run, like any other new incident.
+
+## World map view
+
+The map has a "North America / World" switch. World view plots every incident that has coordinates. Outside the US and Canada the dots sit at the middle of the country. Country outlines load from the world-atlas file on cdn.jsdelivr.net; if that fails the map still shows the dots on a plain grid.
