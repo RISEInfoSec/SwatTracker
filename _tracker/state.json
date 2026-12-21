@@ -435,7 +435,47 @@
   "https://balleralert.com/jacob-deady-swatting-fake-stabbing-graduation": {
    "d": "2026-12-20",
    "r": "pending"
+  },
+  "https://wral.com/news/local/swatting-calls-prompt-large-police-response-granville-franklin-county-dec-2026": {
+   "d": "2026-12-21",
+   "r": "added"
+  },
+  "https://newschannel20.com/news/local/jacksonville-police-investigating-a-swatting-incident-involving-a-minor/article_64037d69-3b33-4975-801e-7a6f0a204ce8.html": {
+   "d": "2026-12-21",
+   "r": "added"
+  },
+  "https://nytimes.com/2026/12/20/us/alabama-swatting-attack.html": {
+   "d": "2026-12-21",
+   "r": "rejected"
+  },
+  "https://youtube.com/watch?v=Fr0-gZO-5lM": {
+   "d": "2026-12-21",
+   "r": "rejected"
+  },
+  "https://myjournalcourier.com/news/article/swatting-call-prompts-heavy-police-response-jackso-22590000.php": {
+   "d": "2026-12-21",
+   "r": "rejected"
+  },
+  "https://wcia.com/morgan-county/law-enforcement-agencies-respond-to-false-shooting-juvenile-swatted-in-jacksonville": {
+   "d": "2026-12-21",
+   "r": "pending"
+  },
+  "https://wlds.com/swatting-call-investigated": {
+   "d": "2026-12-21",
+   "r": "merged"
+  },
+  "https://yahoo.com/news/us/articles/alabama-man-family-came-tuscaloosa-163000943.html": {
+   "d": "2026-12-21",
+   "r": "pending"
+  },
+  "https://lufkindailynews.com/news_reuters/national/lion-shown-swatting-tire-of-safari-vehicle-sparking-controversy/article_93e7a242-ebeb-556d-bebb-f68959c24de6.html": {
+   "d": "2026-12-21",
+   "r": "rejected"
+  },
+  "https://newsbreak.com/towson-md/crime/7117-9604_1797729458_mbghgjki-officers-investigate-possible-swatting-at-residence": {
+   "d": "2026-12-21",
+   "r": "rejected"
   }
  },
- "last_run": "2026-12-20T16:09:09+00:00"
+ "last_run": "2026-12-21T20:14:31+00:00"
 }

@@ -317,5 +317,59 @@
    "wave": null,
    "groups": []
   }
+ },
+ {
+  "seen": "2026-12-21",
+  "url": "https://www.wcia.com/morgan-county/law-enforcement-agencies-respond-to-false-shooting-juvenile-swatted-in-jacksonville/",
+  "title": "Law enforcement agencies respond to false shooting, juvenile ' swatted ' in Jacksonville",
+  "why": "confidence medium",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "Title and snippet describe a false shooting report in Jacksonville in which a juvenile was 'swatted' and multiple law enforcement agencies responded.",
+   "date": null,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Police and other agencies responded to a false shooting report in Jacksonville in which a juvenile was swatted after social media activity. The article text was unavailable, so further details are unknown.",
+   "city": "Jacksonville",
+   "state": "IL",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-21",
+  "url": "https://www.yahoo.com/news/us/articles/alabama-man-family-came-tuscaloosa-163000943.html",
+  "title": "Alabama man's family came to Tuscaloosa for his University of Alabama graduation, and ... - Yahoo",
+  "why": "confidence medium",
+  "model_output": {
+   "is_incident": true,
+   "confidence": "medium",
+   "reason": "A man was arrested and charged with felony swatting for a false 911 assault report on December 11 that drew a multi-officer response in Tuscaloosa County.",
+   "date": "2026-12-11",
+   "target": "Tuscaloosa riverfront",
+   "role": "Public riverfront area",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "A man allegedly called 911 and falsely reported being attacked along the Tuscaloosa riverfront. Multiple officers responded and found no evidence of an assault; he was arrested and charged with felony swatting.",
+   "city": "Tuscaloosa",
+   "state": "AL",
+   "country": "United States",
+   "perp_status": "Arrested / charged",
+   "wave": null,
+   "groups": []
+  }
  }
 ]
