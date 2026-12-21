@@ -1,0 +1,3060 @@
+{
+ "generated": "2026-12-21",
+ "covers": "2002 to 2023-12-24",
+ "incidents": [
+  {
+   "date": "2002-01-01",
+   "date_text": "??-??-2002",
+   "date_approx": true,
+   "target": "Private residences (60+ cities)",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Hostage Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "Earliest documented swatting: a ring of phone phreaks made fake 911 calls in more than 60 cities against over 100 victims between 2002 and 2006.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://ca.news.yahoo.com/blogs/dailybrew/what-is--swatting--and-why-does-it-keep-happening-190008777.html",
+     "source": "ca.news.yahoo.com"
+    },
+    {
+     "url": "https://www.fbi.gov/news/stories/the-crime-of-swatting-fake-9-1-1-calls-have-real-consequences1",
+     "source": "fbi.gov"
+    },
+    {
+     "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2008/rosoffSent.htm",
+     "source": "justice.gov"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Five members were sentenced in federal court; the Rosoff case alone involved more than 250 victims.",
+   "perp_links": [
+    {
+     "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2008/rosoffSent.htm",
+     "source": "justice.gov"
+    }
+   ],
+   "groups": [],
+   "case": "texas-party-line",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2004-01-01",
+   "date_text": "??-??-2004",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Hostage Threat"
+   ],
+   "party": "",
+   "description": "The FBI dates the first swatting by a teenage phreaker, later sentenced to 135 months, to 2004. Other accounts put his first hostage-hoax call in 2005.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://www.fbi.gov/news/stories/the-crime-of-swatting-fake-9-1-1-calls-have-real-consequences1",
+     "source": "fbi.gov"
+    },
+    {
+     "url": "https://www.insidehook.com/culture/brief-history-swatting",
+     "source": "insidehook.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "The caller was 14 at the time. He was sentenced in June 2009, at age 19.",
+   "perp_links": [
+    {
+     "url": "https://www.justice.gov/archive/usao/txn/PressRel09/weigman_benton_swat_sen_pr.html",
+     "source": "justice.gov"
+    }
+   ],
+   "groups": [],
+   "case": "texas-party-line",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2006-06-12",
+   "date_text": "06-12-2006",
+   "date_approx": false,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Hostage Threat",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A spoofed 911 call said the caller held hostages and had killed family members. SWAT was sent to the home of a party-line chat member's parents.",
+   "place": "Alvarado, Texas",
+   "state": "TX",
+   "region": "Texas",
+   "country": "United States",
+   "lat": 32.4065,
+   "lon": -97.2117,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.csoonline.com/article/523576/malware-cybercrime-blind-phone-hacker-gets-11-year-sentence.html",
+     "source": "csoonline.com"
+    },
+    {
+     "url": "https://www.fbi.gov/dallas/press-releases/2009/dl111609.htm/",
+     "source": "fbi.gov"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "The caller was sentenced to 30 months. Two co-conspirators later received 135 and 108 months.",
+   "perp_links": [
+    {
+     "url": "https://www.csoonline.com/article/523576/malware-cybercrime-blind-phone-hacker-gets-11-year-sentence.html",
+     "source": "csoonline.com"
+    }
+   ],
+   "groups": [],
+   "case": "texas-party-line",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2011-08-29",
+   "date_text": "08-29-2011",
+   "date_approx": false,
+   "target": "Eric Neustadter",
+   "role": "Xbox Live community figure",
+   "category": "Celebrity / public figure",
+   "subcategory": "Celebrity",
+   "tags": [
+    "Online Message"
+   ],
+   "party": "",
+   "description": "King County deputies answered a 911 request sent as a text message through AT&T's emergency service. No one was hurt.",
+   "place": "King County, Washington",
+   "state": "WA",
+   "region": "Washington",
+   "country": "United States",
+   "lat": 47.49,
+   "lon": -121.805,
+   "geo_precision": "county",
+   "links": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Eric_Neustadter",
+     "source": "en.wikipedia.org"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2012-05-01",
+   "date_text": "05-??-2012",
+   "date_approx": true,
+   "target": "Erick Erickson",
+   "role": "Conservative commentator",
+   "category": "Political / government",
+   "subcategory": "Political commentator / media",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "A caller claimed to have shot his wife and gave Erickson's address; police came to his Atlanta home. He said he was at least the third conservative targeted recently.",
+   "place": "Atlanta, Georgia",
+   "state": "GA",
+   "region": "Georgia",
+   "country": "United States",
+   "lat": 33.749,
+   "lon": -84.388,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.insidehook.com/culture/brief-history-swatting",
+     "source": "insidehook.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2012-10-01",
+   "date_text": "10-??-2012",
+   "date_approx": true,
+   "target": "Justin Bieber",
+   "role": "Celebrity",
+   "category": "Celebrity / public figure",
+   "subcategory": "Celebrity",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Police responded to a report that an armed man was inside his home and found it was a hoax.",
+   "place": "Los Angeles, California",
+   "state": "CA",
+   "region": "California",
+   "country": "United States",
+   "lat": 34.0522,
+   "lon": -118.2437,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.washingtonexaminer.com/red-alert-politics/247796/10-celebrities-who-have-been-swatted/",
+     "source": "washingtonexaminer.com"
+    },
+    {
+     "url": "https://edition.cnn.com/2013/01/23/showbiz/gallery/celebrity-swatting-victims",
+     "source": "edition.cnn.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A 12-year-old boy was charged in February 2013 over the Kutcher and Bieber calls. He is not named.",
+   "perp_links": [
+    {
+     "url": "https://www.ranker.com/list/celebrity-swatting-victims/celebrity-lists",
+     "source": "ranker.com"
+    }
+   ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2012-10-03",
+   "date_text": "10-03-2012",
+   "date_approx": false,
+   "target": "Ashton Kutcher",
+   "role": "Celebrity",
+   "category": "Celebrity / public figure",
+   "subcategory": "Celebrity",
+   "tags": [
+    "Online Message",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A text message to 911 reported a home-invasion robbery with possible gunshot injuries at his house. He was not home.",
+   "place": "Los Angeles, California",
+   "state": "CA",
+   "region": "California",
+   "country": "United States",
+   "lat": 34.0522,
+   "lon": -118.2437,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.ranker.com/list/celebrity-swatting-victims/celebrity-lists",
+     "source": "ranker.com"
+    },
+    {
+     "url": "https://www.washingtonexaminer.com/red-alert-politics/247796/10-celebrities-who-have-been-swatted/",
+     "source": "washingtonexaminer.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A 12-year-old boy was charged in February 2013 over the Kutcher and Bieber calls. He is not named.",
+   "perp_links": [
+    {
+     "url": "https://www.hollywoodreporter.com/news/general-news/swatting-selena-gomez-justin-timberlake-434003/",
+     "source": "hollywoodreporter.com"
+    }
+   ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2013-01-01",
+   "date_text": "??-??-2013",
+   "date_approx": true,
+   "target": "University of Arizona",
+   "role": "",
+   "category": "School",
+   "subcategory": "College / university",
+   "tags": [
+    "Bomb Threat",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A caller reported a bomb threat and an active shooter on campus during a 2013 swatting and doxxing spree.",
+   "place": "Tucson, Arizona",
+   "state": "AZ",
+   "region": "Arizona",
+   "country": "United States",
+   "lat": 32.2226,
+   "lon": -110.9747,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.ranker.com/list/swatting-incidents/jessika-gilbert",
+     "source": "ranker.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "The spree's leader was sentenced to two years in prison in July 2016.",
+   "perp_links": [
+    {
+     "url": "https://krebsonsecurity.com/?p=35429",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "groups": [],
+   "case": "mir-islam",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2013-01-18",
+   "date_text": "01-18-2013",
+   "date_approx": false,
+   "target": "Kardashian-Jenner family",
+   "role": "Celebrity",
+   "category": "Celebrity / public figure",
+   "subcategory": "Celebrity",
+   "tags": [],
+   "party": "",
+   "description": "The family home was targeted by a false emergency call, one of several celebrity swattings in California that winter.",
+   "place": "California",
+   "state": "CA",
+   "region": "California",
+   "country": "United States",
+   "lat": 36.2815,
+   "lon": -119.9189,
+   "geo_precision": "state",
+   "links": [
+    {
+     "url": "https://www.cnn.com/2013/01/23/showbiz/gallery/celebrity-swatting-victims/index.html",
+     "source": "cnn.com"
+    },
+    {
+     "url": "https://www.hollywoodreporter.com/gallery/dont-call-911-celebrity-swatting-434005/",
+     "source": "hollywoodreporter.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2013-03-14",
+   "date_text": "03-14-2013",
+   "date_approx": false,
+   "target": "Brian Krebs",
+   "role": "Cybersecurity journalist",
+   "category": "Political / government",
+   "subcategory": "Political commentator / media",
+   "tags": [
+    "Phone",
+    "Hostage Threat"
+   ],
+   "party": "",
+   "description": "Police surrounded his home after fraudulent reports of a hostage situation. A spoofed call followed his reporting on a Russian cybercrime site.",
+   "place": "Annandale, Virginia",
+   "state": "VA",
+   "region": "Virginia",
+   "country": "United States",
+   "lat": 38.8304,
+   "lon": -77.1964,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://techcrunch.com/2013/03/18/security-expert-brian-krebs-faced-a-real-life-swating-after-posting-about-russian-cybercrime-site",
+     "source": "techcrunch.com"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2016/06/mir-islam-the-guy-the-govt-says-swatted-my-home-to-be-sentenced-june-22/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Prosecutors said a doxxing network led by Mir Islam targeted him. Islam was sentenced in July 2016 and another participant got probation in 2017.",
+   "perp_links": [
+    {
+     "url": "https://krebsonsecurity.com/2016/07/serial-swatter-stalker-and-doxer-mir-islam-gets-just-1-year-in-jail/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "groups": [],
+   "case": "mir-islam",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2013-04-01",
+   "date_text": "04-01-2013",
+   "date_approx": false,
+   "target": "Stephen P. Heymann",
+   "role": "Federal prosecutor (Boston)",
+   "category": "Political / government",
+   "subcategory": "Official or political figure",
+   "tags": [],
+   "party": "",
+   "description": "Police surrounded his home in the early morning after a swatting attack. He was a prosecutor in a case against a hacker linked to the network.",
+   "place": "Massachusetts",
+   "state": "MA",
+   "region": "Massachusetts",
+   "country": "United States",
+   "lat": 42.2083,
+   "lon": -71.4471,
+   "geo_precision": "state",
+   "links": [
+    {
+     "url": "https://krebsonsecurity.com/2016/07/serial-swatter-stalker-and-doxer-mir-islam-gets-just-1-year-in-jail/comment-page-1/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Prosecutors said Mir Islam was behind the attack. He was sentenced in July 2016.",
+   "perp_links": [
+    {
+     "url": "https://krebsonsecurity.com/?p=35429",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "groups": [],
+   "case": "mir-islam",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2013-04-01",
+   "date_text": "04-??-2013",
+   "date_approx": true,
+   "target": "Ted Lieu",
+   "role": "California state senator",
+   "category": "Political / government",
+   "subcategory": "Official or political figure",
+   "tags": [],
+   "party": "D",
+   "description": "Lieu, who was pushing anti-swatting laws, was swatted himself.",
+   "place": "California",
+   "state": "CA",
+   "region": "California",
+   "country": "United States",
+   "lat": 36.2815,
+   "lon": -119.9189,
+   "geo_precision": "state",
+   "links": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Swatted",
+     "source": "en.wikipedia.org"
+    },
+    {
+     "url": "https://lieu.house.gov/media-center/in-the-news/new-york-man-who-caused-huge-police-response-home-rep-ted-lieu-gets-two",
+     "source": "lieu.house.gov"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Mir Islam was sentenced to 24 months in prison for swatting and doxxing in 2013.",
+   "perp_links": [
+    {
+     "url": "https://lieu.house.gov/media-center/in-the-news/new-york-man-who-caused-huge-police-response-home-rep-ted-lieu-gets-two",
+     "source": "lieu.house.gov"
+    }
+   ],
+   "groups": [],
+   "case": "mir-islam",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2013-04-03",
+   "date_text": "04-03-2013",
+   "date_approx": false,
+   "target": "Sean Combs",
+   "role": "Celebrity",
+   "category": "Celebrity / public figure",
+   "subcategory": "Celebrity",
+   "tags": [],
+   "party": "",
+   "description": "A false report was made about his home, one day before the Rihanna call, according to one outlet.",
+   "place": "California",
+   "state": "CA",
+   "region": "California",
+   "country": "United States",
+   "lat": 36.2815,
+   "lon": -119.9189,
+   "geo_precision": "state",
+   "links": [
+    {
+     "url": "https://www.hotnewhiphop.com/734531-swatting-celebrity-victims",
+     "source": "hotnewhiphop.com"
+    },
+    {
+     "url": "https://www.hollywoodreporter.com/news/general-news/swatting-selena-gomez-justin-timberlake-434003/",
+     "source": "hollywoodreporter.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2013-04-04",
+   "date_text": "04-04-2013",
+   "date_approx": false,
+   "target": "Rihanna",
+   "role": "Celebrity",
+   "category": "Celebrity / public figure",
+   "subcategory": "Celebrity",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A caller said two armed burglars were inside her Pacific Palisades home and had shot someone. It was a hoax and she was not there.",
+   "place": "Los Angeles, California",
+   "state": "CA",
+   "region": "California",
+   "country": "United States",
+   "lat": 34.0522,
+   "lon": -118.2437,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.hollywoodreporter.com/gallery/dont-call-911-celebrity-swatting-434005/",
+     "source": "hollywoodreporter.com"
+    },
+    {
+     "url": "https://www.cnn.com/2013/01/23/showbiz/gallery/celebrity-swatting-victims/index.html",
+     "source": "cnn.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2013-04-05",
+   "date_text": "04-05-2013",
+   "date_approx": false,
+   "target": "Justin Timberlake",
+   "role": "Celebrity",
+   "category": "Celebrity / public figure",
+   "subcategory": "Celebrity",
+   "tags": [
+    "Shooting Threat",
+    "Bomb Threat"
+   ],
+   "party": "",
+   "description": "A 911 caller said four men had entered his Hollywood Hills home, fired shots and left a suspicious box with red blinking lights.",
+   "place": "Los Angeles, California",
+   "state": "CA",
+   "region": "California",
+   "country": "United States",
+   "lat": 34.0522,
+   "lon": -118.2437,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.hollywoodreporter.com/news/general-news/swatting-selena-gomez-justin-timberlake-434003/",
+     "source": "hollywoodreporter.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2013-04-05",
+   "date_text": "04-05-2013",
+   "date_approx": false,
+   "target": "Selena Gomez",
+   "role": "Celebrity",
+   "category": "Celebrity / public figure",
+   "subcategory": "Celebrity",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A 911 caller claimed her father had shot her mother and was on the property with 20 weapons.",
+   "place": "California",
+   "state": "CA",
+   "region": "California",
+   "country": "United States",
+   "lat": 36.2815,
+   "lon": -119.9189,
+   "geo_precision": "state",
+   "links": [
+    {
+     "url": "https://www.hollywoodreporter.com/gallery/dont-call-911-celebrity-swatting-434005/",
+     "source": "hollywoodreporter.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2013-04-08",
+   "date_text": "04-08-2013",
+   "date_approx": false,
+   "target": "Russell Brand",
+   "role": "Celebrity",
+   "category": "Celebrity / public figure",
+   "subcategory": "Celebrity",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Police went to his Hollywood Hills home after a call about an armed man at the residence. They found it was a fraudulent call.",
+   "place": "Los Angeles, California",
+   "state": "CA",
+   "region": "California",
+   "country": "United States",
+   "lat": 34.0522,
+   "lon": -118.2437,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.cnn.com/2013/01/23/showbiz/gallery/celebrity-swatting-victims/index.html",
+     "source": "cnn.com"
+    },
+    {
+     "url": "https://uk.news.yahoo.com/call-duty-rivals-home-stormed-swat-team-085909785.html",
+     "source": "uk.news.yahoo.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2013-04-27",
+   "date_text": "04-27-2013",
+   "date_approx": false,
+   "target": "Mike Rogers",
+   "role": "US Representative (Michigan)",
+   "category": "Political / government",
+   "subcategory": "Official or political figure",
+   "tags": [
+    "Online Message"
+   ],
+   "party": "R",
+   "description": "A false report of a murder at his home reached dispatchers through an online relay. The house was empty and he was in Washington.",
+   "place": "Howell, Michigan",
+   "state": "MI",
+   "region": "Michigan",
+   "country": "United States",
+   "lat": 42.6073,
+   "lon": -83.9294,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.clickondetroit.com/news/2013/04/29/congressman-mike-rogers-is-latest-victim-of-swatting-prank",
+     "source": "clickondetroit.com"
+    },
+    {
+     "url": "https://www.breitbart.com/blog/2013/04/29/latest-swattings-target-congressman-mike-rogers-and-cnn-anchor-wolf-blitzer/",
+     "source": "breitbart.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Reports tie Mir Islam to this call. He was sentenced to 24 months in 2016.",
+   "perp_links": [
+    {
+     "url": "https://lieu.house.gov/media-center/in-the-news/new-york-man-who-caused-huge-police-response-home-rep-ted-lieu-gets-two",
+     "source": "lieu.house.gov"
+    }
+   ],
+   "groups": [],
+   "case": "mir-islam",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2013-04-27",
+   "date_text": "04-27-2013",
+   "date_approx": false,
+   "target": "Wolf Blitzer",
+   "role": "CNN anchor",
+   "category": "Political / government",
+   "subcategory": "Political commentator / media",
+   "tags": [
+    "Online Message"
+   ],
+   "party": "",
+   "description": "About an hour before the Rogers call, a hoax targeted the anchor. CNN and police worked quickly to confirm it was fake.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://www.breitbart.com/blog/2013/04/29/latest-swattings-target-congressman-mike-rogers-and-cnn-anchor-wolf-blitzer/",
+     "source": "breitbart.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2013-05-17",
+   "date_text": "05-17-2013",
+   "date_approx": false,
+   "target": "Miley Cyrus",
+   "role": "Celebrity",
+   "category": "Celebrity / public figure",
+   "subcategory": "Celebrity",
+   "tags": [],
+   "party": "",
+   "description": "Cyrus was swatted a second time, after an earlier call in 2012.",
+   "place": "California",
+   "state": "CA",
+   "region": "California",
+   "country": "United States",
+   "lat": 36.2815,
+   "lon": -119.9189,
+   "geo_precision": "state",
+   "links": [
+    {
+     "url": "https://www.ranker.com/list/celebrity-swatting-victims/celebrity-lists",
+     "source": "ranker.com"
+    },
+    {
+     "url": "https://www.cnn.com/2017/12/31/us/swatting-legal-ramifications/index.html?no-st=1553957571",
+     "source": "cnn.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2013-12-01",
+   "date_text": "12-??-2013",
+   "date_approx": true,
+   "target": "PhantomL0rd (James Varga)",
+   "role": "Streamer",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [],
+   "party": "",
+   "description": "Armed police arrived at his home late in December 2013 after a caller reported a violent crime in progress.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://siliconangle.com/?p=245065",
+     "source": "siliconangle.com"
+    },
+    {
+     "url": "https://dotesports.com/?p=37944",
+     "source": "dotesports.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2014-01-01",
+   "date_text": "??-??-2014",
+   "date_approx": true,
+   "target": "Disneyland (Space Mountain)",
+   "role": "Theme park",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Bomb Threat"
+   ],
+   "party": "",
+   "description": "A bomb hoax briefly shut down Space Mountain. A Coquitlam, B.C. teen later admitted it as part of a North America-wide swatting spree.",
+   "place": "Anaheim, California",
+   "state": "CA",
+   "region": "California",
+   "country": "United States",
+   "lat": 33.8366,
+   "lon": -117.9143,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/british-columbia/teen-who-swatted-disneyland-sentenced-to-16-months-in-custody-1.3144953",
+     "source": "amp.cbc.ca"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "The teen was sentenced to 16 months in custody in July 2015. He cannot be named.",
+   "perp_links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/british-columbia/teen-who-swatted-disneyland-sentenced-to-16-months-in-custody-1.3144953",
+     "source": "amp.cbc.ca"
+    }
+   ],
+   "groups": [],
+   "case": "coquitlam-teen-2014",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2014-01-01",
+   "date_text": "??-??-2014",
+   "date_approx": true,
+   "target": "Female gamers and their families across North America",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Hostage Threat",
+    "Extortion",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "A Coquitlam teen made roughly 40 swatting calls against mostly female League of Legends fans, claiming hostages, killings and ransom demands, before his December 2014 arrest.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "Canada",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://www.abajournal.com/news/article/teenager_whose_prank_calls_sent_armed_swat_teams_to_dozens_of_us_homes",
+     "source": "abajournal.com"
+    },
+    {
+     "url": "https://tricitynews.com/local-news/coquitlam-teen-swatter-jailed-for-cyberbullying-attacks-3014571",
+     "source": "tricitynews.com"
+    },
+    {
+     "url": "https://www.startribune.com/canadian-teen-sentenced-after-swatting-doxxing-across-north-america/318537651",
+     "source": "startribune.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "He admitted 23 of 46 counts and got 16 months in custody in July 2015. He cannot be named.",
+   "perp_links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/british-columbia/teen-who-swatted-disneyland-sentenced-to-16-months-in-custody-1.3144953",
+     "source": "amp.cbc.ca"
+    }
+   ],
+   "groups": [],
+   "case": "coquitlam-teen-2014",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2014-01-01",
+   "date_text": "??-??-2014",
+   "date_approx": true,
+   "target": "Homes, schools and businesses across North America",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Bomb Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "A 16-year-old in Ottawa was arrested in May 2014 over at least 30 fake emergency calls in Canada and the US. He was later convicted.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "Canada",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://krebsonsecurity.com/2014/05/teen-arrested-for-30-swattings-bomb-threats",
+     "source": "krebsonsecurity.com"
+    },
+    {
+     "url": "https://amp.cbc.ca/news/canada/ottawa/swatting-probe-nets-ottawa-boy-accused-of-making-up-emergencies-1.2637923",
+     "source": "amp.cbc.ca"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2017/09/canadian-man-gets-9-months-detention-for-serial-swattings-bomb-threats/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "He faced 60 charges and was sentenced in 2017 to nine months, partly in a group home.",
+   "perp_links": [
+    {
+     "url": "https://krebsonsecurity.com/2017/09/canadian-man-gets-9-months-detention-for-serial-swattings-bomb-threats/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "groups": [],
+   "case": "ottawa-teen-2014",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2014-04-22",
+   "date_text": "04-22-2014",
+   "date_approx": false,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A caller said he had killed his mother and brother and might shoot more people. Over 60 officers and SWAT teams surrounded the home of a 17-year-old gamer.",
+   "place": "Long Beach, New York",
+   "state": "NY",
+   "region": "New York",
+   "country": "United States",
+   "lat": 40.5884,
+   "lon": -73.6579,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://abc7ny.com/archive/9512819/",
+     "source": "abc7ny.com"
+    },
+    {
+     "url": "https://www.cbsnews.com/amp/newyork/news/swatting-911-prank-leads-to-massive-police-response-at-long-beach-home",
+     "source": "cbsnews.com"
+    },
+    {
+     "url": "https://www.huffingtonpost.com/2014/04/22/call-of-duty-swatting-hoax_n_5195659.html",
+     "source": "huffingtonpost.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2014-04-30",
+   "date_text": "04-30-2014",
+   "date_approx": false,
+   "target": "Jean Vanier Catholic Secondary School",
+   "role": "Jean Vanier Catholic Secondary School",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Bomb Threat"
+   ],
+   "party": "",
+   "description": "A hoax threat forced the school to be evacuated. A Milton teen was charged with public mischief two days later.",
+   "place": "Milton, Ontario",
+   "state": "ON",
+   "region": "Ontario",
+   "country": "Canada",
+   "lat": 43.5183,
+   "lon": -79.8774,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.theglobeandmail.com/news/national/ottawa-teen-a-suspect-in-swatting-cases-across-north-america-faces-60-charges/article18595073/?cmpid=rss1",
+     "source": "theglobeandmail.com"
+    },
+    {
+     "url": "https://amp.cbc.ca/news/canada/ottawa/swatting-probe-nets-ottawa-boy-accused-of-making-up-emergencies-1.2637923",
+     "source": "amp.cbc.ca"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A Milton teen and a 16-year-old from Ottawa were charged. Neither can be named.",
+   "perp_links": [
+    {
+     "url": "https://www.ctvnews.ca/mobile/canada/ottawa-teen-facing-60-charges-related-to-swatting-1.1815334",
+     "source": "ctvnews.ca"
+    }
+   ],
+   "groups": [],
+   "case": "ottawa-teen-2014",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2014-06-01",
+   "date_text": "06-??-2014",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Online Message",
+    "Hostage Threat"
+   ],
+   "party": "",
+   "description": "A spoofed text to Queensland Police said a man had killed his mother and held his father hostage. Sixteen armed officers raided the home. Believed to be Australia's first public swatting.",
+   "place": "Arncliff, Sydney, Australia",
+   "state": "NSW",
+   "region": "New South Wales",
+   "country": "Australia",
+   "lat": -33.9366,
+   "lon": 151.1425,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.theregister.com/2014/06/05/australias_first_public_swat_victim_a_nice_bloke/",
+     "source": "theregister.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2014-07-01",
+   "date_text": "07-??-2014",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Hostage Threat",
+    "Bomb Threat",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A caller reported a hostage situation, explosives in the house and a shot girlfriend. SWAT found it was a hoax.",
+   "place": "Naperville, Illinois",
+   "state": "IL",
+   "region": "Illinois",
+   "country": "United States",
+   "lat": 41.7508,
+   "lon": -88.1535,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.ranker.com/list/swatting-incidents/jessika-gilbert",
+     "source": "ranker.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A man was arrested in February 2015 and charged with computer tampering, computer fraud and identity theft.",
+   "perp_links": [
+    {
+     "url": "https://www.ranker.com/list/swatting-incidents/jessika-gilbert",
+     "source": "ranker.com"
+    }
+   ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2014-08-27",
+   "date_text": "08-27-2014",
+   "date_approx": false,
+   "target": "Jordan Mathewson (Kootra)",
+   "role": "Streamer",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [
+    "Phone",
+    "Shooting Threat",
+    "Hostage Threat"
+   ],
+   "party": "",
+   "description": "A 911 caller said he had shot two co-workers and was holding hostages at a Littleton office. A SWAT team raided the streamer's office mid-stream and nearby schools were locked down.",
+   "place": "Littleton, Colorado",
+   "state": "CO",
+   "region": "Colorado",
+   "country": "United States",
+   "lat": 39.6133,
+   "lon": -105.0166,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://techcrunch.com/2014/08/27/swat-team-detains-popular-gamer-who-was-live-streaming-counter-strike",
+     "source": "techcrunch.com"
+    },
+    {
+     "url": "https://cpr.org/2014/08/28/prank-caller-suspected-of-sending-swat-team-to-colo-gamers-office",
+     "source": "cpr.org"
+    },
+    {
+     "url": "https://www.engadget.com/2014/08/28/false-report-brings-swat-raid-on-gamer/",
+     "source": "engadget.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2014-12-19",
+   "date_text": "12-19-2014",
+   "date_approx": false,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Hostage Threat",
+    "Extortion"
+   ],
+   "party": "",
+   "description": "A caller said a man was holding his two-year-old son hostage for ransom. York police found the family inside watching TV.",
+   "place": "Whitchurch-Stouffville, Ontario",
+   "state": "ON",
+   "region": "Ontario",
+   "country": "Canada",
+   "lat": 43.97,
+   "lon": -79.244,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://ca.news.yahoo.com/blogs/dailybrew/what-is--swatting--and-why-does-it-keep-happening-190008777.html",
+     "source": "ca.news.yahoo.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2015-01-15",
+   "date_text": "01-15-2015",
+   "date_approx": false,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Bomb Threat"
+   ],
+   "party": "",
+   "description": "A bomb threat to a Head Start school was called in using a local man's name. Police raided his home and he shot the police chief four times; the chief survived thanks to a vest.",
+   "place": "Sentinel, Oklahoma",
+   "state": "OK",
+   "region": "Oklahoma",
+   "country": "United States",
+   "lat": 35.1659,
+   "lon": -98.9715,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.news9.com/story/5e34c92be0c96e774b34d67f/affidavit:-man-admits-to-making-bomb-threats-in-sentinel-with-other's-name",
+     "source": "news9.com"
+    },
+    {
+     "url": "https://www.policemag.com/news/no-charges-for-man-who-shot-oklahoma-chief-during-swatting-incident",
+     "source": "policemag.com"
+    },
+    {
+     "url": "https://www.cbsnews.com/news/man-unlikely-to-face-charges-after-allegedly-shooting-police-chief",
+     "source": "cbsnews.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A man who allegedly confessed to making the calls in the homeowner's name was arrested. The homeowner who shot the chief was not charged.",
+   "perp_links": [
+    {
+     "url": "https://www.news9.com/story/5e34c92be0c96e774b34d67f/affidavit:-man-admits-to-making-bomb-threats-in-sentinel-with-other's-name",
+     "source": "news9.com"
+    }
+   ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2015-02-01",
+   "date_text": "02-??-2015",
+   "date_approx": true,
+   "target": "Streamer (St. Cloud, Minnesota)",
+   "role": "Streamer",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Police went to the home during a live stream of about 60,000 viewers after a caller said someone was being shot there. They found only the streamer's family.",
+   "place": "St. Cloud, Minnesota",
+   "state": "MN",
+   "region": "Minnesota",
+   "country": "United States",
+   "lat": 45.5579,
+   "lon": -94.1632,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.ranker.com/list/swatting-incidents/jessika-gilbert",
+     "source": "ranker.com"
+    },
+    {
+     "url": "https://www.csmonitor.com/USA/USA-Update/2015/0209/What-are-police-doing-to-prevent-swatting",
+     "source": "csmonitor.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2015-02-18",
+   "date_text": "02-18-2015",
+   "date_approx": false,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Hostage Threat",
+    "Bomb Threat",
+    "Extortion"
+   ],
+   "party": "",
+   "description": "A man in the UK, posing as the resident, told a terrorism hotline he had a gun, explosives and hostages and wanted $15,000. Over 40 officers came and the resident was hit by rubber bullets, breaking facial bones.",
+   "place": "Maryland",
+   "state": "MD",
+   "region": "Maryland",
+   "country": "United States",
+   "lat": 39.05,
+   "lon": -76.8,
+   "geo_precision": "state",
+   "links": [
+    {
+     "url": "https://www.cps.gov.uk/index%2ephp/cy/node/23807",
+     "source": "cps.gov.uk"
+    },
+    {
+     "url": "https://www.aol.com/swatting-hoax-caller-faked-hostage-223204791.html",
+     "source": "aol.com"
+    },
+    {
+     "url": "https://www.mandatory.com/culture/1247179-british-gamer-charged-swatting-hoax-led-20-year-old-shot-face",
+     "source": "mandatory.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A Coventry man became the first person charged in the UK over swatting. He admitted perverting the course of justice and avoided jail; a US co-defendant got two years.",
+   "perp_links": [
+    {
+     "url": "https://www.cps.gov.uk/index%2ephp/cy/node/23807",
+     "source": "cps.gov.uk"
+    }
+   ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2015-05-01",
+   "date_text": "05-??-2015",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "York police tactical officers searched an innocent family's home before dawn on a Sunday after a caller said a man had shot his family with an assault rifle.",
+   "place": "Richmond Hill, Ontario",
+   "state": "ON",
+   "region": "Ontario",
+   "country": "Canada",
+   "lat": 43.8828,
+   "lon": -79.4403,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/toronto/police-forces-investigating-whether-teen-was-behind-3-swatting-incidents-1.3092697",
+     "source": "amp.cbc.ca"
+    },
+    {
+     "url": "https://ca.news.yahoo.com/police-forces-investigating-whether-teen-162306410.html",
+     "source": "ca.news.yahoo.com"
+    },
+    {
+     "url": "https://ca.news.yahoo.com/blogs/dailybrew/what-is--swatting--and-why-does-it-keep-happening-190008777.html",
+     "source": "ca.news.yahoo.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2015-05-26",
+   "date_text": "05-26-2015",
+   "date_approx": false,
+   "target": "Brampton school",
+   "role": "Elementary school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [],
+   "party": "",
+   "description": "A school was locked down and nearby schools held after a threat that Peel police concluded was swatting.",
+   "place": "Brampton, Ontario",
+   "state": "ON",
+   "region": "Ontario",
+   "country": "Canada",
+   "lat": 43.7315,
+   "lon": -79.7624,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/toronto/police-forces-investigating-whether-teen-was-behind-3-swatting-incidents-1.3092697",
+     "source": "amp.cbc.ca"
+    },
+    {
+     "url": "https://ca.news.yahoo.com/blogs/dailybrew/what-is--swatting--and-why-does-it-keep-happening-190008777.html",
+     "source": "ca.news.yahoo.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2015-07-01",
+   "date_text": "07-??-2015",
+   "date_approx": true,
+   "target": "Drachenlord",
+   "role": "Online personality",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [],
+   "party": "",
+   "description": "A false call triggered a large fire-brigade operation at his home. A man was later convicted in what was reported as Germany's first swatting conviction.",
+   "place": "Germany",
+   "state": "",
+   "region": "",
+   "country": "Germany",
+   "lat": 51.16,
+   "lon": 10.45,
+   "geo_precision": "country",
+   "links": [
+    {
+     "url": "https://mein-mmo.de/en/deutsches-gericht-swatting-knast,135122",
+     "source": "mein-mmo.de"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Reported January 2017: 3 years 5 months in total, of which 15 months were for four counts of misuse of emergency calls.",
+   "perp_links": [
+    {
+     "url": "https://mein-mmo.de/en/deutsches-gericht-swatting-knast,135122",
+     "source": "mein-mmo.de"
+    }
+   ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2015-08-01",
+   "date_text": "08-??-2015",
+   "date_approx": true,
+   "target": "Marcus Eikenberry (Markee Dragon)",
+   "role": "YouTuber",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [],
+   "party": "",
+   "description": "Swatted on the launch day of YouTube Gaming.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://siliconangle.com/2015/08/28/youtube-sensation-and-entrepreneur-markee-dragon-swatted-on-first-day-of-youtube-gaming/",
+     "source": "siliconangle.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2015-08-11",
+   "date_text": "08-11-2015",
+   "date_approx": false,
+   "target": "Justine Roberts",
+   "role": "Mumsnet co-founder",
+   "category": "Celebrity / public figure",
+   "subcategory": "Celebrity",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Armed police went to her home around midnight after a 999 call reported a murder or an armed man prowling. The family was on holiday abroad. A Mumsnet user was swatted days later.",
+   "place": "London, United Kingdom",
+   "state": "",
+   "region": "England",
+   "country": "United Kingdom",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.newstatesman.com/science-tech/2016/05/they-know-where-you-live",
+     "source": "newstatesman.com"
+    },
+    {
+     "url": "https://www.newstatesman.com/science-tech/2015/08/swatting-uk-trolls-newest-intimidation-and-harassment-tool-and-police-need-take-it",
+     "source": "newstatesman.com"
+    },
+    {
+     "url": "https://www.theregister.com/2015/08/19/mumsnet_founder_swatted/",
+     "source": "theregister.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2016-01-31",
+   "date_text": "01-31-2016",
+   "date_approx": false,
+   "target": "Katherine Clark",
+   "role": "US Representative (Massachusetts)",
+   "category": "Political / government",
+   "subcategory": "Official or political figure",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "D",
+   "description": "A caller reported an active shooter at her home months after she introduced an anti-swatting bill. Police found a hoax and left.",
+   "place": "Melrose, Massachusetts",
+   "state": "MA",
+   "region": "Massachusetts",
+   "country": "United States",
+   "lat": 42.4584,
+   "lon": -71.0662,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.ranker.com/list/swatting-incidents/jessika-gilbert",
+     "source": "ranker.com"
+    },
+    {
+     "url": "https://www.adl.org/resources/article/what-swatting",
+     "source": "adl.org"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2017-05-01",
+   "date_text": "05-??-2017",
+   "date_approx": true,
+   "target": "Paul Denino (Ice Poseidon)",
+   "role": "Streamer",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [
+    "Phone",
+    "Bomb Threat"
+   ],
+   "party": "",
+   "description": "Someone posing as him reported a bomb on his Los Angeles-to-Phoenix flight. Police boarded the plane at Sky Harbor and removed him and another broadcaster.",
+   "place": "Phoenix, Arizona",
+   "state": "AZ",
+   "region": "Arizona",
+   "country": "United States",
+   "lat": 33.4484,
+   "lon": -112.074,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.vice.com/en/article/twitch-streamer-gets-swatted-off-a-plane",
+     "source": "vice.com"
+    },
+    {
+     "url": "https://www.abc15.com/news/region-phoenix-metro/central-phoenix/authorities-investigating-threat-called-in-to-flight-from-lax-to-sky-harbor",
+     "source": "abc15.com"
+    },
+    {
+     "url": "https://www.flyertalk.com/articles/twitch-gamer-gets-swatted-at-phx.html",
+     "source": "flyertalk.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2017-12-28",
+   "date_text": "12-28-2017",
+   "date_approx": false,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Hostage Threat",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A false hostage and shooting call sent police to the wrong address after a Call of Duty dispute. An officer fatally shot the unarmed man who answered the door.",
+   "place": "Wichita, Kansas",
+   "state": "KS",
+   "region": "Kansas",
+   "country": "United States",
+   "lat": 37.6872,
+   "lon": -97.3301,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Swatted",
+     "source": "en.wikipedia.org"
+    },
+    {
+     "url": "https://www.adl.org/resources/article/what-swatting",
+     "source": "adl.org"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2019/09/man-who-hired-deadly-swatting-gets-15-months/comment-page-1/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "The caller pleaded guilty and was sentenced to 20 years in March 2019. A gamer who hired him got 15 months.",
+   "perp_links": [
+    {
+     "url": "https://krebsonsecurity.com/2019/09/man-who-hired-deadly-swatting-gets-15-months/comment-page-1/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "groups": [],
+   "case": "wichita-2017",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2018-06-05",
+   "date_text": "06-05-2018",
+   "date_approx": false,
+   "target": "David Hogg",
+   "role": "Parkland survivor and activist",
+   "category": "Celebrity / public figure",
+   "subcategory": "Celebrity",
+   "tags": [
+    "Hostage Threat"
+   ],
+   "party": "",
+   "description": "A caller falsely reported an armed intruder and hostages at his family's home. They were in Washington, D.C., to accept an award.",
+   "place": "Parkland, Florida",
+   "state": "FL",
+   "region": "Florida",
+   "country": "United States",
+   "lat": 26.31,
+   "lon": -80.2373,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.ranker.com/list/swatting-incidents/jessika-gilbert",
+     "source": "ranker.com"
+    },
+    {
+     "url": "https://www.insidehook.com/article/crime/brief-history-swatting",
+     "source": "insidehook.com"
+    },
+    {
+     "url": "https://www.adl.org/resources/article/what-swatting",
+     "source": "adl.org"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2019-02-11",
+   "date_text": "02-11-2019",
+   "date_approx": false,
+   "target": "Calgary schools",
+   "role": "Five schools",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone",
+    "Bomb Threat",
+    "Shooting Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "Five schools got similar calls over Feb. 11, 12 and 20. One school was evacuated.",
+   "place": "Calgary, Alberta",
+   "state": "AB",
+   "region": "Alberta",
+   "country": "Canada",
+   "lat": 51.0447,
+   "lon": -114.0719,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/calgary/calgary-edmonton-school-threats-scottish-teens-charged-1.5377538",
+     "source": "amp.cbc.ca"
+    },
+    {
+     "url": "https://epdnews.blogspot.com/2019/11/charges-laid-in-international.html",
+     "source": "epdnews.blogspot.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Three Scottish teens aged 15 to 17 were charged in November 2019. None can be named.",
+   "perp_links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/calgary/calgary-edmonton-school-threats-scottish-teens-charged-1.5377538",
+     "source": "amp.cbc.ca"
+    }
+   ],
+   "groups": [],
+   "case": "scottish-teens-2019",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2019-02-11",
+   "date_text": "02-11-2019",
+   "date_approx": false,
+   "target": "Edmonton schools and a bank",
+   "role": "Nine schools and a bank",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone",
+    "Bomb Threat",
+    "Shooting Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "Nine schools and a bank got calls threatening a bomb or an armed attack. The calls came from teens in the UK and were part of 80+ hoaxes across five countries.",
+   "place": "Edmonton, Alberta",
+   "state": "AB",
+   "region": "Alberta",
+   "country": "Canada",
+   "lat": 53.5461,
+   "lon": -113.4938,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/edmonton/edmonton-police-hoax-threats-schools-uk-scotland-1.5376900",
+     "source": "amp.cbc.ca"
+    },
+    {
+     "url": "https://globalnews.ca/news/6229276/edmonton-calgary-school-swatting-scottish-teenagers-charged",
+     "source": "globalnews.ca"
+    },
+    {
+     "url": "https://epdnews.blogspot.com/2019/11/charges-laid-in-international.html",
+     "source": "epdnews.blogspot.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Three Scottish teens aged 15 to 17 were charged in November 2019; a fourth in England faced pending charges. None can be named.",
+   "perp_links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/calgary/calgary-edmonton-school-threats-scottish-teens-charged-1.5377538",
+     "source": "amp.cbc.ca"
+    }
+   ],
+   "groups": [],
+   "case": "scottish-teens-2019",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2019-08-10",
+   "date_text": "08-10-2019",
+   "date_approx": false,
+   "target": "Kyle Giersdorf (Bugha)",
+   "role": "Fortnite World Cup champion",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [],
+   "party": "",
+   "description": "The 16-year-old was swatted on a Twitch stream weeks after winning $3 million. Police recognized him and the situation ended without harm.",
+   "place": "Pennsylvania",
+   "state": "PA",
+   "region": "Pennsylvania",
+   "country": "United States",
+   "lat": 40.5547,
+   "lon": -77.3607,
+   "geo_precision": "state",
+   "links": [
+    {
+     "url": "https://www.upi.com/Sports_News/2019/08/12/Fortnite-World-Cup-winner-Bugha-gets-swatted-during-Twitch-stream/5871565648780/",
+     "source": "upi.com"
+    },
+    {
+     "url": "https://www.nbcnews.com/news/us-news/fortnite-world-champion-kyle-bugha-giersdorf-swatted-during-livestream-n1041736",
+     "source": "nbcnews.com"
+    },
+    {
+     "url": "https://news.sophos.com/en-us/2019/08/14/fortnite-world-cup-champion-and-family-swatted-while-live-streaming/?amp=1",
+     "source": "news.sophos.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2020-04-27",
+   "date_text": "04-27-2020",
+   "date_approx": false,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Shooting Threat",
+    "Bomb Threat",
+    "Extortion"
+   ],
+   "party": "",
+   "description": "A caller said he had shot a woman and that pipe bombs would go off if police came. Officers ordered the 60-year-old homeowner out at gunpoint and he died of a heart attack.",
+   "place": "Bethpage, Tennessee",
+   "state": "TN",
+   "region": "Tennessee",
+   "country": "United States",
+   "lat": 36.51,
+   "lon": -86.57,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-wdtn/pr/serial-swatter-sentenced-sixty-months-federal-custody-connection-death-tennessee-man",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/2020_Tennessee_swatting",
+     "source": "en.wikipedia.org"
+    },
+    {
+     "url": "https://www.nbcnews.com/news/us-news/tennessee-man-targeted-his-twitter-handle-dies-after-swatting-call-n1274747",
+     "source": "nbcnews.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A Tennessee man who shared the address was sentenced to 60 months in July 2021. A UK minor made the call.",
+   "perp_links": [
+    {
+     "url": "https://www.justice.gov/usao-wdtn/pr/serial-swatter-sentenced-sixty-months-federal-custody-connection-death-tennessee-man",
+     "source": "justice.gov"
+    }
+   ],
+   "groups": [],
+   "case": "herring-tn",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2020-11-01",
+   "date_text": "11-??-2020",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "One of 12 homes whose Ring cameras were hacked in a week-long spree; hoax calls were placed and the police response was livestreamed and taunted over the camera.",
+   "place": "Flat Rock, Michigan",
+   "state": "MI",
+   "region": "Michigan",
+   "country": "United States",
+   "lat": 42.0989,
+   "lon": -83.2927,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-cdca/pr/grand-jury-indicts-2-swatting-scheme-took-over-ring-doorbells-across-us-livestream",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2022/12/hacked-ring-cams-used-to-record-swatting-victims/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Two men were indicted in December 2022; one was sentenced to 44 months in federal prison.",
+   "perp_links": [
+    {
+     "url": "https://www.yahoo.com/news/wisconsin-man-behind-swatting-scheme-214626806.html",
+     "source": "yahoo.com"
+    }
+   ],
+   "groups": [],
+   "case": "ring-2020",
+   "wave": "Ring camera spree (Nov 2020)",
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2020-11-01",
+   "date_text": "11-??-2020",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "One of 12 homes whose Ring cameras were hacked in a week-long spree; hoax calls were placed and the police response was livestreamed and taunted over the camera.",
+   "place": "Redding, California",
+   "state": "CA",
+   "region": "California",
+   "country": "United States",
+   "lat": 40.5865,
+   "lon": -122.3917,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-cdca/pr/grand-jury-indicts-2-swatting-scheme-took-over-ring-doorbells-across-us-livestream",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2022/12/hacked-ring-cams-used-to-record-swatting-victims/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Two men were indicted in December 2022; one was sentenced to 44 months in federal prison.",
+   "perp_links": [
+    {
+     "url": "https://www.yahoo.com/news/wisconsin-man-behind-swatting-scheme-214626806.html",
+     "source": "yahoo.com"
+    }
+   ],
+   "groups": [],
+   "case": "ring-2020",
+   "wave": "Ring camera spree (Nov 2020)",
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2020-11-01",
+   "date_text": "11-??-2020",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "One of 12 homes whose Ring cameras were hacked in a week-long spree; hoax calls were placed and the police response was livestreamed and taunted over the camera.",
+   "place": "Billings, Montana",
+   "state": "MT",
+   "region": "Montana",
+   "country": "United States",
+   "lat": 45.7833,
+   "lon": -108.5007,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-cdca/pr/grand-jury-indicts-2-swatting-scheme-took-over-ring-doorbells-across-us-livestream",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2022/12/hacked-ring-cams-used-to-record-swatting-victims/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Two men were indicted in December 2022; one was sentenced to 44 months in federal prison.",
+   "perp_links": [
+    {
+     "url": "https://www.yahoo.com/news/wisconsin-man-behind-swatting-scheme-214626806.html",
+     "source": "yahoo.com"
+    }
+   ],
+   "groups": [],
+   "case": "ring-2020",
+   "wave": "Ring camera spree (Nov 2020)",
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2020-11-01",
+   "date_text": "11-??-2020",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "One of 12 homes whose Ring cameras were hacked in a week-long spree; hoax calls were placed and the police response was livestreamed and taunted over the camera.",
+   "place": "Decatur, Georgia",
+   "state": "GA",
+   "region": "Georgia",
+   "country": "United States",
+   "lat": 33.7748,
+   "lon": -84.2963,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-cdca/pr/grand-jury-indicts-2-swatting-scheme-took-over-ring-doorbells-across-us-livestream",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2022/12/hacked-ring-cams-used-to-record-swatting-victims/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Two men were indicted in December 2022; one was sentenced to 44 months in federal prison.",
+   "perp_links": [
+    {
+     "url": "https://www.yahoo.com/news/wisconsin-man-behind-swatting-scheme-214626806.html",
+     "source": "yahoo.com"
+    }
+   ],
+   "groups": [],
+   "case": "ring-2020",
+   "wave": "Ring camera spree (Nov 2020)",
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2020-11-01",
+   "date_text": "11-??-2020",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "One of 12 homes whose Ring cameras were hacked in a week-long spree; hoax calls were placed and the police response was livestreamed and taunted over the camera.",
+   "place": "Chesapeake, Virginia",
+   "state": "VA",
+   "region": "Virginia",
+   "country": "United States",
+   "lat": 36.7682,
+   "lon": -76.2875,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-cdca/pr/grand-jury-indicts-2-swatting-scheme-took-over-ring-doorbells-across-us-livestream",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2022/12/hacked-ring-cams-used-to-record-swatting-victims/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Two men were indicted in December 2022; one was sentenced to 44 months in federal prison.",
+   "perp_links": [
+    {
+     "url": "https://www.yahoo.com/news/wisconsin-man-behind-swatting-scheme-214626806.html",
+     "source": "yahoo.com"
+    }
+   ],
+   "groups": [],
+   "case": "ring-2020",
+   "wave": "Ring camera spree (Nov 2020)",
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2020-11-01",
+   "date_text": "11-??-2020",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "One of 12 homes whose Ring cameras were hacked in a week-long spree; hoax calls were placed and the police response was livestreamed and taunted over the camera.",
+   "place": "Rosenberg, Texas",
+   "state": "TX",
+   "region": "Texas",
+   "country": "United States",
+   "lat": 29.5572,
+   "lon": -95.8086,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-cdca/pr/grand-jury-indicts-2-swatting-scheme-took-over-ring-doorbells-across-us-livestream",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2022/12/hacked-ring-cams-used-to-record-swatting-victims/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Two men were indicted in December 2022; one was sentenced to 44 months in federal prison.",
+   "perp_links": [
+    {
+     "url": "https://www.yahoo.com/news/wisconsin-man-behind-swatting-scheme-214626806.html",
+     "source": "yahoo.com"
+    }
+   ],
+   "groups": [],
+   "case": "ring-2020",
+   "wave": "Ring camera spree (Nov 2020)",
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2020-11-01",
+   "date_text": "11-??-2020",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "One of 12 homes whose Ring cameras were hacked in a week-long spree; hoax calls were placed and the police response was livestreamed and taunted over the camera.",
+   "place": "Oxnard, California",
+   "state": "CA",
+   "region": "California",
+   "country": "United States",
+   "lat": 34.1975,
+   "lon": -119.1771,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-cdca/pr/grand-jury-indicts-2-swatting-scheme-took-over-ring-doorbells-across-us-livestream",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2022/12/hacked-ring-cams-used-to-record-swatting-victims/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Two men were indicted in December 2022; one was sentenced to 44 months in federal prison.",
+   "perp_links": [
+    {
+     "url": "https://www.yahoo.com/news/wisconsin-man-behind-swatting-scheme-214626806.html",
+     "source": "yahoo.com"
+    }
+   ],
+   "groups": [],
+   "case": "ring-2020",
+   "wave": "Ring camera spree (Nov 2020)",
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2020-11-01",
+   "date_text": "11-??-2020",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "One of 12 homes whose Ring cameras were hacked in a week-long spree; hoax calls were placed and the police response was livestreamed and taunted over the camera.",
+   "place": "Darien, Illinois",
+   "state": "IL",
+   "region": "Illinois",
+   "country": "United States",
+   "lat": 41.7519,
+   "lon": -87.9739,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-cdca/pr/grand-jury-indicts-2-swatting-scheme-took-over-ring-doorbells-across-us-livestream",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2022/12/hacked-ring-cams-used-to-record-swatting-victims/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Two men were indicted in December 2022; one was sentenced to 44 months in federal prison.",
+   "perp_links": [
+    {
+     "url": "https://www.yahoo.com/news/wisconsin-man-behind-swatting-scheme-214626806.html",
+     "source": "yahoo.com"
+    }
+   ],
+   "groups": [],
+   "case": "ring-2020",
+   "wave": "Ring camera spree (Nov 2020)",
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2020-11-01",
+   "date_text": "11-??-2020",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "One of 12 homes whose Ring cameras were hacked in a week-long spree; hoax calls were placed and the police response was livestreamed and taunted over the camera.",
+   "place": "Huntsville, Alabama",
+   "state": "AL",
+   "region": "Alabama",
+   "country": "United States",
+   "lat": 34.7304,
+   "lon": -86.5861,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-cdca/pr/grand-jury-indicts-2-swatting-scheme-took-over-ring-doorbells-across-us-livestream",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2022/12/hacked-ring-cams-used-to-record-swatting-victims/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Two men were indicted in December 2022; one was sentenced to 44 months in federal prison.",
+   "perp_links": [
+    {
+     "url": "https://www.yahoo.com/news/wisconsin-man-behind-swatting-scheme-214626806.html",
+     "source": "yahoo.com"
+    }
+   ],
+   "groups": [],
+   "case": "ring-2020",
+   "wave": "Ring camera spree (Nov 2020)",
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2020-11-01",
+   "date_text": "11-??-2020",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "One of 12 homes whose Ring cameras were hacked in a week-long spree; hoax calls were placed and the police response was livestreamed and taunted over the camera.",
+   "place": "North Port, Florida",
+   "state": "FL",
+   "region": "Florida",
+   "country": "United States",
+   "lat": 27.0442,
+   "lon": -82.2359,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-cdca/pr/grand-jury-indicts-2-swatting-scheme-took-over-ring-doorbells-across-us-livestream",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2022/12/hacked-ring-cams-used-to-record-swatting-victims/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Two men were indicted in December 2022; one was sentenced to 44 months in federal prison.",
+   "perp_links": [
+    {
+     "url": "https://www.yahoo.com/news/wisconsin-man-behind-swatting-scheme-214626806.html",
+     "source": "yahoo.com"
+    }
+   ],
+   "groups": [],
+   "case": "ring-2020",
+   "wave": "Ring camera spree (Nov 2020)",
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2020-11-08",
+   "date_text": "11-08-2020",
+   "date_approx": false,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "One of 12 homes whose Ring cameras were hacked in a week-long spree; hoax calls were placed and the police response was livestreamed and taunted over the camera.",
+   "place": "West Covina, California",
+   "state": "CA",
+   "region": "California",
+   "country": "United States",
+   "lat": 34.0686,
+   "lon": -117.939,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-cdca/pr/grand-jury-indicts-2-swatting-scheme-took-over-ring-doorbells-across-us-livestream",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2022/12/hacked-ring-cams-used-to-record-swatting-victims/",
+     "source": "krebsonsecurity.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Two men were indicted in December 2022; one was sentenced to 44 months in federal prison.",
+   "perp_links": [
+    {
+     "url": "https://www.yahoo.com/news/wisconsin-man-behind-swatting-scheme-214626806.html",
+     "source": "yahoo.com"
+    }
+   ],
+   "groups": [],
+   "case": "ring-2020",
+   "wave": "Ring camera spree (Nov 2020)",
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2020-11-28",
+   "date_text": "11-28-2020",
+   "date_approx": false,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "The first of four Vaughan swattings: a caller said a neighbour had shot his cat and dog.",
+   "place": "Vaughan, Ontario",
+   "state": "ON",
+   "region": "Ontario",
+   "country": "Canada",
+   "lat": 43.8372,
+   "lon": -79.5083,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://toronto.ctvnews.ca/teenager-charged-after-four-swatting-incidents-in-vaughan-ont-1.5389049",
+     "source": "toronto.ctvnews.ca"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A 17-year-old was taken into custody over all four incidents and cannot be named.",
+   "perp_links": [
+    {
+     "url": "https://toronto.ctvnews.ca/teenager-charged-after-four-swatting-incidents-in-vaughan-ont-1.5389049",
+     "source": "toronto.ctvnews.ca"
+    }
+   ],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2021-11-01",
+   "date_text": "11-??-2021",
+   "date_approx": true,
+   "target": "Elix",
+   "role": "Twitch streamer",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [],
+   "party": "",
+   "description": "Swatted live on Twitch while trolls in chat threatened her and posted her address.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://www.adl.org/resources/article/what-swatting",
+     "source": "adl.org"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2022-03-01",
+   "date_text": "03-??-2022",
+   "date_approx": true,
+   "target": "Schools in six states",
+   "role": "Bomb-threat hoaxes",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Bomb Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "Hoax bomb threats hit schools in at least six states from mid-March, mostly in April; Minnesota, North Carolina, Maine, Louisiana and Hawaii each saw several calls in a day.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://www.opb.org/article/2022/10/07/false-calls-about-active-shooters-at-schools-are-up-swatting/",
+     "source": "opb.org"
+    },
+    {
+     "url": "https://www.npr.org/2022/10/24/1129919258/swatting-fake-school-shooter-calls-hoax-pattern",
+     "source": "npr.org"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": "School hoax wave (spring 2022)",
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2022-07-01",
+   "date_text": "07-??-2022",
+   "date_approx": true,
+   "target": "Emmet G. Sullivan",
+   "role": "Federal judge (Jan. 6 cases)",
+   "category": "Political / government",
+   "subcategory": "Official or political figure",
+   "tags": [],
+   "party": "",
+   "description": "The judge, who presided over January 6 cases, was the victim of a SWAT hoax.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Swatted",
+     "source": "en.wikipedia.org"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2022-08-01",
+   "date_text": "08-??-2022",
+   "date_approx": true,
+   "target": "Marjorie Taylor Greene",
+   "role": "US Representative (Georgia)",
+   "category": "Political / government",
+   "subcategory": "Official or political figure",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "R",
+   "description": "A caller claimed a shooting at her home; the next day another suggested her family had been shot. Her home has been swatted several times since.",
+   "place": "Rome, Georgia",
+   "state": "GA",
+   "region": "Georgia",
+   "country": "United States",
+   "lat": 34.257,
+   "lon": -85.1647,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://au.news.yahoo.com/know-recent-swatting-incidents-against-194244535.html",
+     "source": "au.news.yahoo.com"
+    },
+    {
+     "url": "https://www.cbsnews.com/amp/news/congress-swatting-incidents-holiday-week",
+     "source": "cbsnews.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2022-08-05",
+   "date_text": "08-05-2022",
+   "date_approx": false,
+   "target": "Clara Sorrenti (Keffals)",
+   "role": "Streamer and activist",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [
+    "Email",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "An email sent in her name to city councillors said she had killed her mother and planned a shooting at City Hall. Police woke her with guns drawn and held her for hours.",
+   "place": "London, Ontario",
+   "state": "ON",
+   "region": "Ontario",
+   "country": "Canada",
+   "lat": 42.9849,
+   "lon": -81.2453,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/trans-twitch-streamer-keffals-says-was-swatted-arrested-police-ontario-rcna42533",
+     "source": "nbcnews.com"
+    },
+    {
+     "url": "https://www.pcgamer.com/keffals-swatting/",
+     "source": "pcgamer.com"
+    },
+    {
+     "url": "https://www.tubefilter.com/2023/04/24/keffals-swatting-complaint-twitch-streamers-being-swatted/amp/",
+     "source": "tubefilter.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2022-08-09",
+   "date_text": "08-09-2022",
+   "date_approx": false,
+   "target": "Adin Ross",
+   "role": "Streamer",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [],
+   "party": "",
+   "description": "Armed police entered his home that week; he described it as traumatizing.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://www.sportskeeda.com/esports/what-swatting-taking-deep-dive-recent-streamer-swatting-incidents",
+     "source": "sportskeeda.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2022-09-01",
+   "date_text": "09-??-2022",
+   "date_approx": true,
+   "target": "Chillicothe High School",
+   "role": "High school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A hoax call said an active shooter had injured 24 students.",
+   "place": "Chillicothe, Ohio",
+   "state": "OH",
+   "region": "Ohio",
+   "country": "United States",
+   "lat": 39.3331,
+   "lon": -82.9824,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.npr.org/2022/10/24/1129919258/swatting-fake-school-shooter-calls-hoax-pattern",
+     "source": "npr.org"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": "School hoax wave (fall 2022)",
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2022-09-13",
+   "date_text": "09-13-2022 to 10-21-2022",
+   "date_approx": false,
+   "target": "Schools in 28 states",
+   "role": "Active-shooter hoaxes",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone",
+    "Shooting Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "NPR counted 182 schools in 28 states hit by hoax active-shooter calls. They began on Sept. 13-14 in Texas and spread to Kansas, California, Illinois and Missouri within days.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://www.domesticpreparedness.com/?p=50842",
+     "source": "domesticpreparedness.com"
+    },
+    {
+     "url": "https://ca.news.yahoo.com/swatting-terrorising-us-schools-baffling-174200878.html",
+     "source": "ca.news.yahoo.com"
+    },
+    {
+     "url": "https://www.npr.org/2022/10/24/1129919258/swatting-fake-school-shooter-calls-hoax-pattern",
+     "source": "npr.org"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": "School hoax wave (fall 2022)",
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2023-03-29",
+   "date_text": "03-29-2023",
+   "date_approx": false,
+   "target": "Pittsburgh Central Catholic High School",
+   "role": "High school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Police and paramedics responded to a hoax report of an active shooter, one of a spring wave of false school calls.",
+   "place": "Pittsburgh, Pennsylvania",
+   "state": "PA",
+   "region": "Pennsylvania",
+   "country": "United States",
+   "lat": 40.4406,
+   "lon": -79.9959,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.goodmorningamerica.com/news/story/amid-rise-swatting-calls-fabrication-fear-mass-shootings-98672825",
+     "source": "goodmorningamerica.com"
+    },
+    {
+     "url": "https://thedailyrecord.com/2023/03/30/how-swatting-calls-spread-as-schools-face-real-threats/",
+     "source": "thedailyrecord.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": "School hoax wave (spring 2023)",
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2023-05-03",
+   "date_text": "05-03-2023",
+   "date_approx": false,
+   "target": "Schools across Tennessee",
+   "role": "Active-shooter hoaxes",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone",
+    "Shooting Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "A rash of hoax calls claimed active shooters in schools across Tennessee in one day.",
+   "place": "Tennessee",
+   "state": "TN",
+   "region": "Tennessee",
+   "country": "United States",
+   "lat": 35.8659,
+   "lon": -85.9841,
+   "geo_precision": "state",
+   "links": [
+    {
+     "url": "https://www.domesticpreparedness.com/?p=50842",
+     "source": "domesticpreparedness.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": "School hoax wave (spring 2023)",
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2023-11-20",
+   "date_text": "11-20-2023",
+   "date_approx": false,
+   "target": "IShowSpeed (Darren Watkins Jr.)",
+   "role": "YouTuber",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [],
+   "party": "",
+   "description": "Swatted during a livestream; three armed officers were seen walking through his home.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://www.foxnews.com/media/grand-theft-auto-5-actor-victim-prank-call-livestream-now-holes-swatted-house",
+     "source": "foxnews.com"
+    },
+    {
+     "url": "https://pcgamer.com/aholes-swat-gta-5-actors-house-during-thanksgiving-livestream",
+     "source": "pcgamer.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2023-11-23",
+   "date_text": "11-23-2023",
+   "date_approx": false,
+   "target": "Ned Luke",
+   "role": "Voice actor and streamer",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [],
+   "party": "",
+   "description": "The voice of GTA V's Michael De Santa ended his Thanksgiving stream after a call warned that his house had been swatted.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://pcgamer.com/aholes-swat-gta-5-actors-house-during-thanksgiving-livestream",
+     "source": "pcgamer.com"
+    },
+    {
+     "url": "https://www.gamesradar.com/gta-5-actor-for-michael-de-santa-seemingly-swatted-while-trying-to-play-gta-online",
+     "source": "gamesradar.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  }
+ ],
+ "cases": {
+  "texas-party-line": {
+   "name": "Texas phone party-line swatting conspiracy (2002-2009)",
+   "status": "Six defendants in the Rosoff case were sentenced in 2008 (30 to 60 months). A teenage ringleader received 135 months in June 2009 and another member 108 months in November 2009.",
+   "summary": "A group that met on telephone party lines used caller-ID spoofing and information taken from phone-company staff to make fake 911 calls. The FBI says they targeted more than 100 victims in over 60 cities, and prosecutors counted 250+ victims in the main case.",
+   "links": [
+    {
+     "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2008/rosoffSent.htm",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://www.justice.gov/archive/usao/txn/PressRel09/weigman_benton_swat_sen_pr.html",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://www.fbi.gov/news/stories/the-crime-of-swatting-fake-9-1-1-calls-have-real-consequences1",
+     "source": "fbi.gov"
+    }
+   ]
+  },
+  "mir-islam": {
+   "name": "Mir Islam doxxing and swatting case (2013)",
+   "status": "Islam pleaded guilty and was sentenced in July 2016. Lieu's office and Krebs reported a 24-month (two-year) sentence.",
+   "summary": "A Brooklyn man led a network that doxxed and swatted public figures, including a journalist, a federal prosecutor, a member of Congress and a state senator, between February and September 2013.",
+   "links": [
+    {
+     "url": "https://krebsonsecurity.com/?p=35429",
+     "source": "krebsonsecurity.com"
+    },
+    {
+     "url": "https://lieu.house.gov/media-center/in-the-news/new-york-man-who-caused-huge-police-response-home-rep-ted-lieu-gets-two",
+     "source": "lieu.house.gov"
+    }
+   ]
+  },
+  "ottawa-teen-2014": {
+   "name": "Ottawa teen's 2014 swatting spree",
+   "status": "A 16-year-old faced 60 charges in 2014 and was convicted. A 2020 appeals ruling let the conviction stand. A Milton teen was also charged.",
+   "summary": "At least 30 fake emergency calls hit schools and homes across Canada and the US in early 2014, including bomb threats that led to evacuations.",
+   "links": [
+    {
+     "url": "https://krebsonsecurity.com/2014/05/teen-arrested-for-30-swattings-bomb-threats",
+     "source": "krebsonsecurity.com"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2017/09/canadian-man-gets-9-months-detention-for-serial-swattings-bomb-threats/",
+     "source": "krebsonsecurity.com"
+    }
+   ]
+  },
+  "coquitlam-teen-2014": {
+   "name": "Coquitlam, B.C. teen's 2014 swatting spree",
+   "status": "Arrested Dec. 1, 2014 and sentenced to 16 months in custody in July 2015 after admitting 23 of 46 counts.",
+   "summary": "A teenager targeted mostly female gamers and their families across North America for about a year, and admitted a bomb hoax that briefly closed a Disneyland ride.",
+   "links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/british-columbia/teen-who-swatted-disneyland-sentenced-to-16-months-in-custody-1.3144953",
+     "source": "cbc.ca"
+    },
+    {
+     "url": "https://www.abajournal.com/news/article/teenager_whose_prank_calls_sent_armed_swat_teams_to_dozens_of_us_homes",
+     "source": "abajournal.com"
+    }
+   ]
+  },
+  "wichita-2017": {
+   "name": "Wichita fatal swatting (2017)",
+   "status": "The caller pleaded guilty and was sentenced to 20 years in March 2019. A second man got 15 months in September 2019.",
+   "summary": "An argument over a Call of Duty match led to a false call that ended with police shooting an uninvolved man.",
+   "links": [
+    {
+     "url": "https://krebsonsecurity.com/2019/09/man-who-hired-deadly-swatting-gets-15-months/comment-page-1/",
+     "source": "krebsonsecurity.com"
+    },
+    {
+     "url": "https://www.adl.org/resources/article/what-swatting",
+     "source": "adl.org"
+    }
+   ]
+  },
+  "scottish-teens-2019": {
+   "name": "Scottish teens' school hoax calls (2019)",
+   "status": "Three Scottish teens aged 15 to 17 were charged in November 2019; charges were pending against a fourth in England.",
+   "summary": "More than 80 hoax bomb and shooting calls to schools and businesses in five countries were traced to the UK with help from Edmonton police.",
+   "links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/edmonton/edmonton-police-hoax-threats-schools-uk-scotland-1.5376900",
+     "source": "cbc.ca"
+    },
+    {
+     "url": "https://globalnews.ca/news/6229276/edmonton-calgary-school-swatting-scottish-teenagers-charged",
+     "source": "globalnews.ca"
+    }
+   ]
+  },
+  "herring-tn": {
+   "name": "@Tennessee Twitter-handle swatting (2020)",
+   "status": "A Tennessee man was sentenced to 60 months in federal prison in July 2021. A UK minor made the call.",
+   "summary": "A group tried to pressure a 60-year-old man into giving up his @Tennessee handle, then had police sent to his home. He died of a heart attack at gunpoint.",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-wdtn/pr/serial-swatter-sentenced-sixty-months-federal-custody-connection-death-tennessee-man",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/2020_Tennessee_swatting",
+     "source": "wikipedia.org"
+    }
+   ]
+  },
+  "ring-2020": {
+   "name": "Ring camera swatting spree (Nov 2020)",
+   "status": "Two men were indicted in December 2022. One was sentenced to 44 months in federal prison.",
+   "summary": "Two men hacked 12 Ring doorbell cameras in nine states in one week, placed hoax emergency calls, and livestreamed the police response.",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-cdca/pr/grand-jury-indicts-2-swatting-scheme-took-over-ring-doorbells-across-us-livestream",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://krebsonsecurity.com/2022/12/hacked-ring-cams-used-to-record-swatting-victims/",
+     "source": "krebsonsecurity.com"
+    }
+   ]
+  }
+ },
+ "waves": [
+  "Ring camera spree (Nov 2020)",
+  "School hoax wave (spring 2022)",
+  "School hoax wave (fall 2022)",
+  "School hoax wave (spring 2023)"
+ ]
+}

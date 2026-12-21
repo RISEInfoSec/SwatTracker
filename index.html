@@ -60,7 +60,7 @@ html[data-view=arrests] .v-main{display:none}html:not([data-view=arrests]) .v-ar
 <nav class="top"><div class="wrap"><div class="brand"><a href="https://riseinfosec.org/"><img src="assets/rise-logo.png" width="161" height="34" alt="RISE Information Security Foundation"></a><b>Swatting Tracker</b></div><a href="#map">Map</a><a href="#places">By location</a><a href="#patterns">Patterns</a><a href="#caught" id="tabArrests">Arrests</a><a href="#about">About the data</a></div></nav>
 
 <header class="band hero v-main"><div class="wrap">
-<h1 id="headline">RISE Information Security Foundation Swatting Incident Tracker</h1>
+<h1 id="headline">False emergency calls sent armed police to schools, officials and homes across North America</h1>
 <p class="lede" id="lede">Loading the incident log…</p>
 <aside class="lang"><b>Swatting is not a prank or a hoax.</b> Those words make it sound harmless. Every swatting call sends armed officers to a real place, expecting violence. It puts the people inside, the responding officers and bystanders in danger, and it has gotten people killed. Students lose school days, families are held at gunpoint in their own homes, and emergency lines are tied up when real help is needed. It is a crime, and this tracker treats it as one.</aside>
 <div class="kpis" id="kpis"></div>
@@ -104,6 +104,7 @@ html[data-view=arrests] .v-main{display:none}html:not([data-view=arrests]) .v-ar
 <p class="muted" style="max-width:70ch;margin-top:0">Each red dot is a town or county in the US or Canada; bigger dots mean more incidents. Click a dot for that place, or a state or province for everything in it. Scroll or use the buttons to zoom. The filters apply to the map, the list and the charts.</p>
 <div class="filters" id="filters">
 <div id="chips"></div>
+<select id="fera" aria-label="Time period" hidden><option value="tracked">Tracked period (Dec 2023 on)</option><option value="hist">Historical (2002 to Dec 2023)</option><option value="all">Everything</option></select>
 <select id="fyear" aria-label="Year"><option value="">All years</option></select>
 <select id="fstatus" aria-label="Arrest status"><option value="">Any outcome</option><option value="arr">Arrested or charged</option><option value="link">Linked to a federal case</option><option value="claim">Claimed by a group</option></select>
 <select id="fmethod" aria-label="How the threat was made"><option value="">Any method</option><option value="Phone">Phone call</option><option value="Email">Email</option><option value="Online Message">Online message</option></select>
@@ -115,6 +116,7 @@ html[data-view=arrests] .v-main{display:none}html:not([data-view=arrests]) .v-ar
 </div>
 <p class="small muted" id="datenote" style="margin:-6px 0 14px;max-width:70ch" hidden></p>
 <p class="small muted" id="tagnote" style="margin:-6px 0 14px;max-width:70ch" hidden></p>
+<p class="small muted" id="eranote" style="margin:-6px 0 14px;max-width:70ch" hidden></p>
 <div class="mapgrid">
 <div>
 <div class="mapbox" id="mapbox"><svg id="svg" viewBox="0 0 975 640" role="img" aria-label="Map of incidents by place"><g id="g"><g id="states"></g><g id="dots"></g></g></svg>
@@ -202,7 +204,7 @@ table.t td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:no
 <p class="muted" style="max-width:72ch;margin-top:0">These charts follow the filters above. Hover or tap a bar for its numbers.</p>
 <ul class="find" id="findings"></ul>
 <div class="charts">
-<div class="card wide"><h3>Incidents per month, by type of target</h3><p class="sub" id="tlsub"></p><div class="legend" id="tllegend"></div><div class="fig" id="timeline"><svg></svg></div></div>
+<div class="card wide"><h3 id="tltitle">Incidents per month, by type of target</h3><p class="sub" id="tlsub"></p><div class="legend" id="tllegend"></div><div class="fig" id="timeline"><svg></svg></div></div>
 <div class="card"><h3>Who is targeted</h3><p class="sub">Incidents by kind of target, and the most common sub-types</p><div id="cats"></div></div>
 <div class="card"><h3>What the caller claimed, and how</h3><p class="sub" id="threatsub"></p><div id="threats"></div></div>
 <div class="card"><h3>Day of the week</h3><p class="sub">Schools are hit on school days; homes and officials less so</p><div id="weekday"></div></div>
@@ -250,7 +252,9 @@ const $=id=>document.getElementById(id);
 const fd=(y,m,d)=>new Date(y,m-1,d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
 const fmtD=(o)=>{const [y,m,d]=o.date.split('-').map(Number);if(!o.date_approx)return fd(y,m,d);const r=[...o.date_text.matchAll(/(\d{1,2})-(\d{1,2})-(\d{4})/g)];if(r.length>=2)return fd(+r[0][3],+r[0][1],+r[0][2])+' – '+fd(+r[1][3],+r[1][1],+r[1][2]);if(r.length===1&&/charg/i.test(o.date_text))return 'Charged '+fd(+r[0][3],+r[0][1],+r[0][2]);if(r.length===1&&/reported/i.test(o.date_text))return 'Reported '+fd(+r[0][3],+r[0][1],+r[0][2]);return new Date(y,m-1,1).toLocaleDateString('en-US',{month:'short',year:'numeric'})};
 const regionName=o=>o.country!=='United States'?(o.region?o.region+', ':'')+o.country:(STN[o.state]||o.region||'Location not recorded');
-let ALL=[],CASES={},F={cats:new Set(CATS),year:'',from:'',to:'',status:'',method:'',threat:'',q:''},SEL=null;
+let FULL=[],ALL=[],HIST=[],CASES={},F={era:'tracked',cats:new Set(CATS),year:'',from:'',to:'',status:'',method:'',threat:'',q:''},SEL=null;
+/* ALL = the tracked period (Dec 2023 on). HIST = backfilled history (2002 to Dec 2023). pool() = what the time-period menu selects. */
+const pool=()=>F.era==='hist'?HIST:F.era==='all'?FULL:ALL;
 const tip=$('tip');
 function showTip(e,html){tip.innerHTML=html;tip.style.opacity=1;const x=Math.min(e.clientX+14,innerWidth-270);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'}
 function hideTip(){tip.style.opacity=0}
@@ -309,13 +313,14 @@ function header(){
 /* ---------- filters ---------- */
 function filters(){
  $('chips').innerHTML=CATS.map(c=>`<button class="chip" aria-pressed="true" data-c="${esc(c)}" style="--k:${CK[c]}"><i></i>${esc(c)}</button>`).join('');
- const yrs=[...new Set(ALL.map(o=>o.date.slice(0,4)))].sort();$('fyear').insertAdjacentHTML('beforeend',yrs.map(y=>`<option>${y}</option>`).join(''));
+ const yrs=[...new Set(FULL.map(o=>o.date.slice(0,4)))].sort();$('fyear').insertAdjacentHTML('beforeend',yrs.map(y=>`<option>${y}</option>`).join(''));
  $('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const c=b.dataset.c;
   if(F.cats.size===CATS.length){F.cats=new Set([c])}else if(F.cats.has(c)){F.cats.delete(c);if(!F.cats.size)F.cats=new Set(CATS)}else F.cats.add(c);
   document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',F.cats.has(x.dataset.c)));update()});
+ $('fera').hidden=!HIST.length;$('fera').onchange=e=>{F.era=e.target.value;update()};
  $('fyear').onchange=e=>{F.year=e.target.value;update()};$('fstatus').onchange=e=>{F.status=e.target.value;update()};$('fmethod').onchange=e=>{F.method=e.target.value;update()};$('fthreat').onchange=e=>{F.threat=e.target.value;update()};
  let t;$('fq').oninput=e=>{clearTimeout(t);t=setTimeout(()=>{F.q=e.target.value.trim().toLowerCase().replace(/\//g,'-');update()},180)}
- const dates=ALL.map(o=>o.date).sort();$('ffrom').min=$('fto').min=dates[0];$('ffrom').max=$('fto').max=dates[dates.length-1];
+ const dates=FULL.map(o=>o.date).sort();$('ffrom').min=$('fto').min=dates[0];$('ffrom').max=$('fto').max=dates[dates.length-1];
  const setDates=()=>{F.from=$('ffrom').value;F.to=$('fto').value;$('fdclear').hidden=!(F.from||F.to);update()};
  $('ffrom').onchange=$('fto').onchange=setDates;
  $('fdclear').onclick=()=>{$('ffrom').value=$('fto').value='';setDates()}}
@@ -353,9 +358,9 @@ function mapDraw(d){
  const fx=d.filter(o=>!ONMAP(o)).length,nl=d.filter(o=>ONMAP(o)&&o.lat==null).length;
  $('foreign').innerHTML=[fx?`<button data-f="out">${fx} incident${fx>1?'s':''} elsewhere</button> (Europe and New Zealand)`:'',nl?`<button data-f="none">${nl} with no location recorded</button>`:''].filter(Boolean).join(' · ')}
 $('foreign').addEventListener('click',e=>{const b=e.target.closest('button');if(b)selectPlace({type:b.dataset.f,name:b.dataset.f==='out'?'Outside the US and Canada':'No location recorded'})});
-function selectPlace(s){SEL=s;hideTip();panel();mapDraw(ALL.filter(pass));if(innerWidth<900)document.querySelector('.panel').scrollIntoView({block:'start'})}
+function selectPlace(s){SEL=s;hideTip();panel();mapDraw(pool().filter(pass));if(innerWidth<900)document.querySelector('.panel').scrollIntoView({block:'start'})}
 function panel(){
- const d=ALL.filter(pass);let v=[];
+ const d=pool().filter(pass);let v=[];
  if(!SEL){$('ptitle').textContent='Pick a place on the map';$('psub').textContent='Or browse every location below.';
   const recent=[...d].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,8);$('plist').innerHTML='<p class="small muted" style="margin:10px 0 0">Most recent in the log:</p>'+recent.map(incHTML).join('');return}
  if(SEL.type==='place')v=d.filter(o=>placeKey(o)===SEL.k&&ONMAP(o));
@@ -386,8 +391,9 @@ function groupsList(d){
 function caught(d){
  const arr=d.filter(o=>o.perp_status==='Arrested / charged').sort((a,b)=>b.date.localeCompare(a.date));
  const linked=d.filter(o=>o.case).length,juv=arr.filter(o=>/year-old|juvenile/i.test(o.perp_note)).length;
- $('caughtLede').textContent=`${arr.length} of ${d.length} incidents (${Math.round(100*arr.length/Math.max(d.length,1))}%) have a reported arrest or charges. Most arrests come from school threats, often traced to students; ${juv} of the ${arr.length} explicitly involve a minor. The large coordinated waves against officials have rarely led to charges. The main exception is the federal case against an overseas ring behind the 2023 holiday wave.`;
- $('cases').innerHTML=Object.entries(CASES).map(([k,c])=>{const n=ALL.filter(o=>o.case===k).length;return `<div class="case" id="case-${esc(k)}"><h3>${esc(c.name)}</h3><div class="st2">${esc(c.status)}</div><p>${esc(c.summary)}</p><p class="small muted">${c.not_attached?'Not tied to specific rows in this log.':`${n} incident${n===1?'':'s'} in this log ${n===1?'is':'are'} linked.`}</p><div class="links small">${c.links.map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.source)} ↗</a>`).join(' · ')}</div></div>`}).join('');
+ const tr=d.filter(o=>!o.historical),arrT=arr.filter(o=>!o.historical),juvT=arrT.filter(o=>/year-old|juvenile/i.test(o.perp_note)).length,arrH=arr.length-arrT.length;
+ $('caughtLede').textContent=`${arrT.length} of ${tr.length} incidents (${Math.round(100*arrT.length/Math.max(tr.length,1))}%) have a reported arrest or charges. Most arrests come from school threats, often traced to students; ${juvT} of the ${arrT.length} explicitly involve a minor. The large coordinated waves against officials have rarely led to charges. The main exception is the federal case against an overseas ring behind the 2023 holiday wave.`+(arrH?` The table and case list below also include ${arrH} earlier incident${arrH===1?'':'s'} (2002 to 2023) with arrests or charges from the historical backfill. Those are not counted in the percentage above.`:'');
+ $('cases').innerHTML=Object.entries(CASES).map(([k,c])=>{const n=FULL.filter(o=>o.case===k).length;return `<div class="case" id="case-${esc(k)}"><h3>${esc(c.name)}</h3><div class="st2">${esc(c.status)}</div><p>${esc(c.summary)}</p><p class="small muted">${c.not_attached?'Not tied to specific rows in this log.':`${n} incident${n===1?'':'s'} in this log ${n===1?'is':'are'} linked.`}</p><div class="links small">${c.links.map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.source)} ↗</a>`).join(' · ')}</div></div>`}).join('');
  const showAll=caught.all||arr.length<=15;$('more').hidden=showAll;$('more').textContent=`Show all ${arr.length} incidents with an arrest`;
  $('arrests').tBodies[0].innerHTML=arr.length?(showAll?arr:arr.slice(0,15)).map(o=>{const ls=[...o.perp_links,...o.links].slice(0,3).map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.source)}</a>`).join('<br>');
   return `<tr><td class="nowrap">${esc(fmtD(o))}</td><td><b>${esc(o.target)}</b><br><span class="small muted">${esc(o.category)}</span></td><td>${esc(o.place||regionName(o))}</td><td>${esc(o.perp_note)}</td><td class="small">${ls}</td></tr>`}).join(''):'<tr><td colspan="5" class="muted">No arrests recorded.</td></tr>'}
@@ -397,24 +403,25 @@ function hbars(el,rows,max,opt={}){$(el).innerHTML=rows.length?rows.map(r=>`<div
  $(el).querySelectorAll('.hrow').forEach(r=>{r.onmousemove=e=>r.dataset.t&&showTip(e,esc(r.dataset.t));r.onmouseleave=hideTip})}
 function timeline(d){
  const el=document.querySelector('#timeline svg'),box=$('timeline');
- const first=ALL.map(o=>o.date).sort()[0].slice(0,7),last=ALL.map(o=>o.date).sort().at(-1).slice(0,7);
- const months=[];let [y,m]=first.split('-').map(Number);while(`${y}-${String(m).padStart(2,'0')}`<=last){months.push(`${y}-${String(m).padStart(2,'0')}`);m++;if(m>12){m=1;y++}}
- const roll=d3.rollup(d,v=>v.length,o=>o.date.slice(0,7),o=>o.category);
+ const yearly=F.era!=='tracked',pl=pool(),ds=(pl.length?pl:ALL).map(o=>o.date).sort(),first=ds[0].slice(0,yearly?4:7),last=ds.at(-1).slice(0,yearly?4:7);
+ const months=[];if(yearly){for(let yy=+first;yy<=+last;yy++)months.push(String(yy))}else{let [y,m]=first.split('-').map(Number);while(`${y}-${String(m).padStart(2,'0')}`<=last){months.push(`${y}-${String(m).padStart(2,'0')}`);m++;if(m>12){m=1;y++}}}
+ const roll=d3.rollup(d,v=>v.length,o=>o.date.slice(0,yearly?4:7),o=>o.category);
+ $('tltitle').textContent=yearly?'Incidents per year, by type of target':'Incidents per month, by type of target';
  const cats=CATS.filter(c=>F.cats.has(c));
  $('tllegend').innerHTML=cats.map(c=>`<span class="tag" style="--k:${CK[c]}"><i></i>${esc(c)}</span>`).join('');
- $('tlsub').textContent='Shaded months (Aug 2025 – May 2026): logging was paused, so these were filled in afterwards from a news search. Counts there are likely lower than the true number.';
+ $('tlsub').textContent=yearly?'Historical years only include incidents that were individually documented in news, court or government records, so early years are undercounts. Compare years with care.':'Shaded months (Aug 2025 – May 2026): logging was paused, so these were filled in afterwards from a news search. Counts there are likely lower than the true number.';
  const draw=()=>{const W=box.clientWidth,H=box.clientHeight,ml=34,mb=26,mt=8,iw=W-ml-6,ih=H-mb-mt,bw=iw/months.length;
   if(W<80||H<80)return; /* chart is hidden (Arrests tab open): skip until it is visible again */
   const tot=months.map(mo=>cats.reduce((s,c)=>s+(roll.get(mo)?.get(c)||0),0)),mx=Math.max(5,d3.max(tot));
   const yS=d3.scaleLinear().domain([0,mx]).nice().range([ih,0]),ticks=yS.ticks(4);
   let s=`<g transform="translate(${ml},${mt})">`+ticks.map(t=>`<line x1="0" x2="${iw}" y1="${yS(t)}" y2="${yS(t)}" stroke="var(--line)"/><text x="-6" y="${yS(t)+4}" text-anchor="end" font-size="11" fill="var(--ink2)">${t}</text>`).join('');
-  const gap=mo=>mo>='2025-08'&&mo<='2026-05';
+  const gap=mo=>!yearly&&mo>='2025-08'&&mo<='2026-05';
   months.forEach((mo,i)=>{if(gap(mo))s+=`<rect x="${i*bw}" y="0" width="${bw}" height="${ih}" fill="var(--ink2)" opacity=".09"/>`});
   months.forEach((mo,i)=>{let y0=ih;const g=Math.min(2,bw*.2),w=Math.max(1,bw-g*1.5);cats.forEach(c=>{const v=roll.get(mo)?.get(c)||0;if(!v)return;const h=ih-yS(v);s+=`<rect x="${i*bw+g/2}" y="${y0-h}" width="${w}" height="${Math.max(0,h-1)}" fill="${CK[c]}"/>`;y0-=h});
    s+=`<rect class="hit" data-i="${i}" x="${i*bw}" y="0" width="${bw}" height="${ih}" fill="transparent"/>`;
-   if(mo.endsWith('-01')||(i===0&&!months.slice(1,4).some(x=>x.endsWith('-01'))))s+=`<text x="${i*bw+bw/2}" y="${ih+17}" text-anchor="${i===0?'start':'middle'}" font-size="11" fill="var(--ink2)">${W<520?"'"+mo.slice(2,4):mo.slice(0,4)}</text>`});
+   if(yearly?(bw>=30||(+mo%2===0&&bw>=15)||+mo%5===0):(mo.endsWith('-01')||(i===0&&!months.slice(1,4).some(x=>x.endsWith('-01')))))s+=`<text x="${i*bw+bw/2}" y="${ih+17}" text-anchor="${i===0?'start':'middle'}" font-size="11" fill="var(--ink2)">${yearly?mo:W<520?"'"+mo.slice(2,4):mo.slice(0,4)}</text>`});
   el.innerHTML=s+'</g>';
-  el.querySelectorAll('.hit').forEach(r=>{const mo=months[+r.dataset.i];r.onmousemove=e=>{const lab=new Date(+mo.slice(0,4),+mo.slice(5)-1,1).toLocaleDateString('en-US',{month:'long',year:'numeric'});const parts=cats.map(c=>[c,roll.get(mo)?.get(c)||0]).filter(x=>x[1]);showTip(e,`<b>${lab}</b>: ${tot[+r.dataset.i]} incidents${gap(mo)?' (filled from news search)':''}<br>`+parts.map(([c,v])=>`${esc(c)}: ${v}`).join('<br>'))};r.onmouseleave=hideTip})};
+  el.querySelectorAll('.hit').forEach(r=>{const mo=months[+r.dataset.i];r.onmousemove=e=>{const lab=yearly?mo:new Date(+mo.slice(0,4),+mo.slice(5)-1,1).toLocaleDateString('en-US',{month:'long',year:'numeric'});const parts=cats.map(c=>[c,roll.get(mo)?.get(c)||0]).filter(x=>x[1]);showTip(e,`<b>${lab}</b>: ${tot[+r.dataset.i]} incidents${gap(mo)?' (filled from news search)':''}<br>`+parts.map(([c,v])=>`${esc(c)}: ${v}`).join('<br>'))};r.onmouseleave=hideTip})};
  if(!timeline.ro){timeline.ro=new ResizeObserver(()=>timeline.draw&&timeline.draw());timeline.ro.observe(box)}timeline.draw=draw;draw()}
 function charts(d){
  timeline(d);
@@ -425,7 +432,7 @@ function charts(d){
  const tagged=d.filter(o=>o.tags.length),tc=d3.rollups(tagged.flatMap(o=>o.tags),v=>v.length,t=>t).sort((a,b)=>b[1]-a[1]).filter(x=>x[0]!=='Extortion');
  $('threatsub').textContent=`Only ${tagged.length} of ${d.length} incidents have these tags recorded, so read them as proportions of tagged incidents`;
  hbars('threats',tc.map(([t,v])=>({label:t,v,k:/Phone|Email|Online/.test(t)?'var(--c7)':t==='Mass Swat'?'var(--c4)':'var(--c2)',tip:`${t}: ${v} of ${tagged.length} tagged incidents`})),tc.length?tc[0][1]:1);
- const days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],exact=d.filter(o=>!o.date_approx);
+ const days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],exact=d.filter(o=>!o.date_approx&&!/\?\?/.test(o.date_text||''));
  const wd=days.map((dn,i)=>{const v=exact.filter(o=>{const [y,m,dd]=o.date.split('-').map(Number);return (new Date(y,m-1,dd).getDay()+6)%7===i});const sc=v.filter(o=>o.category==='School').length;return{label:dn,v:v.length,parts:[{v:sc,k:CK.School},{v:v.length-sc,k:'var(--c8)'}],tip:`${dn}: ${v.length} incidents, ${sc} at schools`}});
  hbars('weekday',wd,d3.max(wd,r=>r.v)||1);$('weekday').insertAdjacentHTML('afterbegin',`<div class="legend"><span class="tag" style="--k:${CK.School}"><i></i>School</span><span class="tag" style="--k:var(--c8)"><i></i>Everything else</span></div>`);
  const ts=d3.rollups(d.filter(o=>o.state||o.region),v=>v.length,o=>o.country==='United States'?STN[o.state]||o.state:regionName(o)).sort((a,b)=>b[1]-a[1]).slice(0,12);
@@ -443,22 +450,25 @@ function charts(d){
  const waveN=byDay.reduce((s,x)=>s+x[1].length,0),wk=exact.filter(o=>{const [y,m,dd]=o.date.split('-').map(Number);const g=new Date(y,m-1,dd).getDay();return g>0&&g<6}).length;
  const arrN=d.filter(o=>o.perp_status==='Arrested / charged').length,schArr=sch.filter(o=>o.perp_status==='Arrested / charged').length;
  const f=[];
- if(d.length)f.push([`${Math.round(100*waveN/n)}% of calls came in waves`,`${byDay.length} days each had five or more incidents. The biggest, ${byDay[0]?fmtD(byDay[0][1][0]):''}, had ${byDay[0]?byDay[0][1].length:0}. One caller or group can hit many targets in a few hours.`]);
- if(sch.length>5)f.push([`Schools are hit when school is in`,`${schM.slice(0,2).map(x=>mn(x[0])).join(' and ')} are the peak months for school incidents, and summer is almost empty. ${Math.round(100*wk/Math.max(exact.length,1))}% of all incidents fell on weekdays.`]);
+ if(d.length&&F.era==='tracked')f.push([`${Math.round(100*waveN/n)}% of calls came in waves`,`${byDay.length} days each had five or more incidents. The biggest, ${byDay[0]?fmtD(byDay[0][1][0]):''}, had ${byDay[0]?byDay[0][1].length:0}. One caller or group can hit many targets in a few hours.`]);
+ if(sch.length>5&&F.era==='tracked')f.push([`Schools are hit when school is in`,`${schM.slice(0,2).map(x=>mn(x[0])).join(' and ')} are the peak months for school incidents, and summer is almost empty. ${Math.round(100*wk/Math.max(exact.length,1))}% of all incidents fell on weekdays.`]);
  const pol=d.filter(o=>o.category==='Political / government'),polW=pol.filter(o=>o.wave).length;
- if(pol.length>5)f.push([`Political swats cluster around big moments`,`${polW} of ${pol.length} political incidents fall in a handful of waves: Christmas 2023, Thanksgiving 2024, the March 2025 spree against conservative commentators, and Indiana state senators during the November 2025 redistricting fight.`]);
- if(arrN)f.push([`Arrests mostly come from school cases`,`${schArr} of the ${arrN} incidents with an arrest were school threats, often by students. Coordinated attacks on officials and streamers were rarely solved, and the solved ones were federal cases against online groups.`]);
+ if(pol.length>5&&F.era==='tracked')f.push([`Political swats cluster around big moments`,`${polW} of ${pol.length} political incidents fall in a handful of waves: Christmas 2023, Thanksgiving 2024, the March 2025 spree against conservative commentators, and Indiana state senators during the November 2025 redistricting fight.`]);
+ if(arrN&&F.era==='tracked')f.push([`Arrests mostly come from school cases`,`${schArr} of the ${arrN} incidents with an arrest were school threats, often by students. Coordinated attacks on officials and streamers were rarely solved, and the solved ones were federal cases against online groups.`]);
  $('findings').innerHTML=f.map(([a,b])=>`<li><b>${esc(a)}</b>${esc(b)}</li>`).join('')}
 
-$('more').onclick=()=>{caught.all=true;caught(ALL)};
-$('pmore').onclick=()=>{groupsList.all=!groupsList.all;groupsList(ALL.filter(pass))};
+$('more').onclick=()=>{caught.all=true;caught(FULL)};
+$('pmore').onclick=()=>{groupsList.all=!groupsList.all;groupsList(pool().filter(pass))};
 const METHODS=new Set(['Phone','Email','Online Message']),THREATS=new Set(['Shooting Threat','Bomb Threat','Hostage Threat','Suicide Threat']);
 function dateNote(){const el=$('datenote'),[a,b]=dateBounds();if(!a&&!b){el.hidden=true;return}
  const f=iso=>{const[y,m,d]=iso.split('-').map(Number);return fd(y,m,d)};
  el.textContent=(a&&b?`Showing incidents from ${f(a)} to ${f(b)}.`:a?`Showing incidents from ${f(a)} onward.`:`Showing incidents up to ${f(b)}.`)+' Incidents with only a month or a date range are included when they overlap these dates.';el.hidden=false}
 function tagNote(){const el=$('tagnote');if(!F.method&&!F.threat){el.hidden=true;return}
- const n=ALL.filter(o=>o.tags.some(t=>METHODS.has(t)||THREATS.has(t))).length;
- el.textContent=`Method and threat tags are recorded for ${n} of ${ALL.length} incidents, so these filters leave out incidents with no tag.`;el.hidden=false}
+ const pl=pool(),n=pl.filter(o=>o.tags.some(t=>METHODS.has(t)||THREATS.has(t))).length;
+ el.textContent=`Method and threat tags are recorded for ${n} of ${pl.length} incidents, so these filters leave out incidents with no tag.`;el.hidden=false}
+
+function eraNote(){const el=$('eranote');if(F.era==='tracked'||!HIST.length){el.hidden=true;return}
+ el.textContent=(F.era==='hist'?'Showing the historical backfill only. ':'Showing the tracked period plus the historical backfill. ')+'Historical incidents (2002 to Dec 24, 2023) are a curated set of cases that were individually documented in news, court or government records. It is not a complete count, so charts of counts over time show how well each period is documented, not how common swatting was.';el.hidden=false}
 
 /* ---------- tabs: the Arrests tab lives at #caught; everything else is the main page ---------- */
 function route(){
@@ -468,11 +478,11 @@ function route(){
  const tab=$('tabArrests');if(v==='arrests')tab.setAttribute('aria-current','page');else tab.removeAttribute('aria-current');
  requestAnimationFrame(()=>{const t=h.length>1&&h!=='#caught'?document.getElementById(decodeURIComponent(h.slice(1))):null;if(t)t.scrollIntoView();else scrollTo(0,0)})}
 addEventListener('hashchange',route);route();
-function update(){const d=ALL.filter(pass);mapDraw(d);panel();groupsList(d);caught(ALL);charts(d);tagNote();dateNote()}
+function update(){const d=pool().filter(pass);mapDraw(d);panel();groupsList(d);caught(FULL);charts(d);tagNote();dateNote();eraNote()}
 
 Promise.all([fetch('data.json').then(r=>r.json()),fetch('regions.json').then(r=>r.json())]).then(([data,us])=>{
- ALL=data.incidents;CASES=data.cases;header();filters();mapInit(us);update();route();
- $('foot').textContent=`${ALL.length} incidents. Built from the swatting tracker sheet; news links go to the original reporting.`;
+ FULL=data.incidents;ALL=FULL.filter(o=>!o.historical);HIST=FULL.filter(o=>o.historical);CASES=data.cases;header();filters();mapInit(us);update();route();
+ $('foot').textContent=`${ALL.length} incidents`+(HIST.length?` plus ${HIST.length} historical incidents (2002 to 2023)`:'')+`. Built from the swatting tracker sheet; news links go to the original reporting.`;
 }).catch(err=>{$('lede').textContent='The incident data could not load. If you opened this file directly from your computer, view it through GitHub Pages instead. ('+err.message+')'});
 }
 </script>

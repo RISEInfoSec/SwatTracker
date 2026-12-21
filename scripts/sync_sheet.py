@@ -218,6 +218,8 @@ def main():
         return
 
     incidents = json.loads(DATA_PATH.read_text(encoding="utf-8"))["incidents"]
+    if os.environ.get("SYNC_HISTORICAL", "0") != "1":
+        incidents = [i for i in incidents if not i.get("historical")]  # historical backfill stays out of the sheet unless asked
 
     import gspread  # imported late so the pure helpers above can be tested without it
     gc = gspread.service_account_from_dict(json.loads(raw))

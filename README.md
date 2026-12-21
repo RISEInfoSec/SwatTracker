@@ -117,3 +117,20 @@ cost in the Console, then raise the number.
 - Descriptions stay short on purpose, so the site cards do not get crowded.
 - The Google Sheet sync only adds new rows. Rows already in the sheet keep your own text; rows it adds later use the
   site's description.
+
+## Historical backfill (2002 to Dec 2023)
+
+`historical_incidents.json` (and a spreadsheet-friendly `historical_incidents.csv`) hold 70 documented swatting incidents from 2002 to Dec 24, 2023, in the same format as `data.json`.
+It is a curated sample, not a full count. Each entry has at least one news, court or government link.
+
+To add them to the live site:
+1. Upload `historical_incidents.json`, `scripts/merge_historical.py`, `.github/workflows/merge-historical.yml` and the new `index.html` (plus the patched scripts) to the repo. Do **not** upload `data.json`.
+2. Actions tab, **Merge historical incidents**, Run workflow, leave **Dry run** ticked, read the log.
+3. Run it again with Dry run unticked. It commits `data.json`. Running it again is harmless.
+
+How it behaves:
+- Entries are flagged `"historical": true`. The site shows the tracked period (Dec 2023 on) by default, so existing counts and charts do not change. A "Time period" menu switches to Historical or Everything.
+- The Arrests tab lists the historical arrests too, but its percentage stays on the tracked period.
+- The Google Sheet sync skips historical entries unless the workflow sets `SYNC_HISTORICAL=1`.
+- The tag and description backfills skip historical entries (they were written by hand from the sources).
+- Dates known only to the year or month use the first of that period internally and display as `??-??-2013` or `04-??-2013`.

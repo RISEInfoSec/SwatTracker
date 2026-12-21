@@ -58,8 +58,8 @@ def log(*a):
 
 
 def needs_rewrite(inc, min_len, redo_all, done):
-    if inc.get("category") == "Private individual":
-        return False
+    if inc.get("category") == "Private individual" or inc.get("historical"):
+        return False  # historical entries are hand-checked; leave them alone
     if not inc.get("links") or inc["id"] in done:
         return False
     return redo_all or len(inc.get("description", "").strip()) < min_len

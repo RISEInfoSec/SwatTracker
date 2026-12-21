@@ -93,7 +93,7 @@ def main():
 
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     incidents = data["incidents"]
-    untagged = [i for i in incidents if not i["tags"]]
+    untagged = [i for i in incidents if not i["tags"] and not i.get("historical")]
     log(f"{len(incidents) - len(untagged)} incidents already have tags; {len(untagged)} have none.")
 
     added = {}
