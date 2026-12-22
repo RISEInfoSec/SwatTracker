@@ -371,5 +371,131 @@
    "wave": null,
    "groups": []
   }
+ },
+ {
+  "seen": "2026-12-22",
+  "url": "https://www.ctvnews.ca/london/kitchener/article/brantford-police-investigate-suspected-swatting-incident-after-false-emergency-call/",
+  "title": "Brantford police investigate suspected swatting incident after false emergency call",
+  "why": "confidence medium",
+  "model_output": {
+   "confidence": "medium",
+   "date": null,
+   "target": "Unknown",
+   "role": "",
+   "category": "Other / unclear",
+   "subcategory": "Unclear",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "Brantford police are investigating a suspected swatting incident after a false emergency call. The article text is not available, so the target, the claimed threat and the police response are unknown.",
+   "city": "Brantford",
+   "state": "ON",
+   "country": "Canada",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-22",
+  "url": "https://patch.com/alabama/tuscaloosa/court-docs-tuscaloosa-riverwalk-swatting-suspect-had-been-suspended-ua",
+  "title": "Court Docs: Tuscaloosa Riverwalk Swatting Suspect Had Been Suspended From UA - Patch",
+  "why": "confidence medium",
+  "model_output": {
+   "date": "2026-12-11",
+   "target": "Tuscaloosa Riverwalk",
+   "role": "Public riverfront walkway",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "A man called 911 reporting he had been attacked and had his throat cut on the Riverwalk, which drew a significant law enforcement response. Investigators believe the assault was fabricated, and a Black man was detained and later ruled out.",
+   "city": "Tuscaloosa",
+   "state": "AL",
+   "country": "United States",
+   "perp_status": "Arrested / charged",
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-22",
+  "url": "https://www.themarysue.com/alabama-mans-family-came-to-tuscaloosa-for-his-university-of-alabama-graduation-and-police-say-he-called-911-claiming-hed-been-attacked/",
+  "title": "Is a false report considered swatting ? - The Mary Sue",
+  "why": "incident date 2025-12-11 is long before the alert; likely an older incident",
+  "model_output": {
+   "date": "2025-12-11",
+   "target": "Tuscaloosa riverfront",
+   "role": "Public riverfront area",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "A man allegedly called 911 and falsely reported he had been attacked along the Tuscaloosa riverfront. Multiple officers responded to detain and question people and found no evidence of an assault.",
+   "city": "Tuscaloosa",
+   "state": "AL",
+   "country": "United States",
+   "perp_status": "Arrested / charged",
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-22",
+  "url": "https://vineyardgazette.com/news/2026/12/21/island-police-say-hoax-calls-are-on-the-rise-bringing-new-challenges/",
+  "title": "Island Police Say Hoax Calls Are on the Rise, Bringing New Challenges",
+  "why": "confidence medium",
+  "model_output": {
+   "date": null,
+   "target": "Woods Hole area and Steamship Authority ferry",
+   "role": "Ferry terminal and ferry",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Bomb Threat",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Officers responded in November 2026 to threats of an armed man in the Woods Hole area and a bomb on a Steamship ferry. It was the largest hoax in the area, and no real threat was found.",
+   "city": "Woods Hole",
+   "state": "MA",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-22",
+  "url": "https://vineyardgazette.com/news/2026/12/21/island-police-say-hoax-calls-are-on-the-rise-bringing-new-challenges/",
+  "title": "Island Police Say Hoax Calls Are on the Rise, Bringing New Challenges",
+  "why": "confidence medium",
+  "model_output": {
+   "date": null,
+   "target": "Martha's Vineyard Hospital",
+   "role": "Hospital",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Bomb Threat",
+    "Extortion",
+    "Phone"
+   ],
+   "party": "",
+   "description": "In July 2026, several callers told Oak Bluffs police to bring $2,000 to the hospital roof or a bomb would be set off. A state police bomb squad came by helicopter and officers swept the hospital; the threat was a hoax.",
+   "city": "Oak Bluffs",
+   "state": "MA",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
  }
 ]

@@ -475,7 +475,51 @@
   "https://newsbreak.com/towson-md/crime/7117-9604_1797729458_mbghgjki-officers-investigate-possible-swatting-at-residence": {
    "d": "2026-12-21",
    "r": "rejected"
+  },
+  "https://ctvnews.ca/london/kitchener/article/brantford-police-investigate-suspected-swatting-incident-after-false-emergency-call": {
+   "d": "2026-12-22",
+   "r": "pending"
+  },
+  "https://abc3340.com/news/local/georgia-man-bonds-out-after-tuscaloosa-county-swatting-case-tied-to-fake-ua-graduation": {
+   "d": "2026-12-22",
+   "r": "rejected"
+  },
+  "https://patch.com/alabama/tuscaloosa/court-docs-tuscaloosa-riverwalk-swatting-suspect-had-been-suspended-ua": {
+   "d": "2026-12-22",
+   "r": "pending"
+  },
+  "https://chch.com/chch-news/brantford-police-investigate-swatting-incident-after-false-911-call": {
+   "d": "2026-12-22",
+   "r": "added"
+  },
+  "https://themarysue.com/alabama-mans-family-came-to-tuscaloosa-for-his-university-of-alabama-graduation-and-police-say-he-called-911-claiming-hed-been-attacked": {
+   "d": "2026-12-22",
+   "r": "pending"
+  },
+  "https://wandtv.com/2026/12/20/jacksonville-police-investigate-swatting-incident": {
+   "d": "2026-12-22",
+   "r": "merged"
+  },
+  "https://patch.com/connecticut/vernon/swatting-call-hostage-situation-interrupts-birthday-party-venue-vernon": {
+   "d": "2026-12-22",
+   "r": "rejected"
+  },
+  "https://newsbreak.com/news/5082245693883-georgia-man-bonds-out-after-tuscaloosa-county-swatting-case-tied-to-fake-ua-graduation": {
+   "d": "2026-12-22",
+   "r": "rejected"
+  },
+  "https://brantfordexpositor.ca/news/active-weapons-incident-turns-out-to-be-false-brantford-police": {
+   "d": "2026-12-22",
+   "r": "merged"
+  },
+  "https://al.com/crime/2026/12/records-reveal-how-graduation-suspension-lies-fell-apart-after-former-ua-student-allegedly-faked-attack.html": {
+   "d": "2026-12-22",
+   "r": "rejected"
+  },
+  "https://vineyardgazette.com/news/2026/12/21/island-police-say-hoax-calls-are-on-the-rise-bringing-new-challenges": {
+   "d": "2026-12-22",
+   "r": "added"
   }
  },
- "last_run": "2026-12-21T20:14:31+00:00"
+ "last_run": "2026-12-22T17:59:32+00:00"
 }
