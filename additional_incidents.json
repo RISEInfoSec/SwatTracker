@@ -1,0 +1,775 @@
+{
+ "generated": "2026-12-22",
+ "incidents": [
+  {
+   "date": "2006-10-01",
+   "date_text": "10-01-2006",
+   "date_approx": false,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Hostage Threat",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Months after the Alvarado call, a spoofed call to Fort Worth police again said the caller had shot family members and held hostages. It reached the home of the earlier victim's daughter and drew a SWAT response.",
+   "place": "Fort Worth, Texas",
+   "state": "TX",
+   "region": "Texas",
+   "country": "United States",
+   "lat": 32.7555,
+   "lon": -97.3308,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.fbi.gov/dallas/press-releases/2009/dl062909a.htm",
+     "source": "fbi.gov"
+    },
+    {
+     "url": "https://www.justice.gov/archive/usao/txn/PressRel08/rosoff_trowbridge_ward_sen_pr.html",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://www.justice.gov/archive/usao/txn/PressRel09/nalley_swat_sen_pr.html",
+     "source": "justice.gov"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "Members of the phone party-line ring were sentenced in federal court in 2008 and 2009 (names withheld on this site).",
+   "perp_links": [
+    {
+     "url": "https://www.fbi.gov/dallas/press-releases/2009/dl062909a.htm",
+     "source": "fbi.gov"
+    }
+   ],
+   "groups": [],
+   "case": "texas-party-line",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2015-06-01",
+   "date_text": "06-??-2015",
+   "date_approx": true,
+   "target": "DarkSydePhil (Phil Burnell)",
+   "role": "YouTuber",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "A SWAT team gathered outside his home during an Arkham Knight livestream. Family members were also hit by false police reports.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://siliconangle.com/2015/06/29/youtuber-darksydephil-swatted-during-arkham-knight-livestream/",
+     "source": "siliconangle.com"
+    },
+    {
+     "url": "https://siliconangle.com/?p=236065",
+     "source": "siliconangle.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2014-01-01",
+   "date_text": "01-??-2014",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Hostage Threat"
+   ],
+   "party": "",
+   "description": "A false call said hostages were being held at a Burnsville home and brought police. The family later found fraudulent accounts opened in their name after their data was posted online.",
+   "place": "Burnsville, Minnesota",
+   "state": "MN",
+   "region": "Minnesota",
+   "country": "United States",
+   "lat": 44.7677,
+   "lon": -93.2777,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.startribune.com/canadian-teen-sentenced-after-swatting-doxxing-across-north-america/318537651",
+     "source": "startribune.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A Coquitlam, B.C. teen was arrested in December 2014 and sentenced to 16 months in youth custody (name withheld).",
+   "perp_links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/british-columbia/teen-who-swatted-disneyland-sentenced-to-16-months-in-custody-1.3144953",
+     "source": "amp.cbc.ca"
+    }
+   ],
+   "groups": [],
+   "case": "coquitlam-teen-2014",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2014-09-01",
+   "date_text": "09-??-2014",
+   "date_approx": true,
+   "target": "Fort Meade High School",
+   "role": "High school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A caller told the Polk County sheriff he would drive to the school and shoot everyone with an AK-47, using an Arabic-sounding name. The school went into lockdown and the threat was a hoax.",
+   "place": "Fort Meade, Florida",
+   "state": "FL",
+   "region": "Florida",
+   "country": "United States",
+   "lat": 27.7525,
+   "lon": -81.8023,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/british-columbia/swatting-hoax-shooting-threats-in-florida-prompts-arrest-of-coquitlam-teen-1.2867602",
+     "source": "amp.cbc.ca"
+    },
+    {
+     "url": "https://globalnews.ca/news/2101431/teen-charged-with-swatting-incidents-in-florida-in-court-for-sentencing",
+     "source": "globalnews.ca"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A Coquitlam, B.C. teen was arrested in December 2014 and sentenced to 16 months in youth custody (name withheld).",
+   "perp_links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/british-columbia/teen-who-swatted-disneyland-sentenced-to-16-months-in-custody-1.3144953",
+     "source": "amp.cbc.ca"
+    }
+   ],
+   "groups": [],
+   "case": "coquitlam-teen-2014",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2014-10-01",
+   "date_text": "10-??-2014",
+   "date_approx": true,
+   "target": "Fort Meade High School",
+   "role": "High school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Email",
+    "Bomb Threat"
+   ],
+   "party": "",
+   "description": "A month later an email to the school said everyone would be blown up. The school was locked down again and police found the threat was a hoax.",
+   "place": "Fort Meade, Florida",
+   "state": "FL",
+   "region": "Florida",
+   "country": "United States",
+   "lat": 27.7525,
+   "lon": -81.8023,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://bc.ctvnews.ca/coquitlam-teen-charged-with-swatting-florida-high-school-1.2142211",
+     "source": "bc.ctvnews.ca"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A Coquitlam, B.C. teen was arrested in December 2014 and sentenced to 16 months in youth custody (name withheld).",
+   "perp_links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/british-columbia/teen-who-swatted-disneyland-sentenced-to-16-months-in-custody-1.3144953",
+     "source": "amp.cbc.ca"
+    }
+   ],
+   "groups": [],
+   "case": "coquitlam-teen-2014",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2014-01-01",
+   "date_text": "??-??-2014",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A hoax call to the Polk County sheriff said someone had murdered a family at a Winter Haven home, sending officers racing there.",
+   "place": "Winter Haven, Florida",
+   "state": "FL",
+   "region": "Florida",
+   "country": "United States",
+   "lat": 28.0222,
+   "lon": -81.7329,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://globalnews.ca/news/2101431/teen-charged-with-swatting-incidents-in-florida-in-court-for-sentencing",
+     "source": "globalnews.ca"
+    },
+    {
+     "url": "https://amp.cbc.ca/news/canada/british-columbia/swatting-hoax-shooting-threats-in-florida-prompts-arrest-of-coquitlam-teen-1.2867602",
+     "source": "amp.cbc.ca"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A Coquitlam, B.C. teen was arrested in December 2014 and sentenced to 16 months in youth custody (name withheld).",
+   "perp_links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/british-columbia/teen-who-swatted-disneyland-sentenced-to-16-months-in-custody-1.3144953",
+     "source": "amp.cbc.ca"
+    }
+   ],
+   "groups": [],
+   "case": "coquitlam-teen-2014",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2014-01-01",
+   "date_text": "??-??-2014",
+   "date_approx": true,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Police were told a gunman had killed a young woman's parents and was inside their home. She left university after months of harassment and repeated hoax calls.",
+   "place": "Arizona",
+   "state": "AZ",
+   "region": "Arizona",
+   "country": "United States",
+   "lat": 34.2744,
+   "lon": -111.6602,
+   "geo_precision": "state",
+   "links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/british-columbia/swatting-teen-a-glimpse-of-the-dark-side-of-connectivity-1.3145585",
+     "source": "amp.cbc.ca"
+    },
+    {
+     "url": "https://amp.cbc.ca/news/canada/british-columbia/teen-swatter-has-jekyll-and-hyde-persona-victim-says-1.3154023",
+     "source": "amp.cbc.ca"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A Coquitlam, B.C. teen was arrested in December 2014 and sentenced to 16 months in youth custody (name withheld).",
+   "perp_links": [
+    {
+     "url": "https://amp.cbc.ca/news/canada/british-columbia/teen-who-swatted-disneyland-sentenced-to-16-months-in-custody-1.3144953",
+     "source": "amp.cbc.ca"
+    }
+   ],
+   "groups": [],
+   "case": "coquitlam-teen-2014",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2019-08-01",
+   "date_text": "08-??-2019",
+   "date_approx": true,
+   "target": "Ijeoma Oluo",
+   "role": "Author and activist",
+   "category": "Celebrity / public figure",
+   "subcategory": "Celebrity",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A report of gunshots and two deaths at her home reached the King County Sheriff. Her address had been posted on a swatting site and she had warned police, so they called her before going in.",
+   "place": "King County, Washington",
+   "state": "WA",
+   "region": "Washington",
+   "country": "United States",
+   "lat": 47.548,
+   "lon": -121.9836,
+   "geo_precision": "county",
+   "links": [
+    {
+     "url": "https://www.nbcnews.com/news/all/trolls-turned-911-weapon-now-cops-are-fighting-back-n1105991",
+     "source": "nbcnews.com"
+    },
+    {
+     "url": "https://king5.com/article/news/local/local-author-targeted-in-swatting-hoax/281-1fc6d5ca-bf26-4413-84b3-bb85f700ac32",
+     "source": "king5.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": null,
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2018-11-03",
+   "date_text": "11-03-2018",
+   "date_approx": false,
+   "target": "Alfred Street Baptist Church",
+   "role": "Historic Black church",
+   "category": "Religious",
+   "subcategory": "House of worship",
+   "tags": [
+    "Bomb Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "One of at least 134 targets of a racially motivated swatting conspiracy. A false bomb threat was called in to the mostly Black congregation.",
+   "place": "Alexandria, Virginia",
+   "state": "VA",
+   "region": "Virginia",
+   "country": "United States",
+   "lat": 38.8048,
+   "lon": -77.0469,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-edva/pr/former-atomwaffen-division-leader-sentenced-swatting-conspiracy",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://www.alxnow.com/?p=9717",
+     "source": "alxnow.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A former leader of a neo-Nazi group was sentenced to 41 months in 2021, and another member to 33 months (names withheld).",
+   "perp_links": [
+    {
+     "url": "https://www.justice.gov/usao-edva/pr/former-atomwaffen-division-leader-sentenced-swatting-conspiracy",
+     "source": "justice.gov"
+    }
+   ],
+   "groups": [],
+   "case": "atomwaffen-swatting-2018",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2018-11-01",
+   "date_text": "11-??-2018",
+   "date_approx": true,
+   "target": "Dar El-Eman Islamic Center",
+   "role": "Mosque",
+   "category": "Religious",
+   "subcategory": "House of worship",
+   "tags": [
+    "Phone",
+    "Bomb Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "A caller said he had a pipe bomb and would kill everyone in the mosque. It was one of the conspiracy's 134 targets.",
+   "place": "Arlington, Texas",
+   "state": "TX",
+   "region": "Texas",
+   "country": "United States",
+   "lat": 32.7357,
+   "lon": -97.1081,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://news.yahoo.com/neo-nazi-leader-sentenced-swatting-180701983.html",
+     "source": "news.yahoo.com"
+    },
+    {
+     "url": "https://www.justice.gov/usao-edva/pr/former-atomwaffen-division-leader-sentenced-swatting-conspiracy",
+     "source": "justice.gov"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A former leader of a neo-Nazi group was sentenced to 41 months in 2021, and another member to 33 months (names withheld).",
+   "perp_links": [
+    {
+     "url": "https://www.justice.gov/usao-edva/pr/former-atomwaffen-division-leader-sentenced-swatting-conspiracy",
+     "source": "justice.gov"
+    }
+   ],
+   "groups": [],
+   "case": "atomwaffen-swatting-2018",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2018-11-29",
+   "date_text": "11-29-2018",
+   "date_approx": false,
+   "target": "Old Dominion University",
+   "role": "University",
+   "category": "School",
+   "subcategory": "College / university",
+   "tags": [
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "Hoax threats were called in to the university as part of the Atomwaffen-linked campaign against at least 134 locations nationwide.",
+   "place": "Norfolk, Virginia",
+   "state": "VA",
+   "region": "Virginia",
+   "country": "United States",
+   "lat": 36.8508,
+   "lon": -76.2859,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-edva/pr/former-atomwaffen-division-leader-sentenced-swatting-conspiracy",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://www.alxnow.com/?p=9717",
+     "source": "alxnow.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A former leader of a neo-Nazi group was sentenced to 41 months in 2021, and another member to 33 months (names withheld).",
+   "perp_links": [
+    {
+     "url": "https://www.justice.gov/usao-edva/pr/former-atomwaffen-division-leader-sentenced-swatting-conspiracy",
+     "source": "justice.gov"
+    }
+   ],
+   "groups": [],
+   "case": "atomwaffen-swatting-2018",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2018-12-04",
+   "date_text": "12-04-2018",
+   "date_approx": false,
+   "target": "Old Dominion University",
+   "role": "University",
+   "category": "School",
+   "subcategory": "College / university",
+   "tags": [
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "The university was hit again days later by another hoax threat from the same conspiracy. Both calls are listed in the federal sentencing.",
+   "place": "Norfolk, Virginia",
+   "state": "VA",
+   "region": "Virginia",
+   "country": "United States",
+   "lat": 36.8508,
+   "lon": -76.2859,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-edva/pr/former-atomwaffen-division-leader-sentenced-swatting-conspiracy",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://www.alxnow.com/?p=9717",
+     "source": "alxnow.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A former leader of a neo-Nazi group was sentenced to 41 months in 2021, and another member to 33 months (names withheld).",
+   "perp_links": [
+    {
+     "url": "https://www.justice.gov/usao-edva/pr/former-atomwaffen-division-leader-sentenced-swatting-conspiracy",
+     "source": "justice.gov"
+    }
+   ],
+   "groups": [],
+   "case": "atomwaffen-swatting-2018",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2019-01-27",
+   "date_text": "01-27-2019",
+   "date_approx": false,
+   "target": "Kirstjen Nielsen",
+   "role": "Then US Homeland Security Secretary",
+   "category": "Political / government",
+   "subcategory": "Official or political figure",
+   "tags": [
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "Her Northern Virginia home was targeted by a swatting call, one of the conspiracy's named targets.",
+   "place": "Virginia",
+   "state": "VA",
+   "region": "Virginia",
+   "country": "United States",
+   "lat": 37.5215,
+   "lon": -78.8537,
+   "geo_precision": "state",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-edva/pr/former-atomwaffen-division-leader-sentenced-swatting-conspiracy",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://www.aol.com/former-neo-nazi-group-leader-124921892.html",
+     "source": "aol.com"
+    }
+   ],
+   "perp_status": "Arrested / charged",
+   "perp_note": "A former leader of a neo-Nazi group was sentenced to 41 months in 2021, and another member to 33 months (names withheld).",
+   "perp_links": [
+    {
+     "url": "https://www.justice.gov/usao-edva/pr/former-atomwaffen-division-leader-sentenced-swatting-conspiracy",
+     "source": "justice.gov"
+    }
+   ],
+   "groups": [],
+   "case": "atomwaffen-swatting-2018",
+   "wave": null,
+   "case_link": "confirmed",
+   "historical": true
+  },
+  {
+   "date": "2021-09-01",
+   "date_text": "09-??-2021",
+   "date_approx": true,
+   "target": "Jupiter Velvet",
+   "role": "Twitch streamer",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "Swatted in early September 2021. Police told her and her attorney they could do nothing about the swatter. She later left full-time streaming.",
+   "place": "Miami, Florida",
+   "state": "FL",
+   "region": "Florida",
+   "country": "United States",
+   "lat": 25.7617,
+   "lon": -80.1918,
+   "geo_precision": "city",
+   "links": [
+    {
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/drag-queens-are-swatted-streaming-twitch-want-stop-rcna5631",
+     "source": "nbcnews.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": "Drag streamer swatting wave (fall 2021)",
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2021-10-18",
+   "date_text": "10-18-2021",
+   "date_approx": false,
+   "target": "Twilight",
+   "role": "Drag streamer",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "Eight police cars arrived during a livestream and officers ordered the streamer out, still in drag, and searched the house. Officers seemed unfamiliar with doxxing.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://www.dazeddigital.com/science-tech/article/54876/1/drag-queens-on-twitch-are-refusing-to-be-silenced-by-hateful-swattings",
+     "source": "dazeddigital.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": "Drag streamer swatting wave (fall 2021)",
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2021-10-01",
+   "date_text": "10-??-2021",
+   "date_approx": true,
+   "target": "Evidious",
+   "role": "Drag streamer",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "After an address was posted in chat, a SWAT team with rifles, a van and a fire truck came. Officers left once dispatch confirmed the call. Two more fake calls came during the stream.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://www.dazeddigital.com/science-tech/article/54876/1/drag-queens-on-twitch-are-refusing-to-be-silenced-by-hateful-swattings",
+     "source": "dazeddigital.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": "Drag streamer swatting wave (fall 2021)",
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2021-10-01",
+   "date_text": "10-??-2021",
+   "date_approx": true,
+   "target": "Mia E Z'Lay",
+   "role": "Drag streamer",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [
+    "Phone",
+    "Hostage Threat"
+   ],
+   "party": "",
+   "description": "A caller reported hostages at her home the day after doxxing. At least 13 armed officers came and her roommate was handcuffed. She had warned local police beforehand.",
+   "place": "Connecticut",
+   "state": "CT",
+   "region": "Connecticut",
+   "country": "United States",
+   "lat": 41.6032,
+   "lon": -73.0877,
+   "geo_precision": "state",
+   "links": [
+    {
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/drag-queens-are-swatted-streaming-twitch-want-stop-rcna5631",
+     "source": "nbcnews.com"
+    },
+    {
+     "url": "https://www.dazeddigital.com/science-tech/article/54876/1/drag-queens-on-twitch-are-refusing-to-be-silenced-by-hateful-swattings",
+     "source": "dazeddigital.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": "Drag streamer swatting wave (fall 2021)",
+   "case_link": null,
+   "historical": true
+  },
+  {
+   "date": "2021-01-01",
+   "date_text": "??-??-2021",
+   "date_approx": true,
+   "target": "Kevin Gayming",
+   "role": "Drag streamer",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [
+    "Phone",
+    "Hostage Threat"
+   ],
+   "party": "",
+   "description": "Police said a hostage call came from the address. Five officers arrived with guns drawn, ordered everyone out and searched the house. The case was unsolved.",
+   "place": "",
+   "state": "",
+   "region": "",
+   "country": "United States",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "links": [
+    {
+     "url": "https://www.dazeddigital.com/science-tech/article/54876/1/drag-queens-on-twitch-are-refusing-to-be-silenced-by-hateful-swattings",
+     "source": "dazeddigital.com"
+    }
+   ],
+   "perp_status": null,
+   "perp_note": "",
+   "perp_links": [],
+   "groups": [],
+   "case": null,
+   "wave": "Drag streamer swatting wave (fall 2021)",
+   "case_link": null,
+   "historical": true
+  }
+ ],
+ "cases": {
+  "atomwaffen-swatting-2018": {
+   "name": "Atomwaffen-linked swatting conspiracy (2018-2019)",
+   "status": "A former Texas leader of the group was sentenced to 41 months in May 2021 and a former university student to 33 months.",
+   "summary": "A group of extremists made swatting and bomb-threat calls to at least 134 locations across the US between October 2018 and February 2019, including journalists, a university, a Black church, a mosque and a then Cabinet member.",
+   "links": [
+    {
+     "url": "https://www.justice.gov/usao-edva/pr/former-atomwaffen-division-leader-sentenced-swatting-conspiracy",
+     "source": "justice.gov"
+    },
+    {
+     "url": "https://www.axios.com/2021/05/05/neo-nazi-leader-atomwaffen-sentenced-swatting",
+     "source": "axios.com"
+    }
+   ]
+  }
+ },
+ "waves": [
+  "Drag streamer swatting wave (fall 2021)"
+ ]
+}

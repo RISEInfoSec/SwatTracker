@@ -1,0 +1,67 @@
+[
+ {
+  "match": {
+   "date_text": "11-??-2021",
+   "target": "Elix"
+  },
+  "set": {
+   "date": "2021-11-09",
+   "date_text": "11-09-2021",
+   "date_approx": false,
+   "place": "Las Vegas, Nevada",
+   "state": "NV",
+   "region": "Nevada",
+   "country": "United States",
+   "lat": 36.1699,
+   "lon": -115.1398,
+   "geo_precision": "city",
+   "description": "A caller claimed she had killed her brother. Officers arrived with guns drawn and held her about 30 minutes, live on Twitch, while trolls in chat posted her address.",
+   "tags": [
+    "Phone"
+   ],
+   "wave": "Drag streamer swatting wave (fall 2021)"
+  },
+  "add_links": [
+   "https://www.nbcnews.com/pop-culture/pop-culture-news/drag-queens-are-swatted-streaming-twitch-want-stop-rcna5631",
+   "https://www.dazeddigital.com/science-tech/article/54876/1/drag-queens-on-twitch-are-refusing-to-be-silenced-by-hateful-swattings"
+  ]
+ },
+ {
+  "match": {
+   "date_text": "04-27-2013",
+   "target": "Wolf Blitzer"
+  },
+  "set": {
+   "place": "Bethesda, Maryland",
+   "state": "MD",
+   "region": "Maryland",
+   "country": "United States",
+   "lat": 38.9807,
+   "lon": -77.1003,
+   "geo_precision": "city",
+   "description": "A false report said someone had been shot at his Bethesda home. Officers set a perimeter until a dispatch supervisor called CNN, which confirmed it was fake. He was out of town.",
+   "tags": [
+    "Shooting Threat"
+   ]
+  }
+ },
+ {
+  "match": {
+   "date_text": "07-??-2022",
+   "target": "Emmet G. Sullivan"
+  },
+  "set": {
+   "date": "2022-07-21",
+   "date_text": "07-21-2022",
+   "date_approx": false,
+   "tags": [
+    "Phone"
+   ],
+   "description": "Police went to the judge's home shortly before midnight, the night before a Jan. 6 plea hearing he was to hear. A caller posing as him had reported violence there. It was a hoax."
+  },
+  "replace_links": [
+   "https://www.businessinsider.com/threats-federal-judges-swatting-suspicious-packages-powder-marshals-court-security-2022-10",
+   "https://ca.news.yahoo.com/jan-6-judge-targeted-swat-120000102.html"
+  ]
+ }
+]

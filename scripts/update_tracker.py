@@ -42,6 +42,7 @@ ALERT_SENDER = os.environ.get("ALERT_SENDER", "googlealerts-noreply@google.com")
 MODEL = os.environ.get("MODEL", "claude-sonnet-5-5")
 LOOKBACK_DAYS = int(os.environ.get("LOOKBACK_DAYS", "10") or 10)
 MAX_ARTICLES = int(os.environ.get("MAX_ARTICLES", "40"))      # articles classified per run
+MAX_PER_ARTICLE = int(os.environ.get("MAX_PER_ARTICLE", "25"))  # separate incidents taken from one article
 MAX_ADDED = int(os.environ.get("MAX_ADDED", "40"))            # new incidents published per run
 MIN_CONFIDENCE = os.environ.get("MIN_CONFIDENCE", "high")     # "high" or "medium"
 MAX_STALE_DAYS = int(os.environ.get("MAX_STALE_DAYS", "45"))  # incident date vs. email date
@@ -190,7 +191,7 @@ def fetch_article(url):
         for t in soup(["script", "style", "nav", "footer", "aside", "form", "header"]):
             t.decompose()
         text = "\n".join(p.get_text(" ", strip=True) for p in soup.find_all("p"))
-        return re.sub(r"\n{2,}", "\n", text)[:6000], pub
+        return re.sub(r"\n{2,}", "\n", text)[:15000], pub
     except Exception as e:
         log(f"  (could not download article: {type(e).__name__})")
         return "", None
@@ -212,8 +213,13 @@ false report or a false threat). Set it to false for: opinion or explainers, leg
 drills, statistics, lawsuits, sentencing or court news about OLDER incidents, general threat warnings
 with no specific incident, or anything you are unsure is a hoax.
 
-JSON fields:
+JSON fields at the top level:
 - is_incident (bool), confidence ("high"|"medium"|"low"), reason (one short sentence)
+- incidents: a list with ONE object for EACH separate swatting incident the article reports (usually just
+  one; as many as the article reports, up to {MAX_PER_ARTICLE}). Hoax calls to different places or different targets are separate incidents even when they
+  appear in the same article, so give each its own object with its own city, state, target and description.
+  Do not list the same incident twice, and do not list older incidents the article only mentions in passing.
+  Each object may include its own "confidence". Fields of each object:
 - date: the date the incident happened, "YYYY-MM-DD". Resolve words like "Tuesday" or "this morning"
   against the reported date given to you. Use null if the article does not make the date clear.
 - target: the name of the school, business, public figure, streamer, etc. For a private person's home
@@ -249,7 +255,7 @@ def classify(client, item, text, published):
     for attempt in range(3):
         try:
             resp = client.messages.create(
-                model=MODEL, max_tokens=1200, system=SYSTEM_PROMPT,
+                model=MODEL, max_tokens=8000, system=SYSTEM_PROMPT,
                 messages=[{"role": "user", "content": user}])
             raw = "".join(b.text for b in resp.content if getattr(b, "type", "") == "text").strip()
             raw = re.sub(r"^```(?:json)?|```$", "", raw, flags=re.M).strip()
@@ -485,18 +491,25 @@ def main():
         outcome = "rejected"
         if m.get("is_incident"):
             conf = m.get("confidence", "low")
-            inc, why = build_incident(m, it, schema, today)
-            if inc is None or CONF_RANK.get(conf, 0) < CONF_RANK[MIN_CONFIDENCE]:
-                outcome = "pending"
-                pending.append({"seen": today.isoformat(), "url": it["url"], "title": it["title"],
-                                "why": why or f"confidence {conf}", "model_output": m})
-            else:
+            # One article can report several separate swattings (different places or targets).
+            subs = m["incidents"] if isinstance(m.get("incidents"), list) and m["incidents"] else [m]
+            outcomes, capped = [], False
+            for sub in subs[:MAX_PER_ARTICLE]:
+                if not isinstance(sub, dict):
+                    continue
+                sconf = sub.get("confidence", conf)
+                inc, why = build_incident(sub, it, schema, today)
+                if inc is None or CONF_RANK.get(sconf, 0) < CONF_RANK[MIN_CONFIDENCE]:
+                    outcomes.append("pending")
+                    pending.append({"seen": today.isoformat(), "url": it["url"], "title": it["title"],
+                                    "why": why or f"confidence {sconf}", "model_output": sub})
+                    continue
                 match = find_match(inc, incidents)
                 if match:
-                    outcome = "merged" if merge_into(match, inc) else "rejected"
+                    outcomes.append("merged" if merge_into(match, inc) else "rejected")
                 elif stats["added"] >= MAX_ADDED:
-                    stats["error"] += 1
-                    continue  # over the daily cap: retry tomorrow
+                    capped = True
+                    break
                 else:
                     region = inc["region"]
                     lat, lon, prec = geocode(inc.pop("_city"), region, inc["country"], cache) \
@@ -505,9 +518,20 @@ def main():
                     inc.update(id=next_id, lat=lat, lon=lon, geo_precision=prec)
                     next_id += 1
                     incidents.append(inc)
-                    outcome = "added"
+                    outcomes.append("added")
+                    stats["added"] += 1
                     summary.append(f"{inc['date']} {inc['target']} ({inc['place']})")
-        stats[outcome] += 1
+            if capped:
+                stats["error"] += 1
+                continue  # over the daily cap: retry tomorrow (anything already added will be recognised)
+            for o_ in outcomes:
+                if o_ != "added":
+                    stats[o_] += 1
+            outcome = next((o_ for o_ in ("added", "merged", "pending") if o_ in outcomes), "rejected")
+            if not outcomes:
+                stats["rejected"] += 1
+        else:
+            stats["rejected"] += 1
         state["processed"][key] = {"d": today.isoformat(), "r": outcome}
         log(f"  -> {outcome}: {m.get('reason', '')[:100]}")
 

@@ -148,3 +148,11 @@ The Google Sheet sync will add these rows to the sheet on its next run, like any
 ## World map view
 
 The map has a "North America / World" switch. World view plots every incident that has coordinates. Outside the US and Canada the dots sit at the middle of the country. Country outlines load from the world-atlas file on cdn.jsdelivr.net; if that fails the map still shows the dots on a plain grid.
+
+## Filling in missing locations
+
+Incidents shown as "no location recorded" can be fixed by hand. In Actions, run "Location fixes" with "refresh the list" to put them in location_fixes.csv. Edit that file on GitHub (fill in city, state_or_province and/or country), then run "Location fixes" with "apply my fixes" (dry run first). Do not overwrite location_fixes.csv when uploading a zip, or your entries will be lost.
+
+## Research notes: additions and corrections
+
+additional_incidents.json holds extra incidents found from your notes (Texas party-line, Coquitlam teen, Atomwaffen-linked swatting, Stream Queens and others). corrections.json fixes dates, places and links on existing rows. Both go in through Actions, "Merge historical incidents", choosing "my research notes" (dry run first).
