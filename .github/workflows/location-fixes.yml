@@ -1,0 +1,69 @@
+name: Location fixes
+
+# Manual only. Lets you fill in places for incidents that show "no location recorded".
+#   1. Run with "refresh the list" to put every unlocated incident into location_fixes.csv.
+#   2. Edit location_fixes.csv on GitHub: fill in city, state_or_province and/or country.
+#   3. Run with "apply my fixes" (dry run first) to put them on the map.
+# No API credits are used. Safe to run again.
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "What to do"
+        type: choice
+        options:
+          - apply my fixes
+          - refresh the list
+        default: apply my fixes
+      dry_run:
+        description: "Dry run (show what would change, write nothing)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tracker-update
+  cancel-in-progress: false
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - name: Run
+        env:
+          ACTION: ${{ inputs.action }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: |
+          FLAG=""
+          if [ "$DRY_RUN" = "1" ]; then FLAG="--dry-run"; fi
+          if [ "$ACTION" = "refresh the list" ]; then
+            python scripts/apply_location_fixes.py --refresh $FLAG
+          else
+            python scripts/apply_location_fixes.py $FLAG
+          fi
+
+      - name: Commit
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name  "swatting-tracker-bot"
+          git config user.email "swatting-tracker-bot@users.noreply.github.com"
+          git add data.json location_fixes.csv
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit -m "Location fixes"
+            git pull --rebase
+            git push
+          fi

@@ -12,10 +12,11 @@ on:
         description: "What to merge"
         type: choice
         options:
-          - both
+          - all of these
           - historical (2002 to Dec 2023)
           - non-US (2024 to 2026)
-        default: both
+          - my research notes (additions and corrections)
+        default: all of these
       dry_run:
         description: "Dry run (show what would change, write nothing)"
         type: boolean
@@ -47,14 +48,21 @@ jobs:
           FLAG=""
           if [ "$DRY_RUN" = "1" ]; then FLAG="--dry-run"; fi
           case "$WHAT" in
-            both|historical*)
+            all*|historical*)
               echo "=== Historical incidents ==="
               python scripts/merge_historical.py $FLAG ;;
           esac
           case "$WHAT" in
-            both|non-US*)
+            all*|non-US*)
               echo "=== Non-US incidents ==="
               python scripts/merge_historical.py --file nonus_incidents.json --tracked $FLAG ;;
+          esac
+          case "$WHAT" in
+            all*|my\ research*)
+              echo "=== Additions from research notes ==="
+              python scripts/merge_historical.py --file additional_incidents.json $FLAG
+              echo "=== Corrections ==="
+              python scripts/apply_corrections.py $FLAG ;;
           esac
 
       - name: Commit
