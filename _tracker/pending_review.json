@@ -497,5 +497,122 @@
    "groups": [],
    "confidence": "medium"
   }
+ },
+ {
+  "seen": "2026-12-23",
+  "url": "https://www.weau.com/video/2026/12/22/calls-school-resource-officer-after-swatting-incident-fall-creek-school-district-2/",
+  "title": "Calls for School Resource Officer after swatting incident at Fall Creek School District - WEAU",
+  "why": "confidence medium",
+  "model_output": {
+   "date": null,
+   "target": "Fall Creek School District",
+   "role": "School district",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [],
+   "party": "",
+   "description": "A swatting incident was reported at the Fall Creek School District, prompting calls for a school resource officer. The article text gave no further details on the hoax or the police response.",
+   "city": "Fall Creek",
+   "state": "WI",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-23",
+  "url": "https://www.weau.com/2026/12/22/calls-school-resource-officer-after-swatting-incident-fall-creek-school-district/",
+  "title": "Calls for School Resource Officer after swatting incident at Fall Creek School District - WEAU",
+  "why": "confidence medium",
+  "model_output": {
+   "date": "2026-12-17",
+   "target": "Fall Creek School District",
+   "role": "School district",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [],
+   "party": "",
+   "description": "A threat closed schools in the Fall Creek School District on Dec. 17 and was described as swatting. Police said their investigation is ongoing and no suspects have been identified.",
+   "city": "Fall Creek",
+   "state": "WI",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-23",
+  "url": "https://www.weau.com/video/2026/12/22/calls-school-resource-officer-after-swatting-incident-fall-creek-school-district/",
+  "title": "Calls for School Resource Officer after swatting incident at Fall Creek School District - WEAU",
+  "why": "confidence medium",
+  "model_output": {
+   "confidence": "medium",
+   "date": null,
+   "target": "Fall Creek School District",
+   "role": "School district",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [],
+   "party": "",
+   "description": "A swatting incident was reported at the Fall Creek School District, prompting calls for a school resource officer. The article text was unavailable, so the method and police response are not known.",
+   "city": "Fall Creek",
+   "state": "WI",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-23",
+  "url": "https://wlds.com/swatting-no-laughing-matter/",
+  "title": "Swatting No Laughing Matter - WLDS",
+  "why": "confidence medium",
+  "model_output": {
+   "confidence": "medium",
+   "date": null,
+   "target": "Unknown",
+   "role": "",
+   "category": "Other / unclear",
+   "subcategory": "Unclear",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "A swatting call over the weekend tied up area officers for several hours in Jacksonville. The police chief said serious charges could follow. The target and threat details were not available.",
+   "city": "Jacksonville",
+   "state": "IL",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-23",
+  "url": "https://www.newsbreak.com/weau-1982286/5084155018782-calls-for-school-resource-officer-after-swatting-incident-at-fall-creek-school-district",
+  "title": "Calls for School Resource Officer after swatting incident at Fall Creek School District",
+  "why": "confidence medium",
+  "model_output": {
+   "date": null,
+   "target": "Fall Creek School District",
+   "role": "School district",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [],
+   "party": "",
+   "description": "A swatting incident was reported at the Fall Creek School District, and the community afterward called for a school resource officer. No further details were available.",
+   "city": "Fall Creek",
+   "state": "WI",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
  }
 ]
