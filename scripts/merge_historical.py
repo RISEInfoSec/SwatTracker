@@ -58,6 +58,7 @@ def main():
     added = []
     for h in sorted(fresh, key=lambda o: (o["date"], o["target"])):
         row = dict(h)
+        row["date"] = str(row["date"])[:10]  # a range like "2026-01-05 to 2026-01-11" keeps its start date
         row["id"] = next_id
         if not TRACKED:
             row["historical"] = True

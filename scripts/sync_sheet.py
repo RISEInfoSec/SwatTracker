@@ -72,7 +72,7 @@ def parse_sort_date(text):
 
 
 def iso_key(iso):
-    y, m, d = (int(x) for x in iso.split("-"))
+    y, m, d = (int(x) for x in str(iso)[:10].split("-"))  # tolerate "2026-01-05 to 2026-01-11"
     return (y, m, d)
 
 
