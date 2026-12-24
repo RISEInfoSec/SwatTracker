@@ -63,5 +63,14 @@
    "https://www.businessinsider.com/threats-federal-judges-swatting-suspicious-packages-powder-marshals-court-security-2022-10",
    "https://ca.news.yahoo.com/jan-6-judge-targeted-swat-120000102.html"
   ]
+ },
+ {
+  "match": {
+   "date_text": "01-05-2026 to 01-11-2026",
+   "target": "KT HQ, rail stations and TV networks (South Korea)"
+  },
+  "set": {
+   "date": "2026-01-05"
+  }
  }
 ]
