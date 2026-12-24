@@ -614,5 +614,155 @@
    "groups": [],
    "confidence": "medium"
   }
+ },
+ {
+  "seen": "2026-12-24",
+  "url": "https://www.oswegocountynewsnow.com/news/oswego-county-schools-advised-to-lockdown-over-possible-swatting-incident/article_e2446d1e-ea38-41a1-862c-096278142cc0.html",
+  "title": "Oswego County schools advised to lockdown over possible swatting incident",
+  "why": "confidence medium",
+  "model_output": {
+   "date": "2026-12-23",
+   "target": "Central Square Middle School",
+   "role": "Middle school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "A false threat directed at Central Square Middle School drew a police response. All nine public school districts in Oswego County went into lockdown on the last day before Christmas break.",
+   "city": "Central Square",
+   "state": "NY",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-24",
+  "url": "https://www.localsyr.com/news/local-news/central-square-middle-high-threat/",
+  "title": "School threat closes down Central Square middle and high school - WSYR",
+  "why": "confidence medium",
+  "model_output": {
+   "date": null,
+   "target": "Central Square Central School District (middle and high school)",
+   "role": "School district",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "The district said all of its buildings received a swatting call, described as a false threat report meant to disrupt the school. The middle and high school closed and police were on site.",
+   "city": "Central Square",
+   "state": "NY",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-24",
+  "url": "https://www.nacionale.com/en/articles/is-swatting-a-crime-in-texas-cedar-park-heb-hoax-what-caller-could-face",
+  "title": "Is swatting a crime in Texas? What the law says after the Cedar Park H-E-B hoax threat",
+  "why": "confidence low",
+  "model_output": {
+   "confidence": "low",
+   "date": null,
+   "target": "H-E-B grocery store",
+   "role": "Grocery store",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [],
+   "party": "",
+   "description": "A hoax threat was reported at an H-E-B store in Cedar Park, Texas. The article text was unavailable, so the method, the claim made and the police response are not known.",
+   "city": "Cedar Park",
+   "state": "TX",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-24",
+  "url": "https://www.anacortesnow.com/news/police-beat/5895-police-blotter-december-11-17-2026",
+  "title": "Police Blotter, December 11 - 17, 2026 - Anacortes Now",
+  "why": "confidence medium",
+  "model_output": {
+   "date": null,
+   "target": "Private residence",
+   "role": "Streamer's home",
+   "category": "Streamer / online creator",
+   "subcategory": "Streamer",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A caller reported that a friend had shot his mother at a residence. Multiple agencies responded and detained a man who said he was streaming a video game; no shots were found and both residences were cleared.",
+   "city": "Anacortes",
+   "state": "WA",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-24",
+  "url": "https://www.syracuse.com/news/2026/12/multiple-schools-placed-on-lockdown-in-oswego-county-after-swatting-calls.html",
+  "title": "Multiple schools placed on lockdown in Oswego County after ' swatting ' calls - Syracuse.com",
+  "why": "confidence medium",
+  "model_output": {
+   "confidence": "medium",
+   "date": null,
+   "target": "Central Square Central School District",
+   "role": "School district",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Mass Swat",
+    "Phone"
+   ],
+   "party": "",
+   "description": "Every building in the Central Square school district received a swatting call, and schools in Oswego County were placed on lockdown. Further details were not available.",
+   "city": "Central Square",
+   "state": "NY",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": []
+  }
+ },
+ {
+  "seen": "2026-12-24",
+  "url": "https://www.yahoo.com/news/articles/swatting-call-closes-down-central-190651095.html",
+  "title": "Multiple Oswego County schools in lockdown after ' swatting call' to Central Square Middle ... - Yahoo",
+  "why": "confidence medium",
+  "model_output": {
+   "date": "2026-12-23",
+   "target": "Other Oswego County schools",
+   "role": "Multiple county schools",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone",
+    "Shooting Threat",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "Other swatting calls with false shooting threats were made to schools across Oswego County. State police ordered districts into lockdown until the sheriff lifted it around 3 p.m.",
+   "city": "Fulton",
+   "state": "NY",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
  }
 ]
