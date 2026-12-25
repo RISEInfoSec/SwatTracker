@@ -764,5 +764,82 @@
    "groups": [],
    "confidence": "medium"
   }
+ },
+ {
+  "seen": "2026-12-25",
+  "url": "https://www.informnny.com/news/local-news/school-threat-closes-down-central-square-middle-and-high-school/?nxsparam=4",
+  "title": "Multiple Oswego County schools in lockdown after ' swatting call' to Central Square Middle ...",
+  "why": "confidence medium",
+  "model_output": {
+   "date": null,
+   "target": "Central Square Middle School",
+   "role": "Middle school",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A swatting call to Central Square Middle School sent several Oswego County schools into lockdown. Authorities said there was no active shooter threat.",
+   "city": "Central Square",
+   "state": "NY",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-25",
+  "url": "https://www.localsyr.com/video/oswego-co-schools-reopen-after-lockdowns-due-to-false-threats/12491040/",
+  "title": "Oswego Co. schools reopen after lockdowns due to false threats - WSYR",
+  "why": "location missing",
+  "model_output": {
+   "date": "2026-12-23",
+   "target": "Multiple Oswego County schools",
+   "role": "Schools",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "Multiple Oswego County schools went into lockdown after a swatting call, a false threat made by phone, and reopened afterward.",
+   "city": "",
+   "state": "NY",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-25",
+  "url": "https://www.aol.com/articles/swatting-call-closes-down-central-190651000.html",
+  "title": "Oswego County schools reopen after false threats sent them into lockdown - AOL.com",
+  "why": "location missing",
+  "model_output": {
+   "date": "2026-12-23",
+   "target": "Other Oswego County schools",
+   "role": "School districts",
+   "category": "School",
+   "subcategory": "K-12 school",
+   "tags": [
+    "Phone",
+    "Mass Swat"
+   ],
+   "party": "",
+   "description": "Other county schools received swatting calls the same day. State Police ordered districts into lockdowns, and some, including Mexico and Hannibal, went on lockout until about 3 p.m.",
+   "city": "",
+   "state": "NY",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": []
+  }
  }
 ]

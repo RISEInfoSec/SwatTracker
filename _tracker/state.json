@@ -611,7 +611,27 @@
   "https://yahoo.com/news/articles/swatting-call-closes-down-central-190651095.html": {
    "d": "2026-12-24",
    "r": "added"
+  },
+  "https://oswegocountynewsnow.com/news/oswego-county-schools-end-lockdown-after-swatting-incident/article_e2446d1e-ea38-41a1-862c-096278142cc0.html": {
+   "d": "2026-12-25",
+   "r": "merged"
+  },
+  "https://informnny.com/news/local-news/school-threat-closes-down-central-square-middle-and-high-school?nxsparam=4": {
+   "d": "2026-12-25",
+   "r": "pending"
+  },
+  "https://localsyr.com/video/oswego-co-schools-reopen-after-lockdowns-due-to-false-threats/12491040": {
+   "d": "2026-12-25",
+   "r": "pending"
+  },
+  "https://aol.com/articles/swatting-call-closes-down-central-190651000.html": {
+   "d": "2026-12-25",
+   "r": "merged"
+  },
+  "https://portlandtribune.com/2026/12/24/what-are-oregons-new-laws-starting-in-2027": {
+   "d": "2026-12-25",
+   "r": "rejected"
   }
  },
- "last_run": "2026-12-24T19:50:58+00:00"
+ "last_run": "2026-12-25T17:44:05+00:00"
 }
