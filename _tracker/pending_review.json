@@ -841,5 +841,151 @@
    "wave": null,
    "groups": []
   }
+ },
+ {
+  "seen": "2026-12-28",
+  "url": "https://businessupturn.com/usa/news/politics/elissa-slotkin-says-trumps-rhetoric-puts-americans-at-risk-as-threats-and-legal-costs-mount/",
+  "title": "Elissa Slotkin says Trump's rhetoric puts Americans at risk as threats and legal costs mount",
+  "why": "location missing",
+  "model_output": {
+   "date": null,
+   "target": "Private residence",
+   "role": "Parents of US MI Senator",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [],
+   "party": "",
+   "description": "Sen. Slotkin said her parents were swatted, with a false emergency report made to trigger a police response at their home. The article gives no date, location or outcome.",
+   "city": "",
+   "state": "",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-28",
+  "url": "https://www.cbs58.com/news/F7nylfFwt23aT0UQ",
+  "title": "Authorities investigate possible swatting calls targeting hotels in Kenosha County, Milwaukee",
+  "why": "confidence medium",
+  "model_output": {
+   "date": "2026-12-27",
+   "target": "Hilton Garden Inn",
+   "role": "Hotel",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Fire crews were dispatched to the hotel near the airport for a reported active shooter threat and were released on arrival. Authorities had not confirmed whether it was swatting or linked to the Kenosha County call.",
+   "city": "Milwaukee",
+   "state": "WI",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-28",
+  "url": "https://wtmj.com/news/2026/12/27/hotel-swatting-calls-under-investigation-in-milwaukee-and-kenosha/",
+  "title": "Hotel swatting calls under investigation in Milwaukee and Kenosha - WTMJ",
+  "why": "confidence medium",
+  "model_output": {
+   "date": "2026-12-27",
+   "target": "Hilton Garden Inn",
+   "role": "Hotel near Mitchell International Airport",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A false report of an active shooter at the hotel drew a Milwaukee Fire Department response. Crews were not deployed and were released by law enforcement; fire officials called it a false alarm.",
+   "city": "Milwaukee",
+   "state": "WI",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-28",
+  "url": "https://www.wfrv.com/news/local-news/police-confirm-swatting-call-at-festival-foods-in-central-wisconsin/",
+  "title": "Police confirm swatting call at Festival Foods in central Wisconsin - WFRV",
+  "why": "location missing",
+  "model_output": {
+   "date": null,
+   "target": "Festival Foods",
+   "role": "Grocery store",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Police confirmed a report of an active shooter at a Festival Foods store in central Wisconsin was a swatting call. It was described as one of several swatting incidents.",
+   "city": "",
+   "state": "WI",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-28",
+  "url": "https://www.sfgate.com/news/bayarea/article/mendocino-co-report-of-family-shooting-was-22599408.php",
+  "title": "Mendocino Co.: Report Of Family Shooting Was False ' Swatting ' Call, Police Say - SFGATE",
+  "why": "location missing",
+  "model_output": {
+   "date": null,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A call reported a family shooting in Mendocino County. An investigation found no shooting occurred and police said the call was a false swatting report.",
+   "city": "",
+   "state": "CA",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-28",
+  "url": "https://www.ukiahdailyjournal.com/2026/12/28/deputies-respond-to-suspected-swatting-incident-in-mendocino-sunday/",
+  "title": "Deputies respond to suspected “ swatting ” incident in Mendocino Sunday - The Ukiah Daily Journal",
+  "why": "confidence medium",
+  "model_output": {
+   "date": "2026-12-27",
+   "target": "Unknown location",
+   "role": "",
+   "category": "Other / unclear",
+   "subcategory": "Unclear",
+   "tags": [],
+   "party": "",
+   "description": "Deputies responded to a report in Mendocino on Sunday that the sheriff's office suspects was a malicious fabrication known as swatting. Further details were not available.",
+   "city": "Mendocino",
+   "state": "CA",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": []
+  }
  }
 ]
