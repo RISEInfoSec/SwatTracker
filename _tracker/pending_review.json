@@ -987,5 +987,30 @@
    "wave": null,
    "groups": []
   }
+ },
+ {
+  "seen": "2026-12-29",
+  "url": "https://www.channel3000.com/video/festival-foods-active-shooter-report-deemed-false/video_ea318710-0f1a-59ed-8f09-d97e360998f5.html",
+  "title": "Festival Foods active shooter report deemed false | Video | channel3000.com",
+  "why": "location missing",
+  "model_output": {
+   "confidence": "medium",
+   "date": null,
+   "target": "Festival Foods",
+   "role": "Grocery store",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "An active shooter report at a Festival Foods grocery store was later deemed false, according to the headline. No other details were available.",
+   "city": "",
+   "state": "WI",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": []
+  }
  }
 ]
