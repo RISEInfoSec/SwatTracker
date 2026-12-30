@@ -711,7 +711,47 @@
   "https://channel3000.com/video/festival-foods-active-shooter-report-deemed-false/video_ea318710-0f1a-59ed-8f09-d97e360998f5.html": {
    "d": "2026-12-29",
    "r": "pending"
+  },
+  "https://wdtn.com/news/local-news/dayton-woman-shaken-after-swatting-call-leads-to-raid": {
+   "d": "2026-12-30",
+   "r": "pending"
+  },
+  "https://nbc16.com/news/local/vote-do-you-think-increased-penalties-will-prevent-future-swatting-incidents": {
+   "d": "2026-12-30",
+   "r": "rejected"
+  },
+  "https://patch.com/illinois/romeoville/fake-shooting-report-sleeping-residents-swatted-romeoville-police-say": {
+   "d": "2026-12-30",
+   "r": "added"
+  },
+  "https://yahoo.com/news/articles/dayton-woman-shaken-swatting-call-015240317.html": {
+   "d": "2026-12-30",
+   "r": "pending"
+  },
+  "https://newstalk870.am/ixp/133/p/swatting-calls-reported-kennewick-richland": {
+   "d": "2026-12-30",
+   "r": "pending"
+  },
+  "https://wdtn.com/video/police-investigate-swatting-call/12499270": {
+   "d": "2026-12-30",
+   "r": "rejected"
+  },
+  "https://youtube.com/watch?v=VRvbV-4toG0": {
+   "d": "2026-12-30",
+   "r": "rejected"
+  },
+  "https://wisn.com/article/police-investigate-false-shooter-reports-at-wisconsin-hotels/74806626": {
+   "d": "2026-12-30",
+   "r": "merged"
+  },
+  "https://mendovoice.com/2026/12/false-shooting-report-sends-deputies-to-mendocino-home-before-dawn": {
+   "d": "2026-12-30",
+   "r": "merged"
+  },
+  "https://marysvillejt.com/2026/12/29/sheriff-sheds-light-swatting-incidents": {
+   "d": "2026-12-30",
+   "r": "pending"
   }
  },
- "last_run": "2026-12-29T18:50:25+00:00"
+ "last_run": "2026-12-30T18:27:24+00:00"
 }

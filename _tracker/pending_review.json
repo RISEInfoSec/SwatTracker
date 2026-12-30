@@ -1012,5 +1012,182 @@
    "wave": null,
    "groups": []
   }
+ },
+ {
+  "seen": "2026-12-30",
+  "url": "https://www.wdtn.com/news/local-news/dayton-woman-shaken-after-swatting-call-leads-to-raid/",
+  "title": "Dayton woman shaken after swatting call leads to raid | WDTN.com",
+  "why": "confidence medium",
+  "model_output": {
+   "date": "2026-12-27",
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "A swatting call sent police swarming onto a block of a Dayton street on a Sunday afternoon, leading to a raid on a family's home. The family was left shaken.",
+   "city": "Dayton",
+   "state": "OH",
+   "country": "United States",
+   "perp_status": null,
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-30",
+  "url": "https://www.yahoo.com/news/articles/dayton-woman-shaken-swatting-call-015240317.html",
+  "title": "Dayton woman shaken after swatting call leads to raid - Yahoo",
+  "why": "confidence medium",
+  "model_output": {
+   "date": "2026-12-27",
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A caller falsely reported a person shot and a body dragged into a home. Police swarmed the block and entered the home, where the family was fine. Detectives are investigating.",
+   "city": "Dayton",
+   "state": "OH",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-30",
+  "url": "https://newstalk870.am/ixp/133/p/swatting-calls-reported-kennewick-richland/",
+  "title": "Swatting Calls Reported in Kennewick and Richland",
+  "why": "confidence medium",
+  "model_output": {
+   "date": null,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "Kennewick police received a swatting call from an unknown caller on a blocked number who claimed to have killed his parents and said a firearm was in the residence. Police found no active threat.",
+   "city": "Kennewick",
+   "state": "WA",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-30",
+  "url": "https://newstalk870.am/ixp/133/p/swatting-calls-reported-kennewick-richland/",
+  "title": "Swatting Calls Reported in Kennewick and Richland",
+  "why": "confidence medium",
+  "model_output": {
+   "date": null,
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone"
+   ],
+   "party": "",
+   "description": "Richland police received a swatting call from an unknown caller on a blocked number who claimed to have killed his parents and said a firearm was in the residence. Police found no active threat.",
+   "city": "Richland",
+   "state": "WA",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-30",
+  "url": "https://www.wisn.com/article/police-investigate-false-shooter-reports-at-wisconsin-hotels/74806626",
+  "title": "Police investigate three false active shooter reports at SE Wisconsin hotels - WISN",
+  "why": "confidence medium",
+  "model_output": {
+   "date": "2026-12-27",
+   "target": "Hotel near Washington Avenue and Oakes Road",
+   "role": "Hotel",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Police responded to a false active shooter report at a hotel. No one was hurt and no one was arrested. Police could not confirm a link to the other reports.",
+   "city": "Mount Pleasant",
+   "state": "WI",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-30",
+  "url": "https://www.wisn.com/article/police-investigate-false-shooter-reports-at-wisconsin-hotels/74806626",
+  "title": "Police investigate three false active shooter reports at SE Wisconsin hotels - WISN",
+  "why": "confidence medium",
+  "model_output": {
+   "date": "2026-12-27",
+   "target": "Hilton Garden Inn",
+   "role": "Hotel",
+   "category": "Public place / business",
+   "subcategory": "Public place or business",
+   "tags": [
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "Police cleared the hotel after a report of an active shooter similar to the other hotel reports. No injuries were reported.",
+   "city": "Milwaukee",
+   "state": "WI",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": [],
+   "confidence": "medium"
+  }
+ },
+ {
+  "seen": "2026-12-30",
+  "url": "https://www.marysvillejt.com/2026/12/29/sheriff-sheds-light-swatting-incidents/",
+  "title": "Sheriff sheds light on swatting incidents - Marysville Journal Tribune",
+  "why": "location missing",
+  "model_output": {
+   "date": "2026-12-27",
+   "target": "Private residence",
+   "role": "",
+   "category": "Private individual",
+   "subcategory": "Home",
+   "tags": [
+    "Phone",
+    "Shooting Threat"
+   ],
+   "party": "",
+   "description": "A caller told 911 that a father had shot his mother inside a home. Deputies entered and searched the house, found no one inside, and ruled it a swatting call. The investigation remains open.",
+   "city": "",
+   "state": "OH",
+   "country": "United States",
+   "perp_status": "No arrest found",
+   "wave": null,
+   "groups": [],
+   "confidence": "high"
+  }
  }
 ]
