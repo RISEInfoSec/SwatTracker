@@ -45,6 +45,9 @@ jobs:
           LOOKBACK_DAYS: ${{ inputs.lookback_days || '10' }}
         run: python scripts/update_tracker.py
 
+      - name: Refresh search metadata and sitemap
+        run: python scripts/build_seo.py
+
       - name: Copy the review queue to the private Sheet tab
         id: pending
         continue-on-error: true
@@ -55,6 +58,7 @@ jobs:
         run: python scripts/sync_pending.py
 
       - name: Commit and publish
+        id: commit
         if: ${{ !inputs.dry_run }}
         env:
           GH_TOKEN: ${{ github.token }}
@@ -65,19 +69,25 @@ jobs:
           if [ "$PENDING_SAFE" = "1" ]; then
             # The review queue now lives in the Sheet; keep it out of the public repository.
             git rm -q --cached --ignore-unmatch _tracker/pending_review.json
-            git add data.json _tracker ':(exclude)_tracker/pending_review.json'
+            git add data.json index.html sitemap.xml robots.txt _tracker ':(exclude)_tracker/pending_review.json'
           else
             echo "Review queue could not be copied to the Sheet; leaving the repo copy as it was."
-            git add data.json _tracker
+            git add data.json index.html sitemap.xml robots.txt _tracker
           fi
           if git diff --cached --quiet; then
             echo "Nothing to commit."
           else
             git commit -m "Auto-update tracker: $(date -u +%F)"
             git push
+            echo "changed=1" >> "$GITHUB_OUTPUT"
             # Ask GitHub Pages to rebuild (best effort; harmless if Pages already does it)
             gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
           fi
+
+      - name: Tell Bing (IndexNow) the site changed
+        if: ${{ !inputs.dry_run && steps.commit.outputs.changed == '1' }}
+        continue-on-error: true
+        run: python scripts/ping_indexnow.py
 
       - name: Sync new incidents to the Google Sheet
         env:
