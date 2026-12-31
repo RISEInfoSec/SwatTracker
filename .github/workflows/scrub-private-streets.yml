@@ -1,0 +1,55 @@
+name: Scrub street names from private-home entries
+
+# Manual only. Removes street names and "block of" addresses from the text of
+# private-residence incidents (the town or city and everything else, including ages, stays).
+# Run once with dry run ticked to read the list, then again with it unticked.
+# Safe to run again; no API credits are used.
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (show what would change, write nothing)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tracker-update
+  cancel-in-progress: false
+
+jobs:
+  scrub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scrub
+        env:
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: |
+          FLAG=""
+          if [ "$DRY_RUN" = "1" ]; then FLAG="--dry-run"; fi
+          python scripts/scrub_private_streets.py $FLAG
+          python scripts/validate_data.py data.json | tail -3
+
+      - name: Commit
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name  "swatting-tracker-bot"
+          git config user.email "swatting-tracker-bot@users.noreply.github.com"
+          git add data.json
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit -m "Remove street names from private-residence entries"
+            git pull --rebase
+            git push
+          fi
