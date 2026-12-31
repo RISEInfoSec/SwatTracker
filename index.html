@@ -2,8 +2,99 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://i0.wp.com; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Swatting Incident Tracker</title>
+<!--seo:start-->
+<title>Swatting Incidents Worldwide: Live Tracker, Map &amp; Database (2002–2026)</title>
+<meta name="description" content="Interactive map and database of 1,225 swatting incidents in 17 countries since 2002. Updated daily: schools, officials, streamers, arrests, trends.">
+<link rel="canonical" href="https://swattracker.riseinfosec.org/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Swatting Tracker | RISE Information Security Foundation">
+<meta property="og:title" content="Swatting Incidents Worldwide: Live Tracker, Map &amp; Database (2002–2026)">
+<meta property="og:description" content="Interactive map and database of 1,225 swatting incidents in 17 countries since 2002. Updated daily: schools, officials, streamers, arrests, trends.">
+<meta property="og:url" content="https://swattracker.riseinfosec.org/">
+<meta property="og:image" content="https://swattracker.riseinfosec.org/assets/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Map of swatting incidents worldwide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Swatting Incidents Worldwide: Live Tracker, Map &amp; Database (2002–2026)">
+<meta name="twitter:description" content="Interactive map and database of 1,225 swatting incidents in 17 countries since 2002. Updated daily: schools, officials, streamers, arrests, trends.">
+<meta name="twitter:image" content="https://swattracker.riseinfosec.org/assets/og-image.png">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Worldwide Swat Incidents",
+  "description": "Interactive map and database of 1,225 swatting incidents in 17 countries since 2002. Updated daily: schools, officials, streamers, arrests, trends.",
+  "url": "https://swattracker.riseinfosec.org/",
+  "keywords": [
+   "swatting",
+   "swatting incidents",
+   "swatting statistics",
+   "swatting database",
+   "hoax emergency calls",
+   "school swatting",
+   "false reports"
+  ],
+  "creator": {
+   "@type": "Organization",
+   "name": "RISE Information Security Foundation",
+   "url": "https://riseinfosec.org/"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "RISE Information Security Foundation",
+   "url": "https://riseinfosec.org/"
+  },
+  "isAccessibleForFree": true,
+  "temporalCoverage": "2002-01-01/2026-12-31",
+  "spatialCoverage": {
+   "@type": "Place",
+   "name": "Worldwide"
+  },
+  "dateModified": "2026-12-31",
+  "variableMeasured": [
+   "Date",
+   "Target",
+   "Category",
+   "Method (phone, email, online message)",
+   "Threat claimed",
+   "Location",
+   "Arrest status",
+   "Source links"
+  ],
+  "distribution": [
+   {
+    "@type": "DataDownload",
+    "encodingFormat": "application/json",
+    "contentUrl": "https://swattracker.riseinfosec.org/data.json"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "RISE Information Security Foundation",
+  "url": "https://riseinfosec.org/",
+  "logo": "https://swattracker.riseinfosec.org/assets/rise-logo.png"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Swatting Tracker",
+  "url": "https://swattracker.riseinfosec.org/",
+  "publisher": {
+   "@type": "Organization",
+   "name": "RISE Information Security Foundation",
+   "url": "https://riseinfosec.org/"
+  }
+ }
+]
+</script>
+<!--seo:end-->
 <meta name="theme-color" content="#0b3046">
 <link rel="icon" type="image/png" href="https://i0.wp.com/riseinfosec.org/wp-content/uploads/2025/08/cropped-Rise_fav.png">
 <link rel="apple-touch-icon" href="https://i0.wp.com/riseinfosec.org/wp-content/uploads/2025/08/cropped-Rise_fav.png">
@@ -30,9 +121,11 @@ button,select,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--c1);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:7.5em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--ink2);font-size:12px}.stack td:empty{display:none}}
+.skip{position:absolute;left:-999px;top:0;z-index:100;background:#fff;color:#000;padding:8px 12px}.skip:focus{left:8px;top:8px}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <style>
 nav.top{position:sticky;top:0;z-index:20;background:var(--nav);border-bottom:1px solid #1d4a68}
@@ -59,7 +152,7 @@ html[data-view=arrests] .v-main{display:none}html:not([data-view=arrests]) .v-ar
 </style>
 <nav class="top"><div class="wrap"><div class="brand"><a href="https://riseinfosec.org/"><img src="assets/rise-logo.png" width="161" height="34" alt="RISE Information Security Foundation"></a><b>Swatting Tracker</b></div><a href="#map">Map</a><a href="#places">By location</a><a href="#patterns">Patterns</a><a href="#caught" id="tabArrests">Arrests</a><a href="#about">About the data</a></div></nav>
 
-<header class="band hero v-main"><div class="wrap">
+<main id="main"><header class="band hero v-main"><div class="wrap">
 <h1 id="headline">Worldwide Swat Incidents</h1>
 <p class="lede" id="lede">Loading the incident log…</p>
 <aside class="lang"><b>Swatting is not a prank or a hoax.</b> Those words make it sound harmless. Every swatting call sends armed officers to a real place, expecting violence. It puts the people inside, the responding officers and bystanders in danger, and it has gotten people killed. Students lose school days, families are held at gunpoint in their own homes, and emergency lines are tied up when real help is needed. It is a crime, and this tracker treats it as one.</aside>
@@ -241,7 +334,7 @@ footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);font-size:13.
 </div>
 </div>
 </div></section>
-<footer><div class="wrap footgrid"><a class="footlogo" href="https://riseinfosec.org/"><img src="assets/rise-logo.png" width="208" height="44" alt="RISE Information Security Foundation"></a><div id="foot">Data last updated from the tracker sheet.</div></div></footer>
+</main><footer><div class="wrap footgrid"><a class="footlogo" href="https://riseinfosec.org/"><img src="assets/rise-logo.png" width="208" height="44" alt="RISE Information Security Foundation"></a><div id="foot">Data last updated from the tracker sheet.</div></div></footer>
 <div class="tip" id="tip" role="tooltip"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
@@ -295,11 +388,11 @@ function pass(o){
 
 function incHTML(o){
  const k=CK[o.category];
- const links=o.links.map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.source)} ↗</a>`).join('');
+ const links=o.links.map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.source)} ↗</a>`).join('');
  let perp='';
  if(o.perp_status){
   const pk=o.perp_status==='Arrested / charged'?'var(--c6)':o.perp_status==='No arrest found'?'var(--c8)':'var(--c4)';
-  const pl=o.perp_links.map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.source)} ↗</a>`).join(' · ');
+  const pl=o.perp_links.map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.source)} ↗</a>`).join(' · ');
   const cs=o.case&&CASES[o.case]?` <a href="#case-${esc(o.case)}">See case: ${esc(CASES[o.case].name)}</a>`:'';
   perp=`<div class="perp" style="--k:${pk}"><b>${esc(o.perp_status)}.</b> ${esc(o.perp_note)}${pl?' '+pl:''}${cs}</div>`}
  const tags=o.tags.length?`<div class="minis">${o.tags.map(t=>`<span class="mini">${esc(t)}</span>`).join('')}</div>`:'';
@@ -425,9 +518,9 @@ function caught(d){
  const linked=d.filter(o=>o.case).length,juv=arr.filter(o=>/year-old|juvenile/i.test(o.perp_note)).length;
  const tr=d.filter(o=>!o.historical),arrT=arr.filter(o=>!o.historical),juvT=arrT.filter(o=>/year-old|juvenile/i.test(o.perp_note)).length,arrH=arr.length-arrT.length;
  $('caughtLede').textContent=`${arrT.length} of ${tr.length} incidents (${Math.round(100*arrT.length/Math.max(tr.length,1))}%) have a reported arrest or charges. Most arrests come from school threats, often traced to students; ${juvT} of the ${arrT.length} explicitly involve a minor. The large coordinated waves against officials have rarely led to charges. The main exception is the federal case against an overseas ring behind the 2023 holiday wave.`+(arrH?` The table and case list below also include ${arrH} earlier incident${arrH===1?'':'s'} (2002 to 2023) with arrests or charges from the historical backfill. Those are not counted in the percentage above.`:'');
- $('cases').innerHTML=Object.entries(CASES).map(([k,c])=>{const n=FULL.filter(o=>o.case===k).length;return `<div class="case" id="case-${esc(k)}"><h3>${esc(c.name)}</h3><div class="st2">${esc(c.status)}</div><p>${esc(c.summary)}</p><p class="small muted">${c.not_attached?'Not tied to specific rows in this log.':`${n} incident${n===1?'':'s'} in this log ${n===1?'is':'are'} linked.`}</p><div class="links small">${c.links.map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.source)} ↗</a>`).join(' · ')}</div></div>`}).join('');
+ $('cases').innerHTML=Object.entries(CASES).map(([k,c])=>{const n=FULL.filter(o=>o.case===k).length;return `<div class="case" id="case-${esc(k)}"><h3>${esc(c.name)}</h3><div class="st2">${esc(c.status)}</div><p>${esc(c.summary)}</p><p class="small muted">${c.not_attached?'Not tied to specific rows in this log.':`${n} incident${n===1?'':'s'} in this log ${n===1?'is':'are'} linked.`}</p><div class="links small">${c.links.map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.source)} ↗</a>`).join(' · ')}</div></div>`}).join('');
  const showAll=caught.all||arr.length<=15;$('more').hidden=showAll;$('more').textContent=`Show all ${arr.length} incidents with an arrest`;
- $('arrests').tBodies[0].innerHTML=arr.length?(showAll?arr:arr.slice(0,15)).map(o=>{const ls=[...o.perp_links,...o.links].slice(0,3).map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.source)}</a>`).join('<br>');
+ $('arrests').tBodies[0].innerHTML=arr.length?(showAll?arr:arr.slice(0,15)).map(o=>{const ls=[...o.perp_links,...o.links].slice(0,3).map(l=>`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.source)}</a>`).join('<br>');
   return `<tr><td class="nowrap">${esc(fmtD(o))}</td><td><b>${esc(o.target)}</b><br><span class="small muted">${esc(o.category)}</span></td><td>${esc(o.place||regionName(o))}</td><td>${esc(o.perp_note)}</td><td class="small">${ls}</td></tr>`}).join(''):'<tr><td colspan="5" class="muted">No arrests recorded.</td></tr>'}
 
 /* ---------- charts ---------- */
