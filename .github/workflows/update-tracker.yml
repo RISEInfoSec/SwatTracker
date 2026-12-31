@@ -45,14 +45,31 @@ jobs:
           LOOKBACK_DAYS: ${{ inputs.lookback_days || '10' }}
         run: python scripts/update_tracker.py
 
+      - name: Copy the review queue to the private Sheet tab
+        id: pending
+        continue-on-error: true
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          SHEET_ID: ${{ secrets.SHEET_ID }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: python scripts/sync_pending.py
+
       - name: Commit and publish
         if: ${{ !inputs.dry_run }}
         env:
           GH_TOKEN: ${{ github.token }}
+          PENDING_SAFE: ${{ steps.pending.outcome == 'success' && '1' || '0' }}
         run: |
           git config user.name  "swatting-tracker-bot"
           git config user.email "swatting-tracker-bot@users.noreply.github.com"
-          git add data.json _tracker
+          if [ "$PENDING_SAFE" = "1" ]; then
+            # The review queue now lives in the Sheet; keep it out of the public repository.
+            git rm -q --cached --ignore-unmatch _tracker/pending_review.json
+            git add data.json _tracker ':(exclude)_tracker/pending_review.json'
+          else
+            echo "Review queue could not be copied to the Sheet; leaving the repo copy as it was."
+            git add data.json _tracker
+          fi
           if git diff --cached --quiet; then
             echo "Nothing to commit."
           else
